@@ -1,0 +1,18 @@
+.panels {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(320px, 1fr) 810px var(--sidebar-width);
+  min-width: calc(320px + 810px + var(--sidebar-width));
+}
+
+.panel {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 24px;
+  color: #666;
+  font-size: 14px;
+}
+
+.panel + .panel {
+  border-left: 1px solid #dedede;
+}

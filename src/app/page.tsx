@@ -1,69 +1,139 @@
-import Image from "next/image";
+"use client";
+
+import { useRef, useState, type ChangeEvent } from "react";
+import { File, Minus, Plus } from "lucide-react";
 import styles from "./page.module.css";
+import { Input } from "@/components/ui/input";
+import { RegistrationWorkspace } from "@/features/registration-view/RegistrationWorkspace";
+import {
+  Sidebar,
+  SidebarContent,
+  SidebarGroup,
+  SidebarGroupAction,
+  SidebarGroupContent,
+  SidebarGroupLabel,
+  SidebarMenu,
+  SidebarMenuButton,
+  SidebarMenuItem,
+  SidebarProvider,
+  SidebarTrigger,
+} from "@/components/ui/sidebar";
+
+// PDFファイル
+type PdfFileItem = {
+  id: string;
+  file: File;
+};
+
+type PdfSidebarProps = {
+  pdfFiles: PdfFileItem[];
+  activeFileId: string | null;
+  onFilesAdded: (files: File[]) => void;
+  onFileSelected: (id: string) => void;
+};
+
+function PdfSidebar({
+  pdfFiles,
+  activeFileId,
+  onFilesAdded,
+  onFileSelected,
+}: PdfSidebarProps) {
+  // ファイル追加コンポーネントのuseRef
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  function handleFileChange(event: ChangeEvent<HTMLInputElement>) {
+    onFilesAdded(Array.from(event.currentTarget.files ?? []));
+    event.currentTarget.value = "";
+  }
+
+  return (
+    <Sidebar collapsible="offcanvas" className={styles.sidebar}>
+      <SidebarContent>
+        <SidebarGroup>
+          <SidebarGroupLabel>ファイル一覧</SidebarGroupLabel>
+          <SidebarGroupAction
+            className="right-10"
+            aria-label="PDFを追加"
+            title="PDFを追加"
+            onClick={() => fileInputRef.current?.click()}
+          >
+            <Plus />
+          </SidebarGroupAction>
+          <Input
+            ref={fileInputRef}
+            type="file"
+            accept=".pdf,application/pdf"
+            multiple
+            className="hidden"
+            tabIndex={-1}
+            onChange={handleFileChange}
+          />
+          <SidebarGroupAction aria-label="PDFを削除" title="PDFを削除" disabled>
+            <Minus />
+          </SidebarGroupAction>
+          {pdfFiles.length > 0 && (
+            <SidebarGroupContent>
+              <SidebarMenu className={styles.fileMenu}>
+                {pdfFiles.map(({ id, file }) => (
+                  <SidebarMenuItem key={id}>
+                    <SidebarMenuButton
+                      className="text-xs"
+                      isActive={activeFileId === id}
+                      onClick={() => onFileSelected(id)}
+                      title={file.name}
+                    >
+                      <File aria-hidden="true" />
+                      <span>{file.name}</span>
+                    </SidebarMenuButton>
+                  </SidebarMenuItem>
+                ))}
+              </SidebarMenu>
+            </SidebarGroupContent>
+          )}
+        </SidebarGroup>
+      </SidebarContent>
+    </Sidebar>
+  );
+}
 
 export default function Home() {
+  // 追加されたファイル群State
+  const [pdfFiles, setPdfFiles] = useState<PdfFileItem[]>([]);
+  // 選択中のファイルState
+  const [activeFileId, setActiveFileId] = useState<string | null>(null);
+  // 選択中のファイルオブジェクト type PdfFileItem={id: string; file: File;}
+  const activeFile = pdfFiles.find((item) => item.id === activeFileId);
+  // ファイルダイアログのイベントハンドラ関数
+  function handleFilesAdded(files: File[]) {
+    if (files.length === 0) return;
+
+    const addedFiles = files.map((file) => ({ id: crypto.randomUUID(), file }));
+    setPdfFiles((current) => [...current, ...addedFiles]);
+    setActiveFileId((current) => current ?? addedFiles[0].id);
+  }
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className={styles.shell}>
+      <SidebarProvider style={{ minHeight: "calc(100svh - 34px)" }}>
+        <PdfSidebar
+          pdfFiles={pdfFiles}
+          activeFileId={activeFileId}
+          onFilesAdded={handleFilesAdded}
+          onFileSelected={setActiveFileId}
         />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+        <main className={styles.workspace}>
+          <div className={styles.workspaceToolbar}>
+            <SidebarTrigger
+              aria-label="ファイル一覧の開閉"
+              title="ファイル一覧の開閉"
             />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+          </div>
+          <RegistrationWorkspace
+            key={activeFile?.id ?? "empty"}
+            file={activeFile?.file ?? null}
+          />
+        </main>
+      </SidebarProvider>
     </div>
   );
 }

@@ -1,0 +1,31 @@
+.toolbar {
+  display: flex;
+  height: 34px;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.placeholder {
+  margin: 0;
+  color: var(--muted-foreground);
+}
+
+.json {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.personResults {
+  margin-top: 24px;
+}
+
+.resultTitle {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
