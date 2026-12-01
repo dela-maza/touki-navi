@@ -27,7 +27,7 @@ describe('ExclusivePartTitleSection', () => {
             .toBe(TitleSectionType.EXCLUSIVE_PART)
         expect(section.houseNumber.rows[0].registrationMatter)
             .toBe('諏訪野町２５３６番１の５０７')
-        expect(section.buildingName.rows[0].registrationMatter)
+        expect(section.buildingName?.rows[0].registrationMatter)
             .toBe('５０７')
         expect(section.tableFrame.rows[0]).toEqual({
             buildingType: '居宅',
@@ -39,6 +39,13 @@ describe('ExclusivePartTitleSection', () => {
                 '原因日付を平成４年６月１５日新築と更正↩' +
                 '〔平成５年２月２２日〕',
         })
+    })
+
+    it('建物の名称欄がない場合はnullにする', () => {
+        const section = ExclusivePartTitleSection.fromRawSectionText(
+            rawSectionText.replace('┃建物の名称│５０７│[margin]┃\n┠\n', ''),
+        )
+        expect(section.buildingName).toBeNull()
     })
 
     it('解析結果をJSON文字列へ変換する', () => {

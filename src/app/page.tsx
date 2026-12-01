@@ -1,10 +1,14 @@
 "use client";
 
-import { useRef, useState, type ChangeEvent } from "react";
+import { useRef, useState, type ChangeEvent, type CSSProperties } from "react";
 import { File, Minus, Plus } from "lucide-react";
 import styles from "./page.module.css";
 import { Input } from "@/components/ui/input";
 import { RegistrationWorkspace } from "@/features/registration-view/RegistrationWorkspace";
+import {
+  WorkspaceViewSwitcher,
+  type WorkspaceView,
+} from "@/features/registration-view/WorkspaceViewSwitcher";
 import {
   Sidebar,
   SidebarContent,
@@ -99,8 +103,9 @@ function PdfSidebar({
 export default function Home() {
   // 追加されたファイル群State
   const [pdfFiles, setPdfFiles] = useState<PdfFileItem[]>([]);
-  // 選択中のファイルState
+  // 選択中のファイルState("inspextor" | "document")
   const [activeFileId, setActiveFileId] = useState<string | null>(null);
+  const [workspaceView, setWorkspaceView] = useState<WorkspaceView>("document");
   // 選択中のファイルオブジェクト type PdfFileItem={id: string; file: File;}
   const activeFile = pdfFiles.find((item) => item.id === activeFileId);
   // ファイルダイアログのイベントハンドラ関数
@@ -113,27 +118,43 @@ export default function Home() {
   }
 
   return (
-    <div className={styles.shell}>
-      <SidebarProvider style={{ minHeight: "calc(100svh - 34px)" }}>
-        <PdfSidebar
-          pdfFiles={pdfFiles}
-          activeFileId={activeFileId}
-          onFilesAdded={handleFilesAdded}
-          onFileSelected={setActiveFileId}
+    <div className={styles.page}>
+      <div className={styles.viewToolbar}>
+        <WorkspaceViewSwitcher
+          value={workspaceView}
+          onChange={setWorkspaceView}
         />
-        <main className={styles.workspace}>
-          <div className={styles.workspaceToolbar}>
-            <SidebarTrigger
-              aria-label="ファイル一覧の開閉"
-              title="ファイル一覧の開閉"
-            />
-          </div>
-          <RegistrationWorkspace
-            key={activeFile?.id ?? "empty"}
-            file={activeFile?.file ?? null}
+      </div>
+      <div className={styles.shell}>
+        <SidebarProvider
+          style={
+            {
+              minHeight: "calc(100svh - 82px)",
+              "--sidebar-width": "calc(16rem + 50px)",
+            } as CSSProperties
+          }
+        >
+          <PdfSidebar
+            pdfFiles={pdfFiles}
+            activeFileId={activeFileId}
+            onFilesAdded={handleFilesAdded}
+            onFileSelected={setActiveFileId}
           />
-        </main>
-      </SidebarProvider>
+          <main className={styles.workspace}>
+            <div className={styles.workspaceToolbar}>
+              <SidebarTrigger
+                aria-label="ファイル一覧の開閉"
+                title="ファイル一覧の開閉"
+              />
+            </div>
+            <RegistrationWorkspace
+              key={activeFile?.id ?? "empty"}
+              file={activeFile?.file ?? null}
+              view={workspaceView}
+            />
+          </main>
+        </SidebarProvider>
+      </div>
     </div>
   );
 }

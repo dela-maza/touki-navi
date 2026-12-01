@@ -33,7 +33,8 @@ export function ExclusivePartTableBody({
             </tr>
 
             {renderRowFrame('家屋番号', titleSection.houseNumber.rows)}
-            {renderRowFrame('建物の名称', titleSection.buildingName.rows)}
+            {titleSection.buildingName !== null &&
+                renderRowFrame('建物の名称', titleSection.buildingName.rows)}
 
             <tr>
                 <td colSpan={3} className="property-registration-table__column">

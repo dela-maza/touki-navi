@@ -48,7 +48,8 @@ export function WholeBuildingTableBody({
             </tr>
 
             {renderRowFrame('所　　　在', titleSection.location.rows)}
-            {renderRowFrame('建物の名称', titleSection.buildingName.rows)}
+            {titleSection.buildingName !== null &&
+                renderRowFrame('建物の名称', titleSection.buildingName.rows)}
 
             <tr>
                 <td colSpan={6} className="property-registration-table__column">

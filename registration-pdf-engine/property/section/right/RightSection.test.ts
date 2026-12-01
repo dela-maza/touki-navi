@@ -24,10 +24,20 @@ describe('RightSection', () => {
         expect(section.tableFrame.rows[0]).toEqual({
             rankNumber: '１',
             registrationPurpose: '所有権保存',
-            receipt: '平成５年１２月１４日↩第２４６０５号',
-            rightHolderAndOtherMatters:
-                '原因　平成５年１１月３０日売買↩' +
-                '所有者　東京都世田谷区等々力六丁目',
+            receipt: {
+                originalText: '平成５年１２月１４日↩第２４６０５号',
+                dateText: '平成５年１２月１４日',
+                numberText: '２４６０５',
+            },
+            matter: {
+                originalText: '原因　平成５年１１月３０日売買↩' +
+                    '所有者　東京都世田谷区等々力六丁目',
+                records: {
+                    原因: '平成５年１１月３０日売買',
+                    所有者: '東京都世田谷区等々力六丁目',
+                },
+                remainingText: '',
+            },
         })
         expect(section.tableFrame.rows[1].rankNumber).toBe('付記１号')
     })
@@ -59,7 +69,7 @@ describe('RightSection', () => {
             SectionType.KOU_RIGHT,
         )
 
-        expect(section.tableFrame.rows[0].rightHolderAndOtherMatters).toBe(
+        expect(section.tableFrame.rows[0].matter.originalText).toBe(
             '共有者　熊本市渡鹿五丁目２２番１７号↩' +
             '　持分８８０００分の２８１８↩' +
             '　後　藤　恵　美　子',

@@ -9,6 +9,7 @@ import { PropertyRegistrationView } from "./document/property/PropertyRegistrati
 import { RegistrationInspector } from "./inspector/RegistrationInspector";
 import { RegistrationProperties } from "./properties/RegistrationProperties";
 import type { SelectedRightRow } from "./SelectedRightRow";
+import type { WorkspaceView } from "./WorkspaceViewSwitcher";
 import styles from "./RegistrationWorkspace.module.css";
 
 type AnalysisState =
@@ -16,7 +17,13 @@ type AnalysisState =
   | { status: "ready"; analysis: PropertyPdfAnalysis }
   | { status: "error"; message: string };
 
-export function RegistrationWorkspace({ file }: { file: File | null }) {
+export function RegistrationWorkspace({
+  file,
+  view,
+}: {
+  file: File | null;
+  view: WorkspaceView;
+}) {
   const [state, setState] = useState<AnalysisState>({ status: "loading" });
   // 選択されている権利部の行を保持する状態
   const [selectedRow, setSelectedRow] = useState<SelectedRightRow | null>(null);
@@ -56,17 +63,18 @@ export function RegistrationWorkspace({ file }: { file: File | null }) {
 
   return (
     <div className={styles.panels}>
-      <section className={styles.panel} aria-label="解析内容">
+      <section
+        className={styles.panel}
+        aria-label={view === "document" ? "登記簿" : "解析内容"}
+      >
         {file !== null && state.status === "loading" && <div>解析中...</div>}
         {file !== null && state.status === "error" && (
           <div>{state.message}</div>
         )}
-        {file !== null && state.status === "ready" && (
+        {file !== null && state.status === "ready" && view === "inspector" && (
           <RegistrationInspector analysis={state.analysis} />
         )}
-      </section>
-      <section className={styles.panel} aria-label="登記簿">
-        {file !== null && state.status === "ready" && (
+        {file !== null && state.status === "ready" && view === "document" && (
           <PropertyRegistrationView
             analysis={state.analysis}
             selectedRow={selectedRow}

@@ -1,12 +1,16 @@
+import type { MouseEvent } from "react";
 import type { RightSection } from "../../../../../../../registration-pdf-engine/property/section/right/RightSection";
+import { findRowById, type RightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/row/RightRegistration";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/section/SectionType";
 import type { SelectedRightRow } from "../../../../SelectedRightRow";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
+import { createRegistrationEntries } from "../../../../../../../registration-pdf-engine/property/object/right/RegistrationEntries";
 
 const BASE_COLUMN_COUNT = 25;
 
 type RightRegistrationTableProps = {
   readonly rightSection: RightSection;
+  readonly rightRegistration: RightRegistration | null;
   readonly selectedRow: SelectedRightRow | null;
   readonly setSelectedRow: (selectedRow: SelectedRightRow) => void;
 };
@@ -16,20 +20,28 @@ type RightRegistrationTableProps = {
  *------------------------------------------------------------------------------------*/
 export function RightRegistrationTable({
   rightSection,
+  rightRegistration,
   selectedRow,
   setSelectedRow,
 }: RightRegistrationTableProps) {
   const caption = createRightSectionCaption(rightSection.sectionType);
 
-  // 行がクリックされたときに選択状態を更新する
-  function handleRowClick(row: SelectedRightRow["row"], rowIndex: number) {
-    const selection: SelectedRightRow = {
-      sectionType: rightSection.sectionType,
-      rowIndex,
-      row,
-    };
-    console.log("選択した登記行", selection);
-    setSelectedRow(selection);
+  /** 行の ID から解析済みオブジェクトを探し、選択状態を更新する。 */
+  function handleRowClick(event: MouseEvent<HTMLTableRowElement>) {
+    const id = event.currentTarget.dataset.registrationId;
+    if (!id || !rightRegistration) return;
+
+    const row = findRowById(rightRegistration, id);
+    if (!row) return;
+
+    const entries = createRegistrationEntries(rightRegistration.rows)
+      .filter((entry) => entry.row.id === row.id);
+    const validHolders = row.createsRight && entries.length > 0 &&
+      entries.every((entry) => entry.holder !== null)
+      ? entries.map((entry) => entry.holder!)
+      : null;
+
+    setSelectedRow({ sectionType: rightSection.sectionType, row, validHolders });
   }
 
   return (
@@ -64,9 +76,13 @@ export function RightRegistrationTable({
           </tr>
 
           {rightSection.tableFrame.rows.map((row, rowIndex) => {
+            const objectId = rightRegistration?.rows.find(
+              (objectRow) => objectRow.row === row,
+            )?.id;
             const isSelected =
+              objectId !== undefined &&
               selectedRow?.sectionType === rightSection.sectionType &&
-              selectedRow.rowIndex === rowIndex;
+              selectedRow.row.id === objectId;
             const nextRow = rightSection.tableFrame.rows[rowIndex + 1];
             const continuesToSupplementaryRegistration =
               nextRow !== undefined && isSupplementaryRank(nextRow.rankNumber);
@@ -78,12 +94,13 @@ export function RightRegistrationTable({
             return (
               <tr
                 key={`${row.rankNumber}-${rowIndex}`}
+                data-registration-id={objectId}
                 className={
                   isSelected
                     ? "property-registration-table__row--selected"
                     : undefined
                 }
-                onClick={() => handleRowClick(row, rowIndex)}
+                onClick={handleRowClick}
               >
                 <td colSpan={3} className={rankCellClassName}>
                   {renderRegistrationCellText(row.rankNumber)}
@@ -92,10 +109,10 @@ export function RightRegistrationTable({
                   {renderRegistrationCellText(row.registrationPurpose)}
                 </td>
                 <td colSpan={5} className="property-registration-table__value">
-                  {renderRegistrationCellText(row.receipt)}
+                  {renderRegistrationCellText(row.receipt.originalText)}
                 </td>
                 <td colSpan={9} className="property-registration-table__value">
-                  {renderRegistrationCellText(row.rightHolderAndOtherMatters)}
+                  {renderRegistrationCellText(row.matter.originalText)}
                 </td>
               </tr>
             );

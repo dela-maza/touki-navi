@@ -4,6 +4,7 @@ import {SectionType} from '../../SectionType'
 import type {TitleSection} from '../TitleSection'
 import {TitleSectionType} from '../TitleSectionType'
 import {stringifyRegistrationJson} from '../../../../registration/stringifyRegistrationJson'
+import {removeSpaces} from '../../../../../shared/text/removeSpaces'
 import {
     createBuildingTableRow,
     type BuildingTableRow,
@@ -28,7 +29,7 @@ export class ExclusivePartTitleSection
     readonly houseNumber: RowFrame
 
     // 建物の名称
-    readonly buildingName: RowFrame
+    readonly buildingName: RowFrame | null
 
     // 専有部分の建物Table
     readonly tableFrame: TableFrame<BuildingTableRow>
@@ -39,7 +40,7 @@ export class ExclusivePartTitleSection
     constructor(
         rawSectionText: string,
         houseNumber: RowFrame,
-        buildingName: RowFrame,
+        buildingName: RowFrame | null,
         tableFrame: TableFrame<BuildingTableRow>,
     ) {
         this.rawSectionText = rawSectionText
@@ -77,7 +78,9 @@ export class ExclusivePartTitleSection
         return new ExclusivePartTitleSection(
             rawSectionText,
             RowFrame.fromRawSectionText(rawSectionText, '家屋番号'),
-            RowFrame.fromRawSectionText(rawSectionText, '建物の名称'),
+            removeSpaces(rawSectionText).includes('┃建物の名称│')
+                ? RowFrame.fromRawSectionText(rawSectionText, '建物の名称')
+                : null,
             TableFrame.fromRawSectionText(
                 rawSectionText,
                 createBuildingTableRow,

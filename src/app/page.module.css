@@ -1,7 +1,19 @@
-.shell {
-  position: relative;
+.page {
   width: calc(100% - 32px);
   margin: 16px auto;
+}
+
+.viewToolbar {
+  display: flex;
+  height: 36px;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-left: 12px;
+}
+
+.shell {
+  position: relative;
+  width: 100%;
   overflow: hidden;
   border: 1px solid #dedede;
   border-radius: 18px;

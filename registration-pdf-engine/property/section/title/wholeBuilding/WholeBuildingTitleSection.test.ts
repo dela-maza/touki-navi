@@ -18,6 +18,21 @@ const rawSectionText = `┃専有部分の家屋番号│２００－２０１�
 ┗`
 
 describe('WholeBuildingTitleSection', () => {
+    test('一棟の建物に名称の行がない場合はnullにする', () => {
+        const withoutBuildingName = rawSectionText.replace(
+            '┃建物の名称│ロマネスク大橋第２Ａ棟│[margin]┃\n┠\n',
+            '',
+        )
+        const section = WholeBuildingTitleSection.fromRawSectionText(
+            withoutBuildingName,
+        )
+
+        expect(section.buildingName).toBeNull()
+        expect(section.current.structure).toBe(
+            '鉄筋コンクリート造コンクリート屋根６階建',
+        )
+    })
+
     test('一棟の建物Tableの各列から現在値を取得する', () => {
         const section = WholeBuildingTitleSection.fromRawSectionText(
             rawSectionText,

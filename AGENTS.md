@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## 登記簿PDFの文字表記
+
+登記簿などの公文書から抽出した原文では、数字は全角で記載される前提で解析する。原文の正規表現に半角数字を安易に追加しない。数値比較などのために半角へ変換する場合は、原文を保持した上で解析後に行う。

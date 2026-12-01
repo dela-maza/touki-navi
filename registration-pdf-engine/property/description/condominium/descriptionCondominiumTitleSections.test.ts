@@ -9,6 +9,54 @@ import {WholeBuildingTitleSection} from '../../section/title/wholeBuilding/Whole
 import {descriptionCondominiumTitleSections} from './descriptionCondominiumTitleSections'
 
 describe('descriptionCondominiumTitleSections', () => {
+    it('専有部分に建物の名称がなければ表示文に含めない', () => {
+        const part = createExclusivePart()
+        const description = descriptionCondominiumTitleSections(
+            createWholeBuilding(),
+            new ExclusivePartTitleSection(
+                part.rawSectionText,
+                part.houseNumber,
+                null,
+                part.tableFrame,
+            ),
+            null,
+            null,
+        )
+
+        expect(description.split('専有部分の建物の表示')[1])
+            .not.toContain('建物の名称')
+        expect(description).toContain('家屋番号')
+    })
+
+    it('一棟の建物に名称がなければ、その行を表示文に含めない', () => {
+        const wholeBuilding = createWholeBuilding()
+        const description = descriptionCondominiumTitleSections(
+            new WholeBuildingTitleSection(
+                wholeBuilding.rawSectionText,
+                wholeBuilding.exclusivePartHouseNumber,
+                wholeBuilding.adjustment,
+                wholeBuilding.locationMapNumber,
+                wholeBuilding.location,
+                null,
+                new TableFrame([{
+                    structure: '鉄筋コンクリート造４階建',
+                    floorArea: '１階 １４５：１９\n２階 １３０：５４',
+                    causeAndDate: '平成１０年６月１５日移記',
+                }]),
+            ),
+            createExclusivePart(),
+            null,
+            null,
+        )
+
+        const wholeBuildingDescription = description.split('専有部分の建物の表示')[0]
+        expect(wholeBuildingDescription).not.toContain('建物の名称')
+        expect(wholeBuildingDescription).toContain('構　　　造　　　鉄筋コンクリート造４階建')
+        expect(wholeBuildingDescription).toContain('床　面　積　　　１階１４５．１９㎡')
+        expect(wholeBuildingDescription).toContain('２階１３０．５４㎡')
+        expect(description).toContain('建物の名称　　　４０６号')
+    })
+
     it('敷地権付区分建物の現在値を表示用文字列へ変換する', () => {
         const description = descriptionCondominiumTitleSections(
             createWholeBuilding(),

@@ -2,7 +2,9 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { TableFrame } from "../../../../../../../registration-pdf-engine/property/section/frame/TableFrame";
 import { RightSection } from "../../../../../../../registration-pdf-engine/property/section/right/RightSection";
+import { createRightTableRow } from "../../../../../../../registration-pdf-engine/property/section/right/RightTableRow";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/section/SectionType";
+import { createRightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/row/createRightRegistration";
 import { RightRegistrationTable } from "./RightRegistrationTable";
 
 describe("RightRegistrationTable", () => {
@@ -11,24 +13,15 @@ describe("RightRegistrationTable", () => {
       "権利部（乙区）",
       SectionType.OTSU_RIGHT,
       new TableFrame([
-        {
-          rankNumber: "２",
-          registrationPurpose: "抵当権設定",
-          receipt: "令和７年１月１日↩第１号",
-          rightHolderAndOtherMatters: "債権額 _１００万円_",
-        },
-        {
-          rankNumber: "付記１号",
-          registrationPurpose: "抵当権変更",
-          receipt: "令和７年２月１日↩第２号",
-          rightHolderAndOtherMatters: "債権額 １２０万円",
-        },
+        createRightTableRow(["２", "抵当権設定", "令和７年１月１日↩第１号", "債権額 _１００万円_"]),
+        createRightTableRow(["付記１号", "抵当権変更", "令和７年２月１日↩第２号", "債権額 １２０万円"]),
       ]),
     );
 
     const html = renderToStaticMarkup(
       <RightRegistrationTable
         rightSection={section}
+        rightRegistration={createRightRegistration(section)}
         selectedRow={null}
         setSelectedRow={() => {}}
       />,
@@ -39,5 +32,26 @@ describe("RightRegistrationTable", () => {
     expect(html).toContain('<u class="deleteLine">１００万円</u>');
     expect(html).toContain("property-registration-table__value--no-border-bottom");
     expect(html).toContain("付記１号");
+    expect(html).toContain('data-registration-id="2"');
+    expect(html).toContain('data-registration-id="2-1"');
   });
+
+  it('余白行を挟んでも後続の登記行に正しい ID を付ける', () => {
+    const section = new RightSection('', SectionType.KOU_RIGHT, new TableFrame([
+      createRightTableRow(['１', '所有権移転', '令和７年１月１日↩第１号', '原因　売買']),
+      createRightTableRow(['', '[margin]', '[margin]', '移記の注記']),
+      createRightTableRow(['２', '所有権移転', '令和７年１月２日↩第２号', '原因　売買']),
+    ]))
+    const html = renderToStaticMarkup(
+      <RightRegistrationTable
+        rightSection={section}
+        rightRegistration={createRightRegistration(section)}
+        selectedRow={null}
+        setSelectedRow={() => {}}
+      />,
+    )
+    expect(html).toContain('data-registration-id="1"')
+    expect(html).toContain('data-registration-id="2"')
+    expect(html).not.toContain('data-registration-id="1-1"')
+  })
 });

@@ -1,8 +1,8 @@
 .panels {
   display: grid;
   flex: 1;
-  grid-template-columns: minmax(320px, 1fr) 810px var(--sidebar-width);
-  min-width: calc(320px + 810px + var(--sidebar-width));
+  grid-template-columns: 810px minmax(var(--sidebar-width), 1fr);
+  min-width: calc(810px + var(--sidebar-width));
 }
 
 .panel {

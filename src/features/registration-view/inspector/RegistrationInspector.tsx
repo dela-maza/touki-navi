@@ -12,7 +12,8 @@ export function RegistrationInspector({
 }) {
   return (
     <Tabs defaultValue="rawPDF" className={styles.inspector}>
-      <TabsList variant="line" aria-label="解析内容の表示切替">
+      {/* 元の線型に戻す場合: variant="line" */}
+      <TabsList variant="segmented" aria-label="解析内容の表示切替">
         <TabsTrigger value="rawPDF">rawPDF</TabsTrigger>
         <TabsTrigger value="normalizedPDF">normalizedPDF</TabsTrigger>
         <TabsTrigger value="sectionBlock">SectionBlock</TabsTrigger>

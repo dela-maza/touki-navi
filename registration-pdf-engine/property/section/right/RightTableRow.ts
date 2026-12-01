@@ -1,20 +1,17 @@
 import { formatVerticalRankGroup } from "./formatVerticalRankGroup";
+import { createMatterRecord, type MatterRecord } from './MatterRecord'
+import { createReceiptRecord, type ReceiptRecord } from './ReceiptRecord'
 
-/*------------------------------------------------------------------------------------
- * 権利部Tableの1行
- *------------------------------------------------------------------------------------*/
+/** 権利部Tableの1行 */
 export type RightTableRow = {
-  // 順位番号
+  /** 順位番号 */
   readonly rankNumber: string;
-
-  // 登記の目的
+  /** 登記の目的 */
   readonly registrationPurpose: string;
-
-  // 受付年月日・受付番号
-  readonly receipt: string;
-
-  // 権利者その他の事項
-  readonly rightHolderAndOtherMatters: string;
+  /** 受付年月日・受付番号 */
+  readonly receipt: ReceiptRecord;
+  /** 権利者その他の事項 */
+  readonly matter: MatterRecord;
 };
 
 /** 4つのセルから権利部Tableの1行を生成する。 */
@@ -29,7 +26,7 @@ export function createRightTableRow(cells: readonly string[]): RightTableRow {
   return {
     rankNumber: formatVerticalRankGroup(cells[0]), // 縦向き括弧内の物理改行だけを整形する。
     registrationPurpose: cells[1], // 権利部は意味上の改行が未判定なので、物理改行を残す。
-    receipt: cells[2],
-    rightHolderAndOtherMatters: cells[3],
+    receipt: createReceiptRecord(cells[2]),
+    matter: createMatterRecord(cells[3]),
   };
 }

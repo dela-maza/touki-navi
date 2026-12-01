@@ -32,15 +32,17 @@ export function descriptionCondominiumTitleSections(
         [
             '一棟の建物の表示',
             descriptionLine('所　　　在', wholeBuilding.location.current),
-            descriptionLine('建物の名称', wholeBuilding.buildingName.current),
+            ...descriptionWholeBuildingDetails(wholeBuilding),
         ].join('\n'),
         [
             '専有部分の建物の表示',
             descriptionLine('家屋番号', exclusivePart.houseNumber.current),
-            descriptionLine('建物の名称', exclusivePart.buildingName.current),
+            ...(exclusivePart.buildingName === null ? [] : [
+                descriptionLine('建物の名称', exclusivePart.buildingName.current),
+            ]),
             descriptionLine('種　　　類', exclusivePartCurrent.buildingType),
             descriptionLine('構　　　造', exclusivePartCurrent.structure),
-            ...descriptionExclusivePartFloorArea(
+            ...descriptionBuildingFloorArea(
                 exclusivePartCurrent.floorArea,
             ).map((floorArea, index) =>
                 descriptionLine(index === 0 ? '床　面　積' : '', floorArea),
@@ -80,8 +82,25 @@ export function descriptionCondominiumTitleSections(
     return descriptionBlocks.join('\n')
 }
 
-/** 専有部分の床面積を、階数を含む一続きの表示値へ変換する。 */
-function descriptionExclusivePartFloorArea(
+/** 一棟の建物に名称がなければ、代わりに構造と各階の床面積を記載する。 */
+function descriptionWholeBuildingDetails(
+    wholeBuilding: WholeBuildingTitleSection,
+): readonly string[] {
+    if (wholeBuilding.buildingName !== null) {
+        return [descriptionLine('建物の名称', wholeBuilding.buildingName.current)]
+    }
+
+    const {structure, floorArea} = wholeBuilding.current
+    return [
+        descriptionLine('構　　　造', structure),
+        ...descriptionBuildingFloorArea(floorArea).map((area, index) =>
+            descriptionLine(index === 0 ? '床　面　積' : '', area),
+        ),
+    ]
+}
+
+/** 階ごとの床面積を、階数を含む一続きの表示値へ変換する。 */
+function descriptionBuildingFloorArea(
     floorArea: string,
 ): readonly string[] {
     return floorArea

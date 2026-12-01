@@ -1,8 +1,17 @@
-.description {
-  margin: 0;
-  padding: 20px;
+.container {
   border: 1px solid var(--border);
   border-radius: 10px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px 8px 0;
+}
+
+.description {
+  margin: 0;
+  padding: 0 20px 20px;
   color: var(--foreground);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 13px;

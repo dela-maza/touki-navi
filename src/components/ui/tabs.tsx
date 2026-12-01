@@ -2,6 +2,7 @@
 
 import { Tabs as TabsPrimitive } from "@base-ui/react/tabs";
 import { cn } from "cn";
+import styles from "./tabs.module.css";
 
 function Tabs({ className, ...props }: TabsPrimitive.Root.Props) {
   return (
@@ -17,7 +18,7 @@ function TabsList({
   className,
   variant = "default",
   ...props
-}: TabsPrimitive.List.Props & { variant?: "default" | "line" }) {
+}: TabsPrimitive.List.Props & { variant?: "default" | "line" | "segmented" }) {
   return (
     <TabsPrimitive.List
       data-slot="tabs-list"
@@ -26,7 +27,9 @@ function TabsList({
         "group/tabs-list inline-flex w-fit max-w-full items-center overflow-x-auto text-muted-foreground",
         variant === "line"
           ? "mb-0 gap-0 bg-transparent p-0"
-          : "gap-1 rounded-xl bg-muted p-1",
+          : variant === "segmented"
+            ? styles.segmentedList
+            : "gap-1 rounded-xl bg-muted p-1",
         className
       )}
       {...props}

@@ -5,6 +5,7 @@ import {SectionType} from '../../SectionType'
 import type {TitleSection} from '../TitleSection'
 import {TitleSectionType} from '../TitleSectionType'
 import {stringifyRegistrationJson} from '../../../../registration/stringifyRegistrationJson'
+import {removeSpaces} from '../../../../../shared/text/removeSpaces'
 import {
     createWholeBuildingTableRow,
     type WholeBuildingTableRow,
@@ -37,8 +38,8 @@ export class WholeBuildingTitleSection
     // 所在
     readonly location: RowFrame
 
-    // 建物の名称
-    readonly buildingName: RowFrame
+    // 一棟の建物に名称の記載がない場合はnull
+    readonly buildingName: RowFrame | null
 
     // 一棟の建物Table
     readonly tableFrame: TableFrame<WholeBuildingTableRow>
@@ -52,7 +53,7 @@ export class WholeBuildingTitleSection
         adjustment: FixFrame,
         locationMapNumber: FixFrame,
         location: RowFrame,
-        buildingName: RowFrame,
+        buildingName: RowFrame | null,
         tableFrame: TableFrame<WholeBuildingTableRow>,
     ) {
         this.rawSectionText = rawSectionText
@@ -96,7 +97,10 @@ export class WholeBuildingTitleSection
             FixFrame.fromRawSectionText(rawSectionText, '調製'),
             FixFrame.fromRawSectionText(rawSectionText, '所在図番号'),
             RowFrame.fromRawSectionText(rawSectionText, '所在'),
-            RowFrame.fromRawSectionText(rawSectionText, '建物の名称'),
+            // 見出し自体がない場合だけnull。見出しがあるのに解析できない場合はエラーを残す。
+            removeSpaces(rawSectionText).includes('┃建物の名称│')
+                ? RowFrame.fromRawSectionText(rawSectionText, '建物の名称')
+                : null,
             TableFrame.fromRawSectionText(
                 rawSectionText,
                 createWholeBuildingTableRow,

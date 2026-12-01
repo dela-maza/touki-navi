@@ -26,6 +26,7 @@ export function extractLabeledItems(text: string): LabeledItemExtraction {
     (match) => ({
       label: match[1],
       value: match[2],
+      index: match.index,
     })
   );
 
@@ -35,16 +36,22 @@ export function extractLabeledItems(text: string): LabeledItemExtraction {
       ? text
       : text.replace(LABELED_ITEM_PATTERN, "").replace(/^↩/, "");
 
-  // 残りの文字列から、値が次の行から始まる所有者・共有者だけを拾う。
+  // 値が次の行から始まる所有者・共有者も拾い、原文中の位置を記録する。
   const standaloneHolders = [
-    ...remainingAfterLabels.matchAll(STANDALONE_HOLDER_PATTERN),
+    ...text.matchAll(STANDALONE_HOLDER_PATTERN),
   ].map((match) => ({
     label: match[1],
     value: match[2].replace(/^↩[ \u3000]/, ""),
+    index: match.index,
   }));
 
+  // 二種類の項目を、原文に現れた順序へ戻す。
+  const items = [...labeledItems, ...standaloneHolders]
+    .sort((left, right) => left.index - right.index)
+    .map(({ label, value }) => ({ label, value }));
+
   return {
-    items: [...labeledItems, ...standaloneHolders],
+    items,
     remainingText:
       standaloneHolders.length === 0
         ? remainingAfterLabels

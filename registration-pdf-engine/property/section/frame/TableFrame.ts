@@ -34,7 +34,7 @@ export class TableFrame<TRow = unknown> {
    * 敷地権のように有効な値が列に複数ある場合はこちらの関数を利用する。
    *------------------------------------------------------------------------------------*/
   pickCurrentRows(
-    pickCells: (row: TRow) => readonly string[],
+    pickCells: (row: TRow) => readonly string[]
   ): readonly TRow[] {
     const currentRows: TRow[] = [];
 
@@ -76,18 +76,20 @@ export class TableFrame<TRow = unknown> {
   static fromRawSectionText<TRow>(
     rawSectionText: string,
     createRow: (cells: readonly string[]) => TRow,
-    headerPattern: RegExp = /┃①.+?┠/s, // 初期値は「┃①」　この法則は、権利部の順位番号では使えない
-    preserveLeadingSpaceColumnIndex?: number,
+    headerPattern: RegExp = /┃①.+?┠/s, // 初期値は「┃①」 この法則は、権利部の順位番号では使えない
+    preserveLeadingSpaceColumnIndex?: number
   ): TableFrame<TRow> {
     // Tableのヘッダーより後ろにある行部分（TableFrame文字列本体）を取得する
     const tableFrameText = TableFrame.pickTableFrameText(
       rawSectionText,
-      headerPattern,
+      headerPattern
     );
 
     // tableFrameTextから、マージ済みTableFrameのcells（配列の配列）を生成する。
     const mergedRows = TableFrame.splitRawRows(tableFrameText)
-      .map((rawRow) => TableFrame.parseRawRow(rawRow, preserveLeadingSpaceColumnIndex))
+      .map((rawRow) =>
+        TableFrame.parseRawRow(rawRow, preserveLeadingSpaceColumnIndex)
+      )
       .map(TableFrame.mergeRawRowLines);
 
     // 最初の物理行からTable全体の列数を取得する。
@@ -102,7 +104,7 @@ export class TableFrame<TRow = unknown> {
       if (row.length !== columnCount) {
         throw new Error(
           `TableFrameの列数が一致しません。` +
-            `期待値: ${columnCount}, 実際値: ${row.length}`,
+            `期待値: ${columnCount}, 実際値: ${row.length}`
         );
       }
     });
@@ -118,7 +120,7 @@ export class TableFrame<TRow = unknown> {
    *------------------------------------------------------------------------------------*/
   private static pickTableFrameText(
     rawSectionText: string,
-    headerPattern: RegExp,
+    headerPattern: RegExp
   ): string {
     // ┃① 地 番 │ ②地 目 │ ③ 地 積 ㎡ │ 原因及びその日付〔登記の日付〕 ┃
     // ┠
@@ -213,7 +215,7 @@ export class TableFrame<TRow = unknown> {
    *------------------------------------------------------------------------------------*/
   private static parseRawRow(
     rawRow: string,
-    preserveLeadingSpaceColumnIndex?: number,
+    preserveLeadingSpaceColumnIndex?: number
   ): readonly (readonly string[])[] {
     // ┃３５５番２２ │宅地 │ １４：８５│３５５番６から分筆 ┃
     // ┃ │ │ ： │〔昭和４７年６月１６日〕 ┃
@@ -224,7 +226,12 @@ export class TableFrame<TRow = unknown> {
         // ┃３５５番２２ │宅地 │ １４：８５│３５５番６から分筆 ┃
         // ,
         // ┃ │ │ ： │〔昭和４７年６月１６日〕 ┃
-        .map((rawLine) => TableFrame.parseRawLine(rawLine.trim(), preserveLeadingSpaceColumnIndex))
+        .map((rawLine) =>
+          TableFrame.parseRawLine(
+            rawLine.trim(),
+            preserveLeadingSpaceColumnIndex
+          )
+        )
     );
     // [
     //  ['３５５番２２' , '宅地' , '１４：８５' , '３５５番６から分筆']
@@ -236,7 +243,7 @@ export class TableFrame<TRow = unknown> {
   /** 1本の物理行からセルと列数を取得する。 */
   private static parseRawLine(
     rawLine: string,
-    preserveLeadingSpaceColumnIndex?: number,
+    preserveLeadingSpaceColumnIndex?: number
   ): readonly string[] {
     // ┃３５５番２２ │宅地 │ １４：８５│３５５番６から分筆 ┃
     const match = rawLine.match(/^┃(.*)┃$/);
@@ -246,16 +253,20 @@ export class TableFrame<TRow = unknown> {
     }
 
     // 指定列だけ行頭の字下げを残し、ほかの列は従来どおり余白を除く。
-    return match[1].split("│").map((cell, columnIndex) =>
-      columnIndex === preserveLeadingSpaceColumnIndex ? cell.trimEnd() : cell.trim(),
-    );
+    return match[1]
+      .split("│")
+      .map((cell, columnIndex) =>
+        columnIndex === preserveLeadingSpaceColumnIndex
+          ? cell.trimEnd()
+          : cell.trim()
+      );
   }
 
   /*------------------------------------------------------------------------------------
    * 複数の物理行を1本の論理行へまとめる。
    *------------------------------------------------------------------------------------*/
   private static mergeRawRowLines(
-    rawRowLines: readonly (readonly string[])[],
+    rawRowLines: readonly (readonly string[])[]
   ): readonly string[] {
     // 最初の物理行から、この論理行の列数を取得する。
     const columnCount = rawRowLines[0]?.length;
@@ -269,7 +280,7 @@ export class TableFrame<TRow = unknown> {
       if (line.length !== columnCount) {
         throw new Error(
           `TableFrameの列数が一致しません。` +
-            `期待値: ${columnCount}, 実際値: ${line.length}`,
+            `期待値: ${columnCount}, 実際値: ${line.length}`
         );
       }
     });
