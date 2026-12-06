@@ -1,5 +1,12 @@
+"use client";
+
+import { useState } from "react";
 import type { PropertyPdfAnalysis } from "../../../../../registration-pdf-engine";
 import { createRightRegistration } from "../../../../../registration-pdf-engine/property/object/right/row/createRightRegistration";
+import { BuildingTitleSection } from "../../../../../registration-pdf-engine/property/section/title/building/BuildingTitleSection";
+import { LandTitleSection } from "../../../../../registration-pdf-engine/property/section/title/land/LandTitleSection";
+import { WholeBuildingTitleSection } from "../../../../../registration-pdf-engine/property/section/title/wholeBuilding/WholeBuildingTitleSection";
+import { JurisdictionView } from "../../../jurisdiction/JurisdictionView";
 import type { SelectedRightRow } from "../../SelectedRightRow";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PropertyDescriptionView } from "./PropertyDescriptionView";
@@ -19,9 +26,17 @@ export function PropertyRegistrationView({
   setSelectedRow: (selectedRow: SelectedRightRow) => void;
 }) {
   const { registration, description } = analysis;
+  const [activeTab, setActiveTab] = useState("title");
+  const locationSection = registration.titleSections.find(
+    (section) =>
+      section instanceof LandTitleSection ||
+      section instanceof BuildingTitleSection ||
+      section instanceof WholeBuildingTitleSection,
+  );
+  const address = locationSection?.location.current ?? "";
 
   return (
-    <Tabs defaultValue="title" className={styles.document}>
+    <Tabs value={activeTab} onValueChange={setActiveTab} className={styles.document}>
       {/* 元の線型に戻す場合: variant="line" */}
       <TabsList variant="segmented" aria-label="登記内容の表示切替">
         <TabsTrigger value="title">表題部</TabsTrigger>
@@ -31,6 +46,7 @@ export function PropertyRegistrationView({
           <TabsTrigger value="jointCollateral">共同担保目録</TabsTrigger>
         )}
         <TabsTrigger value="description">不動産の表示</TabsTrigger>
+        <TabsTrigger value="jurisdiction">管轄法務局</TabsTrigger>
       </TabsList>
 
       <TabsContent value="title" className={styles.content}>
@@ -71,6 +87,9 @@ export function PropertyRegistrationView({
       )}
       <TabsContent value="description" className={styles.content}>
         <PropertyDescriptionView description={description} />
+      </TabsContent>
+      <TabsContent value="jurisdiction" className={styles.content} keepMounted>
+        <JurisdictionView address={address} active={activeTab === "jurisdiction"} />
       </TabsContent>
     </Tabs>
   );

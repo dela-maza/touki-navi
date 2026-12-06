@@ -1,0 +1,36 @@
+.table th {
+  padding: 5px 8px;
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--registration-inner-border);
+  border-bottom: 1px solid var(--registration-inner-border);
+  background: color-mix(in srgb, var(--accent) 65%, var(--background));
+  color: color-mix(in srgb, var(--foreground) 78%, var(--muted-foreground));
+  font-weight: normal;
+  text-align: center;
+}
+
+.table th:first-child {
+  border-left: 1px solid var(--border);
+}
+
+.table th:last-child {
+  border-right-color: var(--border);
+}
+
+.officeColumn {
+  width: 25%;
+}
+
+.officeSelection {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.officeSelection [data-slot="radio-group-item"] {
+  margin-top: 2px;
+}
+
+.hit {
+  background: color-mix(in srgb, #ffe17a 70%, var(--background));
+}
