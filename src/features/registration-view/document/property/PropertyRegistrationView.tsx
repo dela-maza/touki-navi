@@ -89,7 +89,7 @@ export function PropertyRegistrationView({
         <PropertyDescriptionView description={description} />
       </TabsContent>
       <TabsContent value="jurisdiction" className={styles.content} keepMounted>
-        <JurisdictionView address={address} active={activeTab === "jurisdiction"} />
+        <JurisdictionView address={address} />
       </TabsContent>
     </Tabs>
   );

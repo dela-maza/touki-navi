@@ -17,18 +17,12 @@ type SearchState =
   | { status: "error"; address: string; message: string };
 
 /** 表題部の所在を検索し、管轄法務局の候補を表示する。 */
-export function JurisdictionView({
-  address,
-  active,
-}: {
-  address: string;
-  active: boolean;
-}) {
+export function JurisdictionView({ address }: { address: string }) {
   const [state, setState] = useState<SearchState>({ status: "idle" });
 
   useEffect(() => {
-    // 現状は、管轄タブが開かれ、所在がある場合だけ検索する。
-    if (!active || !address) return;
+    // 所在が分かったら検索する。タブを開いているかどうかは条件にしない。
+    if (!address) return;
 
     // 別の住所に切り替わったとき、古い住所の通信と結果の反映を止める。
     const controller = new AbortController();
@@ -71,9 +65,9 @@ export function JurisdictionView({
         });
       });
 
-    // タブを離れるか住所が変わったら、進行中の通信を中止する。
+    // 住所が変わるかコンポーネントが外れたら、進行中の通信を中止する。
     return () => controller.abort();
-  }, [active, address]);
+  }, [address]);
 
   if (!address) return <p>表題部の所在を取得できません。</p>;
   if (state.status === "ready" && state.address === address) {
