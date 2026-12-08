@@ -74,9 +74,10 @@ export function RegistrationWorkspace({
         {file !== null && state.status === "ready" && view === "inspector" && (
           <RegistrationInspector analysis={state.analysis} />
         )}
-        {file !== null && state.status === "ready" && view === "document" && (
+        {(file === null ||
+          (state.status === "ready" && view === "document")) && (
           <PropertyRegistrationView
-            analysis={state.analysis}
+            analysis={file !== null && state.status === "ready" ? state.analysis : null}
             selectedRow={selectedRow}
             setSelectedRow={setSelectedRow}
           />

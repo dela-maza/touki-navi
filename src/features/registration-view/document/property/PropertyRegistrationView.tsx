@@ -21,13 +21,18 @@ export function PropertyRegistrationView({
   selectedRow,
   setSelectedRow,
 }: {
-  analysis: PropertyPdfAnalysis;
+  analysis: PropertyPdfAnalysis | null;
   selectedRow: SelectedRightRow | null;
   setSelectedRow: (selectedRow: SelectedRightRow) => void;
 }) {
-  const { registration, description } = analysis;
-  const [activeTab, setActiveTab] = useState("title");
-  const locationSection = registration.titleSections.find(
+  const { registration, description } = analysis ?? {
+    registration: null,
+    description: "",
+  };
+  const [activeTab, setActiveTab] = useState(
+    analysis === null ? "jurisdiction" : "title",
+  );
+  const locationSection = registration?.titleSections.find(
     (section) =>
       section instanceof LandTitleSection ||
       section instanceof BuildingTitleSection ||
@@ -39,57 +44,68 @@ export function PropertyRegistrationView({
     <Tabs value={activeTab} onValueChange={setActiveTab} className={styles.document}>
       {/* 元の線型に戻す場合: variant="line" */}
       <TabsList variant="segmented" aria-label="登記内容の表示切替">
-        <TabsTrigger value="title">表題部</TabsTrigger>
-        <TabsTrigger value="kou">権利部甲</TabsTrigger>
-        <TabsTrigger value="otsu">権利部乙</TabsTrigger>
-        {registration.jointCollateralSections.length > 0 && (
-          <TabsTrigger value="jointCollateral">共同担保目録</TabsTrigger>
+        {registration !== null && (
+          <>
+            <TabsTrigger value="title">表題部</TabsTrigger>
+            <TabsTrigger value="kou">権利部甲</TabsTrigger>
+            <TabsTrigger value="otsu">権利部乙</TabsTrigger>
+            {registration.jointCollateralSections.length > 0 && (
+              <TabsTrigger value="jointCollateral">共同担保目録</TabsTrigger>
+            )}
+            <TabsTrigger value="description">不動産の表示</TabsTrigger>
+          </>
         )}
-        <TabsTrigger value="description">不動産の表示</TabsTrigger>
         <TabsTrigger value="jurisdiction">管轄法務局</TabsTrigger>
       </TabsList>
 
-      <TabsContent value="title" className={styles.content}>
-        <PropertyTitleView registration={registration} />
-      </TabsContent>
-      <TabsContent value="kou" className={styles.content}>
-        {registration.kouSection === null ? (
-          <p>甲区の登記はありません。</p>
-        ) : (
-          <RightRegistrationTable
-            rightSection={registration.kouSection}
-            rightRegistration={createRightRegistration(registration.kouSection)}
-            selectedRow={selectedRow}
-            setSelectedRow={setSelectedRow}
-          />
-        )}
-      </TabsContent>
-      <TabsContent value="otsu" className={styles.content}>
-        {registration.otsuSection === null ? (
-          <p>乙区の登記はありません。</p>
-        ) : (
-          <RightRegistrationTable
-            rightSection={registration.otsuSection}
-            rightRegistration={createRightRegistration(
-              registration.otsuSection
+      {registration !== null && (
+        <>
+          <TabsContent value="title" className={styles.content}>
+            <PropertyTitleView registration={registration} />
+          </TabsContent>
+          <TabsContent value="kou" className={styles.content}>
+            {registration.kouSection === null ? (
+              <p>甲区の登記はありません。</p>
+            ) : (
+              <RightRegistrationTable
+                rightSection={registration.kouSection}
+                rightRegistration={createRightRegistration(registration.kouSection)}
+                selectedRow={selectedRow}
+                setSelectedRow={setSelectedRow}
+              />
             )}
-            selectedRow={selectedRow}
-            setSelectedRow={setSelectedRow}
-          />
-        )}
-      </TabsContent>
-      {registration.jointCollateralSections.length > 0 && (
-        <TabsContent value="jointCollateral" className={styles.content}>
-          <JointCollateralRegistrationTable
-            sections={registration.jointCollateralSections}
-          />
-        </TabsContent>
+          </TabsContent>
+          <TabsContent value="otsu" className={styles.content}>
+            {registration.otsuSection === null ? (
+              <p>乙区の登記はありません。</p>
+            ) : (
+              <RightRegistrationTable
+                rightSection={registration.otsuSection}
+                rightRegistration={createRightRegistration(
+                  registration.otsuSection
+                )}
+                selectedRow={selectedRow}
+                setSelectedRow={setSelectedRow}
+              />
+            )}
+          </TabsContent>
+          {registration.jointCollateralSections.length > 0 && (
+            <TabsContent value="jointCollateral" className={styles.content}>
+              <JointCollateralRegistrationTable
+                sections={registration.jointCollateralSections}
+              />
+            </TabsContent>
+          )}
+          <TabsContent value="description" className={styles.content}>
+            <PropertyDescriptionView description={description} />
+          </TabsContent>
+        </>
       )}
-      <TabsContent value="description" className={styles.content}>
-        <PropertyDescriptionView description={description} />
-      </TabsContent>
       <TabsContent value="jurisdiction" className={styles.content} keepMounted>
-        <JurisdictionView address={address} />
+        <JurisdictionView
+          initialAddress={address}
+          autoFocus={analysis === null}
+        />
       </TabsContent>
     </Tabs>
   );
