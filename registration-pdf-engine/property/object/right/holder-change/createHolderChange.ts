@@ -1,7 +1,6 @@
 import type { RightTableRow } from "../../../section/right/RightTableRow";
-import { createRegisteredHolder } from "../registered-person/holder/createRegisteredHolder";
-import { HolderLocationType } from "../registered-person/HolderLocationType";
-import { HolderNameType } from "../registered-person/HolderNameType";
+import { createRegisteredHolder } from "../registered-person/createRegisteredHolder";
+import { HolderLocationType, HolderNameType } from "./holderChangeLabels";
 import { removeSpaces } from "../../../../../shared/text/removeSpaces";
 import { parsePurpose } from "../row/purpose/parsePurpose";
 import { parseRank } from "../row/rank/parseRank";

@@ -1,6 +1,5 @@
 import { removeSpaces } from '../../../../../shared/text/removeSpaces'
-import { HolderLocationType } from '../registered-person/HolderLocationType'
-import { HolderNameType } from '../registered-person/HolderNameType'
+import { HolderLocationType, HolderNameType } from './holderChangeLabels'
 import type { HolderChange } from './HolderChange'
 
 export type HolderChangeField = 'name' | 'address'

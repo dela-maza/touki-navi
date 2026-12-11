@@ -8,6 +8,7 @@ import { LandTitleSection } from "../../../../../registration-pdf-engine/propert
 import { WholeBuildingTitleSection } from "../../../../../registration-pdf-engine/property/section/title/wholeBuilding/WholeBuildingTitleSection";
 import { JurisdictionView } from "../../../jurisdiction/JurisdictionView";
 import type { SelectedRightRow } from "../../SelectedRightRow";
+import { Switch } from "@/components/ui/switch";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PropertyDescriptionView } from "./PropertyDescriptionView";
 import { PropertyTitleView } from "./sections/title/PropertyTitleView";
@@ -30,8 +31,9 @@ export function PropertyRegistrationView({
     description: "",
   };
   const [activeTab, setActiveTab] = useState(
-    analysis === null ? "jurisdiction" : "title",
+    analysis === null ? "jurisdiction" : "title", // 解析がない場合は、管轄法務局の検索タブを開く
   );
+  const [applicationMode, setApplicationMode] = useState(false);
   const locationSection = registration?.titleSections.find(
     (section) =>
       section instanceof LandTitleSection ||
@@ -42,21 +44,35 @@ export function PropertyRegistrationView({
 
   return (
     <Tabs value={activeTab} onValueChange={setActiveTab} className={styles.document}>
-      {/* 元の線型に戻す場合: variant="line" */}
-      <TabsList variant="segmented" aria-label="登記内容の表示切替">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        {/* 元の線型に戻す場合: variant="line" */}
+        <TabsList variant="segmented" aria-label="登記内容の表示切替">
+          {registration !== null && (
+            <>
+              <TabsTrigger value="title">表題部</TabsTrigger>
+              <TabsTrigger value="kou">権利部甲</TabsTrigger>
+              <TabsTrigger value="otsu">権利部乙</TabsTrigger>
+              {registration.jointCollateralSections.length > 0 && (
+                <TabsTrigger value="jointCollateral">共同担保目録</TabsTrigger>
+              )}
+              <TabsTrigger value="description">不動産の表示</TabsTrigger>
+            </>
+          )}
+          <TabsTrigger value="jurisdiction">管轄法務局</TabsTrigger>
+        </TabsList>
         {registration !== null && (
-          <>
-            <TabsTrigger value="title">表題部</TabsTrigger>
-            <TabsTrigger value="kou">権利部甲</TabsTrigger>
-            <TabsTrigger value="otsu">権利部乙</TabsTrigger>
-            {registration.jointCollateralSections.length > 0 && (
-              <TabsTrigger value="jointCollateral">共同担保目録</TabsTrigger>
-            )}
-            <TabsTrigger value="description">不動産の表示</TabsTrigger>
-          </>
+          <div className="flex items-center gap-2">
+            <label htmlFor="application-mode" className="text-sm">
+              申請書作成モード
+            </label>
+            <Switch
+              id="application-mode"
+              checked={applicationMode}
+              onCheckedChange={setApplicationMode}
+            />
+          </div>
         )}
-        <TabsTrigger value="jurisdiction">管轄法務局</TabsTrigger>
-      </TabsList>
+      </div>
 
       {registration !== null && (
         <>

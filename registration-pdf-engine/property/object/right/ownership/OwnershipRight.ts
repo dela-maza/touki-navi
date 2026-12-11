@@ -1,4 +1,4 @@
-import type { RegisteredHolder } from "../registered-person/holder/RegisteredHolder";
+import type { RegisteredHolder } from "../registered-person/RegisteredHolder";
 import { RightType } from "../constants/RightType";
 import { Right } from "../Right";
 

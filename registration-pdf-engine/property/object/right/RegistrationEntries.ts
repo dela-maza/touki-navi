@@ -1,10 +1,6 @@
 import type { RightRegistrationRow } from "./row/RightRegistrationRow";
-import type { RegisteredHolder } from "./registered-person/holder/RegisteredHolder";
-import { createRegisteredHolder } from "./registered-person/holder/createRegisteredHolder";
-import {
-  getFieldsNeedingChange,
-  HolderField,
-} from "./registered-person/holder/getFieldsNeedingChange";
+import type { RegisteredHolder } from "./registered-person/RegisteredHolder";
+import { createRegisteredHolder } from "./registered-person/createRegisteredHolder";
 import { extractDescendants } from "./row/rowRelations";
 import { createHolderChanges } from "./holder-change/createHolderChanges";
 import { findHolderChangeValue } from "./holder-change/findHolderChangeValue";
@@ -49,6 +45,16 @@ function createEntriesFromRow(row: RightRegistrationRow): RegistrationEntry[] {
         : { ...holder.share, originalText: holder.share.originalText.trim() },
     },
   }));
+}
+
+type HolderField = 'address' | 'name'
+
+/** 下線が残る氏名・住所を、変更登記で確認すべき項目として返す。 */
+function getFieldsNeedingChange(holder: RegisteredHolder): HolderField[] {
+  const fields: HolderField[] = []
+  if (holder.address.includes('_')) fields.push('address')
+  if (holder.name.includes('_')) fields.push('name')
+  return fields
 }
 
 /** 下線のある氏名・住所を、起点行の子孫に記された名変で更新する。 */
