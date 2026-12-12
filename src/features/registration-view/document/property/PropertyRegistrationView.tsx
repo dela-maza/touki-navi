@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { PropertyPdfAnalysis } from "../../../../../registration-pdf-engine";
-import { createRightRegistration } from "../../../../../registration-pdf-engine/property/object/right/row/createRightRegistration";
+import { createRightRegistration } from "../../../../../registration-pdf-engine/property/right/record/createRightRegistration";
 import { BuildingTitleSection } from "../../../../../registration-pdf-engine/property/section/title/building/BuildingTitleSection";
 import { LandTitleSection } from "../../../../../registration-pdf-engine/property/section/title/land/LandTitleSection";
 import { WholeBuildingTitleSection } from "../../../../../registration-pdf-engine/property/section/title/wholeBuilding/WholeBuildingTitleSection";

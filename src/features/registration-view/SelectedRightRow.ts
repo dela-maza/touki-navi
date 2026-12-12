@@ -1,5 +1,5 @@
 import type { RightSection } from "../../../registration-pdf-engine/property/section/right/RightSection";
-import type { RightRegistrationRow } from "../../../registration-pdf-engine/property/object/right/row/RightRegistrationRow";
+import type { RightRegistrationRow } from "../../../registration-pdf-engine/property/right/record/RightRegistration";
 import type { RegisteredHolder } from "../../../registration-pdf-engine/property/object/right/registered-person/RegisteredHolder";
 
 /** 画面で選択した権利部の行と、その行を特定するための情報。 */

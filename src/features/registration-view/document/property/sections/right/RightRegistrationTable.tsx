@@ -1,10 +1,10 @@
 import type { MouseEvent } from "react";
 import type { RightSection } from "../../../../../../../registration-pdf-engine/property/section/right/RightSection";
-import { findRowById, type RightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/row/RightRegistration";
+import { findRowById, type RightRegistration } from "../../../../../../../registration-pdf-engine/property/right/record/RightRegistration";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/section/SectionType";
 import type { SelectedRightRow } from "../../../../SelectedRightRow";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
-import { createRegistrationEntries } from "../../../../../../../registration-pdf-engine/property/object/right/RegistrationEntries";
+import { createRegistrationEntries } from "../../../../../../../registration-pdf-engine/property/object/right/__RegistrationEntries";
 
 const BASE_COLUMN_COUNT = 25;
 
@@ -34,9 +34,9 @@ export function RightRegistrationTable({
     const row = findRowById(rightRegistration, id);
     if (!row) return;
 
-    const entries = createRegistrationEntries(rightRegistration.rows)
-      .filter((entry) => entry.row.id === row.id);
-    const validHolders = row.createsRight && entries.length > 0 &&
+    const entries = createRegistrationEntries(rightRegistration)
+      .filter((entry) => entry.row === row);
+    const validHolders = entries.length > 0 &&
       entries.every((entry) => entry.holder !== null)
       ? entries.map((entry) => entry.holder!)
       : null;
@@ -76,13 +76,16 @@ export function RightRegistrationTable({
           </tr>
 
           {rightSection.tableFrame.rows.map((row, rowIndex) => {
-            const objectId = rightRegistration?.rows.find(
-              (objectRow) => objectRow.row === row,
-            )?.id;
+            const objectRow = rightRegistration?.rows.find(
+              (parsedRow) => parsedRow.row === row,
+            );
+            const objectId = objectRow
+              ? rightRegistration?.getRowId(objectRow) ?? undefined
+              : undefined;
             const isSelected =
               objectId !== undefined &&
               selectedRow?.sectionType === rightSection.sectionType &&
-              selectedRow.row.id === objectId;
+              selectedRow.row.row === row;
             const nextRow = rightSection.tableFrame.rows[rowIndex + 1];
             const continuesToSupplementaryRegistration =
               nextRow !== undefined && isSupplementaryRank(nextRow.rankNumber);

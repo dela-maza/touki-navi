@@ -2,20 +2,16 @@ import type { RightTableRow } from "../../../section/right/RightTableRow";
 import { createRegisteredHolder } from "../registered-person/createRegisteredHolder";
 import { HolderLocationType, HolderNameType } from "./holderChangeLabels";
 import { removeSpaces } from "../../../../../shared/text/removeSpaces";
-import { parsePurpose } from "../row/purpose/parsePurpose";
-import { parseRank } from "../row/rank/parseRank";
-import { RankType } from "../row/rank/RankType";
+import { Purpose } from "../../../right/record/purpose/Purpose";
+import { Rank } from "../../../right/record/rank/Rank";
 import type { HolderChange } from "./HolderChange";
-import type { Purpose } from "../row/purpose/Purpose";
 
 /** 付記行の事項欄から、原因・一人分の名義人情報・残りの項目を取り出す。 */
 export function createHolderChange(row: RightTableRow): HolderChange | null {
-  const rank = parseRank(row.rankNumber);
-  if (rank === null) return null;
-  const rankType = rank.items[rank.items.length - 1].type;
-  if (rankType === RankType.MAIN) return null;
+  const rank = Rank.fromText(row.rankNumber);
+  if (rank === null || rank.isMain) return null;
 
-  const purpose: Purpose = parsePurpose(row.registrationPurpose);
+  const purpose = Purpose.fromText(row.registrationPurpose);
   if (
     (purpose.action !== "登記名義人変更" &&
       purpose.action !== "登記名義人更正")

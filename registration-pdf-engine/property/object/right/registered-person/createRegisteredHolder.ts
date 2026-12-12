@@ -2,7 +2,7 @@ import { parseRegisteredShare } from "../../../../../shared/share/parseRegistere
 import { createPerson } from "./createPerson";
 import { parseCompanyCorporateNumber } from "./pickCompanyCorporateNumber";
 import { splitNameThenAddress } from "./splitNameAndAddress";
-import { CorporateHolder, IndividualHolder, type RegisteredHolder } from "./RegisteredHolder";
+import type { RegisteredHolder } from "./RegisteredHolder";
 
 /** 共有者一人分を切り出した原文。持分の物理改行と字下げも残す。 */
 type SharedPersonText = {
@@ -61,14 +61,9 @@ function createSharedHolder(raw: SharedPersonText): RegisteredHolder | null {
   const share = parseRegisteredShare(raw.shareRaw);
   if (person === null || share === null) return null;
   if (person.kind === "corporate") {
-    return new CorporateHolder(
-      { ...person, companyCorporateNumber: corporateNumber.number },
-      share,
-    );
+    return { ...person, companyCorporateNumber: corporateNumber.number, share };
   }
-  return corporateNumber.number === null
-    ? new IndividualHolder(person, share)
-    : null;
+  return corporateNumber.number === null ? { ...person, share } : null;
 }
 
 /** 一人分の名称に続く会社法人等番号を切り離す。番号が不正なら null。 */
@@ -120,17 +115,18 @@ export function createRegisteredHolder(
     if (person === null) return null;
     if (person.kind === "corporate") {
       return [
-        new CorporateHolder(
-          { ...person, companyCorporateNumber: separatedNumber.number },
-          null,
+        {
+          ...person,
+          companyCorporateNumber: separatedNumber.number,
+          share: null,
           handlingBranch,
-        ),
+        },
       ];
     }
 
     // 法人の付記情報があるのに個人と判定した場合は採用しない。
     return handlingBranch === null && separatedNumber.number === null
-      ? [new IndividualHolder(person, null)]
+      ? [{ ...person, share: null }]
       : null;
   }
 

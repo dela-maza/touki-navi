@@ -1,6 +1,7 @@
 import { ActionType } from "../constants/ActionType";
 import { RightType } from "../constants/RightType";
-import type { RightRegistrationRow } from "../row/RightRegistrationRow";
+import { OwnershipRight } from "../../../right/ownership/OwnershipRight";
+import type { RightRegistrationRow } from "../../../right/record/RightRegistration";
 
 /**
  * 現在の甲区から、単独所有なら true、共有なら false を返す。
@@ -23,9 +24,9 @@ export function isSoleOwnership(
       (tag) => tag.kind === "action" && tag.value === ActionType.CORRECTION
     );
 
-    // 保存・移転は isBaseRow、更正は action タグで拾う。
+    // 保存・移転は所有権の起点判定、更正は action タグで拾う。
     // 名変や処分の制限は、所有形態を決める行として扱わない。
-    if (!isOwnership || (!row.createsRight && !isCorrection)) continue;
+    if (!isOwnership || (!OwnershipRight.isOwnershipStartingRow(row) && !isCorrection)) continue;
 
     const records = row.matter.records;
     const hasOwner = Object.hasOwn(records, "所有者");

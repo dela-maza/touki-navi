@@ -4,7 +4,7 @@ import { TableFrame } from "../../../../../../../registration-pdf-engine/propert
 import { RightSection } from "../../../../../../../registration-pdf-engine/property/section/right/RightSection";
 import { createRightTableRow } from "../../../../../../../registration-pdf-engine/property/section/right/RightTableRow";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/section/SectionType";
-import { createRightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/row/createRightRegistration";
+import { createRightRegistration } from "../../../../../../../registration-pdf-engine/property/right/record/createRightRegistration";
 import { RightRegistrationTable } from "./RightRegistrationTable";
 
 describe("RightRegistrationTable", () => {

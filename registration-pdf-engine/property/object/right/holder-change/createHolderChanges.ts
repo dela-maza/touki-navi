@@ -1,5 +1,5 @@
 import { ActionType } from '../constants/ActionType'
-import type { RightRegistrationRow } from '../row/RightRegistrationRow'
+import type { RightRegistrationRow } from '../../../right/record/RightRegistration'
 import { createHolderChange } from './createHolderChange'
 import type { HolderChange } from './HolderChange'
 
