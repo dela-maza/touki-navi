@@ -1,17 +1,17 @@
 import {Fragment, type ReactNode} from 'react'
-import type {TitleSection} from '../../../../../../../registration-pdf-engine/property/section/title/TitleSection'
+import type {TitleSection} from '../../../../../../../registration-pdf-engine/property/physical/section/title/TitleSection'
 import {
     ExclusivePartTitleSection,
-} from '../../../../../../../registration-pdf-engine/property/section/title/exclusivePart/ExclusivePartTitleSection'
+} from '../../../../../../../registration-pdf-engine/property/physical/section/title/exclusivePart/ExclusivePartTitleSection'
 import {
     SiteRightLandTitleSection,
-} from '../../../../../../../registration-pdf-engine/property/section/title/siteRightLand/SiteRightLandTitleSection'
+} from '../../../../../../../registration-pdf-engine/property/physical/section/title/siteRightLand/SiteRightLandTitleSection'
 import {
     SiteRightTitleSection,
-} from '../../../../../../../registration-pdf-engine/property/section/title/siteRight/SiteRightTitleSection'
+} from '../../../../../../../registration-pdf-engine/property/physical/section/title/siteRight/SiteRightTitleSection'
 import {
     WholeBuildingTitleSection,
-} from '../../../../../../../registration-pdf-engine/property/section/title/wholeBuilding/WholeBuildingTitleSection'
+} from '../../../../../../../registration-pdf-engine/property/physical/section/title/wholeBuilding/WholeBuildingTitleSection'
 import {ExclusivePartTableBody} from './condominium/ExclusivePartTableBody'
 import {SiteRightLandTableBody} from './condominium/SiteRightLandTableBody'
 import {SiteRightTableBody} from './condominium/SiteRightTableBody'

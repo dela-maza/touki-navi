@@ -1,10 +1,10 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { TableFrame } from "../../../../../../../registration-pdf-engine/property/section/frame/TableFrame";
-import { RightSection } from "../../../../../../../registration-pdf-engine/property/section/right/RightSection";
-import { createRightTableRow } from "../../../../../../../registration-pdf-engine/property/section/right/RightTableRow";
-import { SectionType } from "../../../../../../../registration-pdf-engine/property/section/SectionType";
-import { createRightRegistration } from "../../../../../../../registration-pdf-engine/property/right/record/createRightRegistration";
+import { TableFrame } from "../../../../../../../registration-pdf-engine/property/physical/frame/TableFrame";
+import { RightSection } from "../../../../../../../registration-pdf-engine/property/physical/section/right/RightSection";
+import { createRightTableRow } from "../../../../../../../registration-pdf-engine/property/physical/section/right/RightTableRow";
+import { SectionType } from "../../../../../../../registration-pdf-engine/property/physical/section/SectionType";
+import { createRightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/registration/createRightRegistration";
 import { RightRegistrationTable } from "./RightRegistrationTable";
 
 describe("RightRegistrationTable", () => {

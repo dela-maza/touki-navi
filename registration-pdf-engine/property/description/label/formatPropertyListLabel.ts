@@ -4,7 +4,7 @@ import {
   ExclusivePartTitleSection,
   LandTitleSection,
   WholeBuildingTitleSection,
-} from "../../section";
+} from "../../physical/section";
 
 /** 不動産一覧に表示するラベル。申請書・添付書類の物件表示には使用しない。 */
 export function formatPropertyListLabel(

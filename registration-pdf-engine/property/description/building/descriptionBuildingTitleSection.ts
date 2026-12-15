@@ -1,7 +1,7 @@
 import {descriptionFloorArea} from '../area/descriptionFloorArea'
 import type {
     BuildingTableRow,
-} from '../../section/title/building/BuildingTableRow'
+} from '../../physical/section/title/building/BuildingTableRow'
 
 // 登記申請書の不動産の表示に使用するラベル欄の全角文字数
 const LABEL_COLUMN_WIDTH = 6

@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { SectionType } from '../../section/SectionType'
-import { createRightTableRow } from '../../section/right/RightTableRow'
-import { RightRegistration } from '../../right/record/RightRegistration'
-import { TableFrame } from '../../section/frame/TableFrame'
-import { RightSection } from '../../section/right/RightSection'
+import { SectionType } from '../../physical/section/SectionType'
+import { createRightTableRow } from '../../physical/section/right/RightTableRow'
+import { RightRegistration } from './registration/RightRegistration'
+import { TableFrame } from '../../physical/frame/TableFrame'
+import { RightSection } from '../../physical/section/right/RightSection'
 import { createRegistrationEntries } from './__RegistrationEntries'
 
 describe('createRegistrationEntries', () => {

@@ -1,6 +1,6 @@
 import { toHalfWidthDigits } from '../../../../../shared/text/convertDigits'
 import { removeSpaces } from '../../../../../shared/text/removeSpaces'
-import type { MatterRecord } from '../../../section/right/MatterRecord'
+import type { MatterRecord } from '../../../physical/section/right/MatterRecord'
 
 /** 事項欄に記載された12桁の会社法人等番号を取得する。記載がなければ null。 */
 export function pickCompanyCorporateNumber(

@@ -1,6 +1,6 @@
 import type {
     SiteRightLandTitleSection,
-} from '../../../../../../../../registration-pdf-engine/property/section/title/siteRightLand/SiteRightLandTitleSection'
+} from '../../../../../../../../registration-pdf-engine/property/physical/section/title/siteRightLand/SiteRightLandTitleSection'
 import {renderArea} from '../../renderArea'
 import {renderRegistrationCellText} from '../../renderRegistrationCellText'
 

@@ -1,6 +1,7 @@
 /** 登記の目的に記された行為・処分の類型。原文や主登記・付記登記の区別とは別に保持する。 */
 export const ActionType = {
   ESTABLISHMENT: '設定',
+  PLEDGE: '質入',
   PRESERVATION: '保存',
   TRANSFER: '移転',
   CHANGE: '変更',
@@ -16,3 +17,10 @@ export const ActionType = {
 } as const
 
 export type ActionType = typeof ActionType[keyof typeof ActionType]
+
+const ACTION_TYPES_BY_LENGTH = Object.values(ActionType)
+  .sort((a, b) => b.length - a.length)
+
+export function findActionAtEnd(text: string): ActionType | null {
+  return ACTION_TYPES_BY_LENGTH.find((action) => text.endsWith(action)) ?? null
+}

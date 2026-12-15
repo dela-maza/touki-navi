@@ -1,4 +1,4 @@
-import type { JointCollateralSection } from "../../../../../../../registration-pdf-engine/property/section/jointCollateral/JointCollateralSection";
+import type { JointCollateralSection } from "../../../../../../../registration-pdf-engine/property/physical/section/jointCollateral/JointCollateralSection";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
 import styles from "./JointCollateralRegistrationTable.module.css";
 

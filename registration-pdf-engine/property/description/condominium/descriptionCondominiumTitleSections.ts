@@ -3,16 +3,16 @@ import {normalizeArea} from '../../area/normalizeArea'
 import {removeSpaces} from '../../../../shared/text/removeSpaces'
 import type {
     ExclusivePartTitleSection,
-} from '../../section/title/exclusivePart/ExclusivePartTitleSection'
+} from '../../physical/section/title/exclusivePart/ExclusivePartTitleSection'
 import type {
     SiteRightTitleSection,
-} from '../../section/title/siteRight/SiteRightTitleSection'
+} from '../../physical/section/title/siteRight/SiteRightTitleSection'
 import type {
     SiteRightLandTitleSection,
-} from '../../section/title/siteRightLand/SiteRightLandTitleSection'
+} from '../../physical/section/title/siteRightLand/SiteRightLandTitleSection'
 import type {
     WholeBuildingTitleSection,
-} from '../../section/title/wholeBuilding/WholeBuildingTitleSection'
+} from '../../physical/section/title/wholeBuilding/WholeBuildingTitleSection'
 
 // 見出し下の各項目を揃える全角8文字幅のラベル欄
 const LABEL_COLUMN_WIDTH = 8

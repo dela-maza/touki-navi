@@ -1,6 +1,6 @@
 import type {
     ExclusivePartTitleSection,
-} from '../../../../../../../../registration-pdf-engine/property/section/title/exclusivePart/ExclusivePartTitleSection'
+} from '../../../../../../../../registration-pdf-engine/property/physical/section/title/exclusivePart/ExclusivePartTitleSection'
 import {renderArea} from '../../renderArea'
 import {renderRegistrationCellText} from '../../renderRegistrationCellText'
 

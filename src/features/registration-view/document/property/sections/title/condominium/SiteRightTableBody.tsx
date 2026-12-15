@@ -1,6 +1,6 @@
 import type {
     SiteRightTitleSection,
-} from '../../../../../../../../registration-pdf-engine/property/section/title/siteRight/SiteRightTitleSection'
+} from '../../../../../../../../registration-pdf-engine/property/physical/section/title/siteRight/SiteRightTitleSection'
 import {renderRegistrationCellText} from '../../renderRegistrationCellText'
 
 type SiteRightTableBodyProps = {

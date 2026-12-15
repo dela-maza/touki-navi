@@ -1,7 +1,7 @@
 import { ActionType } from "../constants/ActionType";
 import { RightType } from "../constants/RightType";
-import { OwnershipRight } from "../../../right/ownership/OwnershipRight";
-import type { RightRegistrationRow } from "../../../right/record/RightRegistration";
+import { OwnershipRight } from "../model/ownership/OwnershipRight";
+import type { RightRegistrationRow } from "../registration/RightRegistration";
 
 /**
  * 現在の甲区から、単独所有なら true、共有なら false を返す。

@@ -1,6 +1,6 @@
 import type {
     BuildingTitleSection,
-} from '../../../../../../../registration-pdf-engine/property/section/title/building/BuildingTitleSection'
+} from '../../../../../../../registration-pdf-engine/property/physical/section/title/building/BuildingTitleSection'
 import {renderArea} from '../renderArea'
 import {renderRegistrationCellText} from '../renderRegistrationCellText'
 

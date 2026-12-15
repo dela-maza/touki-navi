@@ -1,6 +1,6 @@
 import type {
     WholeBuildingTitleSection,
-} from '../../../../../../../../registration-pdf-engine/property/section/title/wholeBuilding/WholeBuildingTitleSection'
+} from '../../../../../../../../registration-pdf-engine/property/physical/section/title/wholeBuilding/WholeBuildingTitleSection'
 import {renderArea} from '../../renderArea'
 import {renderRegistrationCellText} from '../../renderRegistrationCellText'
 

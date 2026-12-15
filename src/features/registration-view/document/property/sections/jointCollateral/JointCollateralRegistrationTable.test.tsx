@@ -1,8 +1,8 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import { FixFrame } from "../../../../../../../registration-pdf-engine/property/section/frame/FixFrame";
-import { TableFrame } from "../../../../../../../registration-pdf-engine/property/section/frame/TableFrame";
-import { JointCollateralSection } from "../../../../../../../registration-pdf-engine/property/section/jointCollateral/JointCollateralSection";
+import { FixFrame } from "../../../../../../../registration-pdf-engine/property/physical/frame/FixFrame";
+import { TableFrame } from "../../../../../../../registration-pdf-engine/property/physical/frame/TableFrame";
+import { JointCollateralSection } from "../../../../../../../registration-pdf-engine/property/physical/section/jointCollateral/JointCollateralSection";
 import { JointCollateralRegistrationTable } from "./JointCollateralRegistrationTable";
 
 describe("JointCollateralRegistrationTable", () => {

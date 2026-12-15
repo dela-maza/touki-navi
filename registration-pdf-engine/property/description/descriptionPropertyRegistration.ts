@@ -6,7 +6,7 @@ import {
   SiteRightLandTitleSection,
   SiteRightTitleSection,
   WholeBuildingTitleSection,
-} from "../section";
+} from "../physical/section";
 import { descriptionCondominiumTitleSections } from "./condominium/descriptionCondominiumTitleSections";
 
 /** 不動産種別に対応する表題部から表示用文字列を生成する。 */

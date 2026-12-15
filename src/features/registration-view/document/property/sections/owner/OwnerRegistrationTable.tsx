@@ -1,4 +1,4 @@
-import type {OwnerSection} from '../../../../../../../registration-pdf-engine/property/section/owner/OwnerSection'
+import type {OwnerSection} from '../../../../../../../registration-pdf-engine/property/physical/section/owner/OwnerSection'
 import {renderRegistrationCellText} from '../renderRegistrationCellText'
 
 const BASE_COLUMN_COUNT = 25

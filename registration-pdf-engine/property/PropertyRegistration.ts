@@ -3,7 +3,7 @@ import type {
   OwnerSection,
   RightSection,
   TitleSection,
-} from "./section";
+} from "./physical/section";
 import {
   createTitleSection,
   detectPropertySectionType,
@@ -12,13 +12,23 @@ import {
   OwnerSection as OwnerSectionClass,
   RightSection as RightSectionClass,
   SectionType,
-} from "./section";
+} from "./physical/section";
 import { Registration } from "../registration/Registration";
 import { removeSpaces } from "../../shared/text/removeSpaces";
 import { stringifyRegistrationJson } from "../registration/stringifyRegistrationJson";
 import { NormalizedPdfParser } from "../pdf/parser/NormalizedPdfParser";
-import { PropertyRegistrationType } from "./PropertyRegistrationType";
 import { pickPropertyNumber } from "./pickPropertyNumber";
+
+/** 登記簿全体の不動産種別。 */
+export const PropertyRegistrationType = {
+  LAND: "一般土地",
+  BUILDING: "一般建物",
+  CONDOMINIUM: "区分建物",
+  CONDOMINIUM_WITH_SITE_RIGHT: "敷地権付区分建物",
+} as const;
+
+export type PropertyRegistrationType =
+  (typeof PropertyRegistrationType)[keyof typeof PropertyRegistrationType];
 
 /*------------------------------------------------------------------------------------
  * 不動産登記謄本

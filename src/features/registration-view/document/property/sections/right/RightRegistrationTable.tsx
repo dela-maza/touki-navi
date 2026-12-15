@@ -1,7 +1,7 @@
 import type { MouseEvent } from "react";
-import type { RightSection } from "../../../../../../../registration-pdf-engine/property/section/right/RightSection";
-import { findRowById, type RightRegistration } from "../../../../../../../registration-pdf-engine/property/right/record/RightRegistration";
-import { SectionType } from "../../../../../../../registration-pdf-engine/property/section/SectionType";
+import type { RightSection } from "../../../../../../../registration-pdf-engine/property/physical/section/right/RightSection";
+import { findRowById, type RightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistration";
+import { SectionType } from "../../../../../../../registration-pdf-engine/property/physical/section/SectionType";
 import type { SelectedRightRow } from "../../../../SelectedRightRow";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
 import { createRegistrationEntries } from "../../../../../../../registration-pdf-engine/property/object/right/__RegistrationEntries";

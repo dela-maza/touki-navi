@@ -1,11 +1,11 @@
 import {describe, expect, it} from 'vitest'
-import {FixFrame} from '../../section/frame/FixFrame'
-import {RowFrame} from '../../section/frame/RowFrame'
-import {TableFrame} from '../../section/frame/TableFrame'
-import {ExclusivePartTitleSection} from '../../section/title/exclusivePart/ExclusivePartTitleSection'
-import {SiteRightTitleSection} from '../../section/title/siteRight/SiteRightTitleSection'
-import {SiteRightLandTitleSection} from '../../section/title/siteRightLand/SiteRightLandTitleSection'
-import {WholeBuildingTitleSection} from '../../section/title/wholeBuilding/WholeBuildingTitleSection'
+import {FixFrame} from '../../physical/frame/FixFrame'
+import {RowFrame} from '../../physical/frame/RowFrame'
+import {TableFrame} from '../../physical/frame/TableFrame'
+import {ExclusivePartTitleSection} from '../../physical/section/title/exclusivePart/ExclusivePartTitleSection'
+import {SiteRightTitleSection} from '../../physical/section/title/siteRight/SiteRightTitleSection'
+import {SiteRightLandTitleSection} from '../../physical/section/title/siteRightLand/SiteRightLandTitleSection'
+import {WholeBuildingTitleSection} from '../../physical/section/title/wholeBuilding/WholeBuildingTitleSection'
 import {descriptionCondominiumTitleSections} from './descriptionCondominiumTitleSections'
 
 describe('descriptionCondominiumTitleSections', () => {

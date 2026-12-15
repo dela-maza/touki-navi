@@ -1,7 +1,7 @@
 import {formatArea} from '../../area/formatArea'
 import type {
     LandTableRow,
-} from '../../section/title/land/LandTableRow'
+} from '../../physical/section/title/land/LandTableRow'
 
 // 登記申請書の不動産の表示に使用する全角空白
 const LABEL_SEPARATOR = '　　　'

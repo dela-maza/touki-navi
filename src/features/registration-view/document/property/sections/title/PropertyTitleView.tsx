@@ -1,7 +1,7 @@
 import type { PropertyRegistration } from "../../../../../../../registration-pdf-engine";
-import { PropertyRegistrationType } from "../../../../../../../registration-pdf-engine/property/PropertyRegistrationType";
-import { BuildingTitleSection } from "../../../../../../../registration-pdf-engine/property/section/title/building/BuildingTitleSection";
-import { LandTitleSection } from "../../../../../../../registration-pdf-engine/property/section/title/land/LandTitleSection";
+import { PropertyRegistrationType } from "../../../../../../../registration-pdf-engine/property/PropertyRegistration";
+import { BuildingTitleSection } from "../../../../../../../registration-pdf-engine/property/physical/section/title/building/BuildingTitleSection";
+import { LandTitleSection } from "../../../../../../../registration-pdf-engine/property/physical/section/title/land/LandTitleSection";
 import { OwnerRegistrationTable } from "../owner/OwnerRegistrationTable";
 import { BuildingRegistrationTable } from "./BuildingRegistrationTable";
 import { CondominiumTitleRegistrationTable } from "./CondominiumTitleRegistrationTable";

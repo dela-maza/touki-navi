@@ -1,9 +1,9 @@
-import { SectionType } from "../../section/SectionType";
-import { OwnershipRight } from "../../right/ownership/OwnershipRight";
-import type { RightRegistration, RightRegistrationRow } from "../../right/record/RightRegistration";
+import { SectionType } from "../../physical/section/SectionType";
+import { OwnershipRight } from "./model/ownership/OwnershipRight";
+import type { RightRegistration, RightRegistrationRow } from "./registration/RightRegistration";
 import type { RegisteredHolder } from "./registered-person/RegisteredHolder";
 import { createRegisteredHolder } from "./registered-person/createRegisteredHolder";
-import { extractDescendants } from "../../right/record/rowRelations";
+import { extractDescendants } from "./registration/rowRelations";
 import { createHolderChanges } from "./holder-change/createHolderChanges";
 import { findHolderChangeValue } from "./holder-change/findHolderChangeValue";
 import { HolderChange } from "./holder-change/HolderChange";

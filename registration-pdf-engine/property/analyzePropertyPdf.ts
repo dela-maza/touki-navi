@@ -1,5 +1,5 @@
 import { renderPdfTextWithUnderlines } from "../pdf/renderPdfTextWithUnderlines";
-import { formatPdfText } from "./pdf/formatPdfText";
+import { formatPdfText } from "./physical/pdf/formatPdfText";
 import { PropertyRegistration } from "./PropertyRegistration";
 import { descriptionPropertyRegistration } from "./description";
 import { NormalizedPdfParser } from "../pdf/parser/NormalizedPdfParser";

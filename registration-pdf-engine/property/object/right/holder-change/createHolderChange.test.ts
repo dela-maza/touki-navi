@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { createRightTableRow } from "../../../section/right/RightTableRow";
+import { createRightTableRow } from "../../../physical/section/right/RightTableRow";
 import { createHolderChange } from "./createHolderChange";
 
 const row = createRightTableRow([

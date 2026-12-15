@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { SectionType } from '../../../section/SectionType'
-import { createRightTableRow } from '../../../section/right/RightTableRow'
-import { RightRegistrationRow } from '../../../right/record/RightRegistration'
+import { SectionType } from '../../../physical/section/SectionType'
+import { createRightTableRow } from '../../../physical/section/right/RightTableRow'
+import { RightRegistrationRow } from '../registration/RightRegistration'
 import { isSoleOwnership } from './isSoleOwnership'
 
 function row(rankNumber: string, purpose: string, matter: string): RightRegistrationRow {
