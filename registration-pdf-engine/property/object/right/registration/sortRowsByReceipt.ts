@@ -1,21 +1,24 @@
-import type { RightRegistration, RightRegistrationRow } from "./RightRegistration";
+import type {
+  RightRegistrationRow,
+  RightRegistrationItem,
+} from "./RightRegistration";
 import { compareReceipts } from "./receipt/sortReceipts";
 
 /** 区分を失わずに甲区・乙区の行を一つの受付順へ並べた要素。 */
 export type SectionedRightRegistrationRow = {
-  readonly sectionType: RightRegistration["sectionType"];
-  readonly row: RightRegistrationRow;
+  readonly sectionType: RightRegistrationRow["sectionType"];
+  readonly row: RightRegistrationItem;
 };
 
 /** 甲区・乙区を合わせて受付順に並べる。受付を読めない行は末尾に残す。 */
 export function sortRowsByReceipt(
-  registrations: readonly RightRegistration[]
+  registrations: readonly RightRegistrationRow[],
 ): readonly SectionedRightRegistrationRow[] {
   const combined = registrations.flatMap((registration) =>
     registration.rows.map((row) => ({
       sectionType: registration.sectionType,
       row,
-    }))
+    })),
   );
 
   combined.sort((a, b) => {

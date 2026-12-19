@@ -31,15 +31,15 @@ describe('sortRowsByReceipt', () => {
     const sorted = sortRowsByReceipt([kou, otsu])
     expect(sorted.map(({ sectionType, row }) => [
       sectionType,
-      (sectionType === SectionType.KOU_RIGHT ? kou : otsu).getRowId(row),
+      row.rankLocation,
     ])).toEqual([
-      [SectionType.KOU_RIGHT, '2'],
-      [SectionType.OTSU_RIGHT, '1'],
-      [SectionType.KOU_RIGHT, '1'],
-      [SectionType.OTSU_RIGHT, '2'],
-      [SectionType.OTSU_RIGHT, '3'],
+      [SectionType.KOU_RIGHT, '２'],
+      [SectionType.OTSU_RIGHT, '１'],
+      [SectionType.KOU_RIGHT, '１'],
+      [SectionType.OTSU_RIGHT, '２'],
+      [SectionType.OTSU_RIGHT, '３'],
     ])
     expect(sorted[2].row.receipt).toEqual(sorted[3].row.receipt)
-    expect(kou.rows.map((row) => kou.getRowId(row))).toEqual(['1', '2'])
+    expect(kou.rows.map((row) => row.rankLocation)).toEqual(['１', '２'])
   })
 })

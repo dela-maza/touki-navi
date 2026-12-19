@@ -13,16 +13,27 @@ const ERA_PERIODS = {
   令和: { baseYear: 2018, start: 20190501, end: Infinity },
 } as const
 
-/** 和暦の原文を保持しつつ、比較可能な西暦年月日に変換する。 */
+const JAPANESE_ERA_DATE_AT_START =
+  /^(明治|大正|昭和|平成|令和)(元|[0-9]+)年([0-9]+)月([0-9]+)日/
+
+/** PDF文字列の先頭から全角表記の和暦日付を切り出す。書式が合わなければ null を返す。 */
+export function extractJapaneseEraDateAtStart(text: string): string | null {
+  const match = toHalfWidthDigits(text).match(JAPANESE_ERA_DATE_AT_START)
+  if (match === null) return null
+
+  // 数字の幅を変えても文字数は同じなので、一致した長さで原文を切り出せる。
+  const dateText = text.slice(0, match[0].length)
+  return /[0-9]/.test(dateText) ? null : dateText
+}
+
+/** 和暦日付全体を検証し、原文と比較可能な西暦年月日を返す。 */
 export function parseJapaneseEraDate(
   original: string,
 ): Result<JapaneseEraDate, JapaneseEraDateError> {
   const normalized = toHalfWidthDigits(removeSpaces(original))
-  const match = normalized.match(
-    /^(明治|大正|昭和|平成|令和)(元|[0-9]+)年([0-9]+)月([0-9]+)日$/,
-  )
+  const match = normalized.match(JAPANESE_ERA_DATE_AT_START)
 
-  if (match === null) {
+  if (match === null || match[0].length !== normalized.length) {
     return { ok: false, error: { kind: 'invalidFormat', input: original } }
   }
 

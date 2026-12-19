@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { SectionType } from '../../../../physical/section/SectionType'
 import { Rank } from '../rank/Rank'
+import { Action } from './Action'
 import { Purpose } from './Purpose'
 
 describe('Purpose.fromText', () => {
@@ -11,7 +12,7 @@ describe('Purpose.fromText', () => {
     expect(Purpose.fromText('奥秀史持分全部移転', SectionType.KOU_RIGHT, mainRank)).toEqual({
       originalText: '奥秀史持分全部移転',
       rightType: '所有権',
-      action: '移転',
+      action: new Action('移転'),
       scope: { target: null, actionScope: '全部' },
     })
   })
@@ -56,6 +57,7 @@ describe('Purpose.fromText', () => {
     ['登記名義人住所変更、氏名更正', null],
     ['登記名義人住所変更、氏名変更', null],
   ])('「%s」の動作を判定する', (text, action) => {
-    expect(Purpose.fromText(text, SectionType.KOU_RIGHT, mainRank).action).toBe(action)
+    const purpose = Purpose.fromText(text, SectionType.KOU_RIGHT, mainRank)
+    expect(purpose.action?.type ?? null).toBe(action)
   })
 })

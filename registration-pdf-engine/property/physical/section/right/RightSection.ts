@@ -1,6 +1,7 @@
 import type {PropertySection} from '../PropertySection'
 import {SectionType} from '../SectionType'
 import {TableFrame} from '../../frame/TableFrame'
+import {PdfTextSymbol} from '../../../../pdf/PdfTextSymbol'
 import {stringifyRegistrationJson} from '../../../../registration/stringifyRegistrationJson'
 import {
     createRightTableRow,
@@ -49,6 +50,18 @@ export class RightSection implements PropertySection {
                 3, // 「権利者その他の事項」の字下げを保持する。
             ),
         )
+    }
+
+    /** 権利部の余白・余白抹消の行を除いた配列を返す。 */
+    getRowsWithoutMargins(): readonly RightTableRow[] {
+        return this.tableFrame.rows.filter(row => {
+            const isMargin =
+                row.rankNumber.trim() === '' &&
+                (row.registrationPurpose === PdfTextSymbol.MARGIN ||
+                    row.registrationPurpose === PdfTextSymbol.DELETED_MARGIN)
+
+            return !isMargin
+        })
     }
 
     /*-----------------------------------------------------------------------------------

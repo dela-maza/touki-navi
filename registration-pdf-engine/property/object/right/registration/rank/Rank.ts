@@ -1,57 +1,60 @@
-/** 順位番号欄に表れた付記登記の階層。 */
-export const RankType = {
-  MAIN: "主登記",
-  APPENDIX: "付記登記",
-  APPENDIX_OF_APPENDIX: "付記の付記登記",
-  APPENDIX_OF_APPENDIX_OF_APPENDIX: "付記の付記の付記登記",
-} as const;
-
-export type RankType = (typeof RankType)[keyof typeof RankType];
-
-/** 順位番号欄を階層ごとに分けた一要素。 */
-export type RankItem = {
-  // 付記1号の付記1号の付記1号を分割し、RankItemの配列とする
-  readonly type: RankType;
-  readonly value: string;
-};
-
-const APPENDIX_TYPES = [
-  RankType.APPENDIX,
-  RankType.APPENDIX_OF_APPENDIX,
-  RankType.APPENDIX_OF_APPENDIX_OF_APPENDIX,
-] as const;
-
-/** 一つの順位番号欄。原文と階層ごとの番号を保持する。 */
+/**
+ * 一行の順位番号欄を表す。原文と番号の全角表記を保持する。
+ *
+ * | originalText | value | 付記の深さ |
+ * | --- | --- | --- |
+ * | ７（あ） | ["７（あ）"] | 0 |
+ * | 付記２号 | ["２"] | 1 |
+ * | 付記２号の付記３号（い） | ["２", "３（い）"] | 2 |
+ */
 export class Rank {
+  /** 順位番号欄の原文と、番号・同順位記号を保持する。 */
   private constructor(
     readonly originalText: string,
-    readonly items: readonly RankItem[],
+    readonly value: readonly string[],
   ) {}
 
+  /** 主登記または付記登記の順位番号を読み取る。書式が合わなければ null。 */
   static fromText(originalText: string): Rank | null {
     const text = originalText.replace(/[\s↩_]/g, "");
 
     if (/^[０-９]+(?:（[^（）]+）)?$/.test(text)) {
-      const items: RankItem[] = [{ type: RankType.MAIN, value: text }];
-      return new Rank(originalText, items);
+      return new Rank(originalText, [text]);
     }
 
-    const parts = text.split("の");
-    if (
-      parts.length > APPENDIX_TYPES.length ||
-      !parts.every((part) => /^付記[０-９]+号(?:（[^（）]+）)?$/.test(part))
-    ) {
-      return null;
+    const value: string[] = [];
+    for (const part of text.split("の")) {
+      const match = part.match(/^付記(?<number>[０-９]+)号(?<symbol>（[^（）]+）)?$/);
+      if (!match?.groups) return null;
+
+      const { number, symbol } = match.groups;
+      value.push(number + (symbol ?? ""));
     }
 
-    const items = parts.map((value, index) => ({
-      type: APPENDIX_TYPES[index],
-      value,
-    }));
-    return new Rank(originalText, items);
+    return new Rank(originalText, value);
   }
 
+  /** 順位番号欄が主登記の表記なら true を返す。 */
   get isMain(): boolean {
-    return this.items[0]?.type === RankType.MAIN;
+    const text = this.originalText.replace(/[\s↩_]/g, "");
+    return !text.startsWith("付記");
+  }
+
+  /** 順位番号欄の原文に抹消を示す下線マーカーがあるかを返す。 */
+  get isCanceled(): boolean {
+    return this.originalText.includes("_");
+  }
+
+  /** 主登記は 0、付記登記は付記の深さを返す。 */
+  getAppendixDepth(): number {
+    return this.isMain ? 0 : this.value.length;
+  }
+
+  /** 主登記からこの行までの順位を返す。付記に主登記が渡されなければ null。 */
+  getFullLocation(mainRank: Rank | null = null): readonly string[] | null {
+    if (this.isMain) return this.value;
+    if (!mainRank?.isMain) return null;
+
+    return [...mainRank.value, ...this.value];
   }
 }

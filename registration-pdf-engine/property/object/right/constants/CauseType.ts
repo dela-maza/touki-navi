@@ -3,6 +3,7 @@ export const CauseType = {
   SALE: '売買',
   INHERITANCE: '相続',
   GIFT: '贈与',
+  PROPERTY_DIVISION: '財産分与',
   ADDRESS_RELOCATION: '住所移転',
 } as const
 

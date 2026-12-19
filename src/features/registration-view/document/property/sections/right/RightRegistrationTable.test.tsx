@@ -32,8 +32,8 @@ describe("RightRegistrationTable", () => {
     expect(html).toContain('<u class="deleteLine">１００万円</u>');
     expect(html).toContain("property-registration-table__value--no-border-bottom");
     expect(html).toContain("付記１号");
-    expect(html).toContain('data-registration-id="2"');
-    expect(html).toContain('data-registration-id="2-1"');
+    expect(html).toContain('data-registration-id="0"');
+    expect(html).toContain('data-registration-id="1"');
   });
 
   it('余白行を挟んでも後続の登記行に正しい ID を付ける', () => {
@@ -50,8 +50,9 @@ describe("RightRegistrationTable", () => {
         setSelectedRow={() => {}}
       />,
     )
-    expect(html).toContain('data-registration-id="1"')
-    expect(html).toContain('data-registration-id="2"')
-    expect(html).not.toContain('data-registration-id="1-1"')
+    expect(html.match(/data-registration-id="[0-9]+"/g)).toEqual([
+      'data-registration-id="0"',
+      'data-registration-id="1"',
+    ])
   })
 });

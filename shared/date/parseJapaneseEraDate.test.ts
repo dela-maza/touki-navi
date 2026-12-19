@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { compareJapaneseEraDates } from './compareJapaneseEraDates'
-import { parseJapaneseEraDate } from './parseJapaneseEraDate'
+import { extractJapaneseEraDateAtStart, parseJapaneseEraDate } from './parseJapaneseEraDate'
 
 describe('parseJapaneseEraDate', () => {
   it('全角数字を読み、原文を残して比較用の日付を返す', () => {
@@ -51,10 +51,24 @@ describe('parseJapaneseEraDate', () => {
     ['令和３年２月２９日', 'invalidDate'],
     ['明治５年１２月２日', 'unsupportedCalendar'],
     ['令和７年３月', 'invalidFormat'],
+    ['令和６年４月１日売買', 'invalidFormat'],
   ] as const)('%sを%sとして拒否する', (input, kind) => {
     expect(parseJapaneseEraDate(input)).toEqual({
       ok: false,
       error: { kind, input },
     })
   })
+})
+
+describe('extractJapaneseEraDateAtStart', () => {
+  it('先頭の全角日付を原文の表記で切り出す', () => {
+    expect(extractJapaneseEraDateAtStart('令和元年５月１日売買')).toBe('令和元年５月１日')
+  })
+
+  it.each(['売買令和６年４月１日', '令和6年４月１日売買'])(
+    '書式に合わない「%s」では null を返す',
+    (text) => {
+      expect(extractJapaneseEraDateAtStart(text)).toBeNull()
+    },
+  )
 })

@@ -1,38 +1,51 @@
-import {
-  ActionType,
-  findActionAtEnd,
-} from "../../constants/ActionType";
-import {
-  RightType,
-  findRightAtEnd,
-} from "../../constants/RightType";
+import { removeSpacesAndLineBreaks } from "../../../../../../shared/text/removeSpaces";
+import { ActionType, findActionAtEnd } from "../../constants/ActionType";
+import { RightType, findRightAtEnd } from "../../constants/RightType";
 import { SectionType } from "../../../../physical/section/SectionType";
 import type { RightSection } from "../../../../physical/section/right/RightSection";
 import type { Rank } from "../rank/Rank";
+import { Action } from "./Action";
 import { Scope } from "./Scope";
 
 /** 登記の目的欄の原文を保持する。 */
 export class Purpose {
-  /** 原文と読み取り結果を保持する。移転範囲を判定できなければ scope は null。 */
+  /** 原文と読み取り結果を保持する。動作や移転範囲を判定できなければ、それぞれ null。 */
   private constructor(
     readonly originalText: string,
     readonly rightType: RightType | null = null,
-    readonly action: ActionType | null = null,
+    readonly action: Action | null = null,
     readonly scope: Scope | null = null,
+    readonly targetRightType: RightType | null = null,
+    readonly targetRankText: string | null = null,
   ) {}
 
-  /** 原文を保持し、目的欄の文字列・甲区と乙区の別・順位から動作、権利の種類、所有権の移転範囲を読み取る。 */
+  /** 原文を保持し、目的欄から動作、権利の種類、対象の権利と順位、移転範囲を読み取る。 */
   static fromText(
     originalText: string,
     sectionType: RightSection["sectionType"],
     rank: Rank,
   ): Purpose {
-    const text = originalText.replace(/[\s↩]/g, "");
-    const action = Purpose.getActionType(text);
-    const rightType = Purpose.getRightType(text, action, sectionType, rank);
-    const scope = Scope.fromText(text, action, rightType);
+    const text = removeSpacesAndLineBreaks(originalText);
+    // 何番地上権抵当権設定　→ 抵当権
+    const actionType = Purpose.getActionType(text);
+    const action = actionType === null ? null : new Action(actionType);
+    // 何番地上権抵当権設定　→　{ 抵当権, 地上権, 何番 }
+    const { rightType, targetRightType, targetRankText } = Purpose.parseRights(
+      text,
+      actionType,
+      sectionType,
+      rank,
+    );
+    const scope = Scope.fromText(text, actionType, rightType);
 
-    return new Purpose(originalText, rightType, action, scope);
+    return new Purpose(
+      originalText,
+      rightType,
+      action,
+      scope,
+      targetRightType,
+      targetRankText,
+    );
   }
 
   /** 末尾の動作語を返す。一致がない場合や、その手前にも動作語がある場合は null を返す。 */
@@ -49,23 +62,66 @@ export class Purpose {
     return hasAnotherAction ? null : action;
   }
 
-  /** 動作語の直前の権利名を返す。甲区の主登記で動作が移転なら所有権を補い、判定できなければ null を返す。 */
+  /** purpose(目的欄)から、この行の権利と対象の権利・順位を読み取る。 */
+  private static parseRights(
+    text: string,
+    actionType: ActionType | null,
+    sectionType: RightSection["sectionType"],
+    rank: Rank,
+  ): {
+    rightType: RightType | null;
+    targetRightType: RightType | null;
+    targetRankText: string | null;
+  } {
+    if (actionType === null) {
+      return { rightType: null, targetRightType: null, targetRankText: null };
+    }
+
+    const { rightType, explicitRightType } = Purpose.getRightType(
+      text,
+      actionType,
+      sectionType,
+      rank,
+    );
+
+    const { targetRightType, targetRankText } = Purpose.getTarget(
+      text,
+      actionType,
+      explicitRightType,
+    );
+
+    return { rightType, targetRightType, targetRankText };
+  }
+
+  /**
+   * 動作の直前に明示された権利名と、明示がなければ推定した権利名を返す。
+   * 原文に権利名がなければ explicitRightType は null、推定もできなければ rightType も null。
+   */
   private static getRightType(
     text: string,
+    actionType: ActionType,
+    sectionType: RightSection["sectionType"],
+    rank: Rank,
+  ): {
+    rightType: RightType | null;
+    explicitRightType: RightType | null;
+  } {
+    const textBeforeAction = text.slice(0, -actionType.length);
+    const explicitRightType = findRightAtEnd(textBeforeAction);
+    // 所有権の場合は、明示されていなくても甲区の主登記で移転なら所有権と判断する。
+    const rightType =
+      explicitRightType ??
+      Purpose.inferRightType(actionType, sectionType, rank);
+
+    return { rightType, explicitRightType };
+  }
+
+  /** 甲区の主登記で動作が移転なら、省略された権利名を所有権と判断する。 */
+  private static inferRightType(
     action: ActionType | null,
     sectionType: RightSection["sectionType"],
     rank: Rank,
   ): RightType | null {
-    if (action === null) return null;
-
-    // slice の第2引数は切り出しの終了位置（その位置の文字は含まない）。
-    // 負の値は末尾から数える。たとえば「設定」の長さは2なので、
-    // slice(0, -2) は先頭から末尾の「設定」の直前までを取り出す。
-    const textBeforeAction = text.slice(0, -action.length);
-    const rightType = findRightAtEnd(textBeforeAction);
-    if (rightType !== null) return rightType;
-
-    // 所有権は、甲区・主登記・移転の場合とみなす。
     if (
       sectionType === SectionType.KOU_RIGHT &&
       rank.isMain &&
@@ -78,18 +134,36 @@ export class Purpose {
   }
 
   /**
-   * 目的物の指定から末尾の権利名を除き、順位指定の文字列を返す。
-   * 権利名か順位指定が欠けている場合は null を返す。
-   *
-   * - 「１番地上権」 → 「１番」
-   * - 「１番付記２号地上権」 → 「１番付記２号」
-   * - 「地上権」 → null（参照先の地上権が順位番号で特定されていない）
+   * アクションと登記される権利名を外し、対象の権利名と順位を返す。
+   * 「１番地上権抵当権設定」なら地上権と１番を返す。
+   * 「１番付記２号地上権抵当権設定」なら地上権と１番付記２号を返す。
+   * 「抵当権設定」のように特定できない項目は null。
    */
-  private static getTargetRankText(targetText: string): string | null {
-    const rightType = findRightAtEnd(targetText);
-    if (rightType === null) return null;
+  private static getTarget(
+    text: string,
+    actionType: ActionType,
+    explicitRightType: RightType | null,
+  ): {
+    targetRightType: RightType | null;
+    targetRankText: string | null;
+  } {
+    if (explicitRightType === null) {
+      return { targetRightType: null, targetRankText: null };
+    }
+    const suffixLength = actionType.length + explicitRightType.length;
+    const targetText = text.slice(0, -suffixLength);
+    const targetRightType = findRightAtEnd(targetText);
+    if (targetRightType === null) {
+      return { targetRightType: null, targetRankText: null };
+    }
 
-    const rankText = targetText.slice(0, -rightType.length);
-    return rankText === "" ? null : rankText;
+    // 目的物の順位指定は、権利名の手前にある。権利名の手前が順位指定の書式に合わなければ null。
+    // １番地上権 → １番
+    const rankText = targetText.slice(0, -targetRightType.length);
+    const targetRankText = /^[０-９]+番(?:付記[０-９]+号)*$/.test(rankText)
+      ? rankText
+      : null;
+
+    return { targetRightType, targetRankText };
   }
 }

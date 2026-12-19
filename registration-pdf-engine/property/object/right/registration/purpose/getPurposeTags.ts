@@ -1,15 +1,11 @@
 import { SectionType } from "../../../../physical/section/SectionType";
 import { ActionType } from "../../constants/ActionType";
 import { RightType } from "../../constants/RightType";
+import type { PurposeTag } from "../../block/tag/tag";
 
 type RightSectionType =
   | typeof SectionType.KOU_RIGHT
   | typeof SectionType.OTSU_RIGHT;
-
-/** 権利の種類と登記の動作を区別して保持するタグ。 */
-export type PurposeTag =
-  | { readonly kind: "right"; readonly value: RightType }
-  | { readonly kind: "action"; readonly value: ActionType };
 
 /** 登記の目的に明示された権利と動作を、甲区・乙区の別に応じてタグにする。 */
 export function getPurposeTags(

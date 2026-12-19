@@ -1,16 +1,16 @@
 import type { MouseEvent } from "react";
 import type { RightSection } from "../../../../../../../registration-pdf-engine/property/physical/section/right/RightSection";
-import { findRowById, type RightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistration";
+import type { RightRegistrationRow } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistration";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/physical/section/SectionType";
 import type { SelectedRightRow } from "../../../../SelectedRightRow";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
-import { createRegistrationEntries } from "../../../../../../../registration-pdf-engine/property/object/right/__RegistrationEntries";
+// import { createRegistrationEntries } from "../../../../../../../registration-pdf-engine/property/object/right/__RegistrationEntries";
 
 const BASE_COLUMN_COUNT = 25;
 
 type RightRegistrationTableProps = {
   readonly rightSection: RightSection;
-  readonly rightRegistration: RightRegistration | null;
+  readonly rightRegistration: RightRegistrationRow | null;
   readonly selectedRow: SelectedRightRow | null;
   readonly setSelectedRow: (selectedRow: SelectedRightRow) => void;
 };
@@ -26,22 +26,28 @@ export function RightRegistrationTable({
 }: RightRegistrationTableProps) {
   const caption = createRightSectionCaption(rightSection.sectionType);
 
-  /** 行の ID から解析済みオブジェクトを探し、選択状態を更新する。 */
+  /** 区内の連番から解析済みの登記行を取得し、選択状態を更新する。 */
   function handleRowClick(event: MouseEvent<HTMLTableRowElement>) {
     const id = event.currentTarget.dataset.registrationId;
     if (!id || !rightRegistration) return;
 
-    const row = findRowById(rightRegistration, id);
+    const row = rightRegistration.getItemById(Number(id));
     if (!row) return;
 
-    const entries = createRegistrationEntries(rightRegistration)
-      .filter((entry) => entry.row === row);
-    const validHolders = entries.length > 0 &&
-      entries.every((entry) => entry.holder !== null)
-      ? entries.map((entry) => entry.holder!)
-      : null;
+    // 名義人の取得処理は書き直し予定。
+    // const entries = createRegistrationEntries(rightRegistration).filter(
+    //   (entry) => entry.row === row,
+    // );
+    // const validHolders =
+    //   entries.length > 0 && entries.every((entry) => entry.holder !== null)
+    //     ? entries.map((entry) => entry.holder!)
+    //     : null;
 
-    setSelectedRow({ sectionType: rightSection.sectionType, row, validHolders });
+    setSelectedRow({
+      sectionType: rightSection.sectionType,
+      row,
+      validHolders: null,
+    });
   }
 
   return (
@@ -79,11 +85,9 @@ export function RightRegistrationTable({
             const objectRow = rightRegistration?.rows.find(
               (parsedRow) => parsedRow.row === row,
             );
-            const objectId = objectRow
-              ? rightRegistration?.getRowId(objectRow) ?? undefined
-              : undefined;
+            const id = objectRow?.id;
             const isSelected =
-              objectId !== undefined &&
+              id !== undefined &&
               selectedRow?.sectionType === rightSection.sectionType &&
               selectedRow.row.row === row;
             const nextRow = rightSection.tableFrame.rows[rowIndex + 1];
@@ -97,7 +101,7 @@ export function RightRegistrationTable({
             return (
               <tr
                 key={`${row.rankNumber}-${rowIndex}`}
-                data-registration-id={objectId}
+                data-registration-id={id}
                 className={
                   isSelected
                     ? "property-registration-table__row--selected"
@@ -133,7 +137,7 @@ function isSupplementaryRank(rankNumber: string): boolean {
 
 /** 甲区・乙区に対応する表示見出しを返す。 */
 function createRightSectionCaption(
-  sectionType: typeof SectionType.KOU_RIGHT | typeof SectionType.OTSU_RIGHT
+  sectionType: typeof SectionType.KOU_RIGHT | typeof SectionType.OTSU_RIGHT,
 ): string {
   if (sectionType === SectionType.KOU_RIGHT) {
     return "権　利　部（甲区）（所有権に関する事項）";
