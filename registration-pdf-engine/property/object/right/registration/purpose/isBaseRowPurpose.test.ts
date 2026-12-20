@@ -3,7 +3,7 @@ import { SectionType } from "../../../../physical/section/SectionType";
 import { createRightTableRow } from "../../../../physical/section/right/RightTableRow";
 import { TableFrame } from "../../../../physical/frame/TableFrame";
 import { RightSection } from "../../../../physical/section/right/RightSection";
-import { RightRegistrationRow } from "../RightRegistration";
+import { RightRegistrationRow } from "../RightRegistrationRow";
 
 function createRow(
   rank: string,

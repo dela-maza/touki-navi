@@ -2,11 +2,6 @@ import type { ActionType } from "../../constants/ActionType";
 import type { RightType } from "../../constants/RightType";
 import type { Purpose } from "../../registration/purpose/Purpose";
 
-/** 権利の種類と登記の動作を区別して保持するタグ。 */
-export type PurposeTag =
-  | { readonly kind: "right"; readonly value: RightType }
-  | { readonly kind: "action"; readonly value: ActionType };
-
 /** 一行の登記における権利の種類と、その対象を表す。 */
 export class RightTypeTag {
   /** 対象の権利名や順位が読み取れない場合は、それぞれ null。 */

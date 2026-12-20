@@ -1,6 +1,6 @@
 import type { MouseEvent } from "react";
 import type { RightSection } from "../../../../../../../registration-pdf-engine/property/physical/section/right/RightSection";
-import type { RightRegistrationRow } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistration";
+import type { RightRegistrationRow } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistrationRow";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/physical/section/SectionType";
 import type { SelectedRightRow } from "../../../../SelectedRightRow";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
@@ -33,15 +33,6 @@ export function RightRegistrationTable({
 
     const row = rightRegistration.getItemById(Number(id));
     if (!row) return;
-
-    // 名義人の取得処理は書き直し予定。
-    // const entries = createRegistrationEntries(rightRegistration).filter(
-    //   (entry) => entry.row === row,
-    // );
-    // const validHolders =
-    //   entries.length > 0 && entries.every((entry) => entry.holder !== null)
-    //     ? entries.map((entry) => entry.holder!)
-    //     : null;
 
     setSelectedRow({
       sectionType: rightSection.sectionType,

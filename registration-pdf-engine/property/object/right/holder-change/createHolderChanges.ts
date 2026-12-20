@@ -1,5 +1,5 @@
 import { ActionType } from "../constants/ActionType";
-import type { RightRegistrationItem } from "../registration/RightRegistration";
+import type { RightRegistrationItem } from "../registration/RightRegistrationItem";
 import { createHolderChange } from "./createHolderChange";
 import type { HolderChange } from "./HolderChange";
 
@@ -10,12 +10,10 @@ export function createHolderChanges(
   const changes: HolderChange[] = [];
 
   for (const row of [...rows].reverse()) {
-    const isHolderChange = row.tags.some(
-      (tag) =>
-        tag.kind === "action" &&
-        (tag.value === ActionType.HOLDER_CHANGE ||
-          tag.value === ActionType.HOLDER_CORRECTION),
-    );
+    const actionType = row.purpose.action?.type;
+    const isHolderChange =
+      actionType === ActionType.HOLDER_CHANGE ||
+      actionType === ActionType.HOLDER_CORRECTION;
     if (!isHolderChange) continue;
 
     const change = createHolderChange(row.row);

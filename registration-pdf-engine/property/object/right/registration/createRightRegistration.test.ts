@@ -70,7 +70,7 @@ describe("createRightRegistration", () => {
       ]),
     );
 
-    expect(registration?.rows.map((row) => row.rankLocation)).toEqual([
+    expect(registration?.rows.map((row) => row.createId())).toEqual([
       "１",
       "１-１",
       "１-１-１",
@@ -91,7 +91,7 @@ describe("createRightRegistration", () => {
       ]),
     );
 
-    expect(registration?.rows.map((row) => row.rankLocation)).toEqual([
+    expect(registration?.rows.map((row) => row.createId())).toEqual([
       "１（あ）",
       "１（あ）-１",
       "１（あ）-１（あ）",
@@ -120,7 +120,7 @@ describe("createRightRegistration", () => {
     const rightSection = section([row("１"), margin, deletedMargin, row("２")]);
     const registration = createRightRegistration(rightSection);
 
-    expect(registration?.rows.map((row) => row.rankLocation)).toEqual([
+    expect(registration?.rows.map((row) => row.createId())).toEqual([
       "１",
       "２",
     ]);
@@ -145,7 +145,8 @@ describe("createRightRegistration", () => {
     );
 
     expect(registration?.getItemById(0)).toBe(registration?.rows[0]);
-    expect(registration?.getItemById(1)?.rankLocation).toBe("７-２");
+    expect(registration?.getItemById(1)?.rankLocation).toEqual(["７", "２"]);
+    expect(registration?.getItemById(1)?.createId()).toBe("７-２");
     expect(registration?.getItemById(2)).toBeNull();
   });
 });

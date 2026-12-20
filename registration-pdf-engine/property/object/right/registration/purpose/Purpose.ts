@@ -48,18 +48,25 @@ export class Purpose {
     );
   }
 
-  /** 末尾の動作語を返す。一致がない場合や、その手前にも動作語がある場合は null を返す。 */
+  /** 末尾の動作語を読み、名義人の変更・更正は専用の動作として返す。抹消は末尾を優先し、その他の動作が複数ある場合は null。 */
   private static getActionType(text: string): ActionType | null {
     // 所有権移転　→　所有移転
     const action = findActionAtEnd(text);
-    if (action === null) return null;
+    if (action === null || action === ActionType.CANCELLATION) return action;
 
     const textBeforeAction = text.slice(0, -action.length);
     const hasAnotherAction = Object.values(ActionType).some((candidate) =>
       textBeforeAction.includes(candidate),
     );
 
-    return hasAnotherAction ? null : action;
+    if (hasAnotherAction) return null;
+
+    if (textBeforeAction.includes("登記名義人")) {
+      if (action === ActionType.CHANGE) return ActionType.HOLDER_CHANGE;
+      if (action === ActionType.CORRECTION) return ActionType.HOLDER_CORRECTION;
+    }
+
+    return action;
   }
 
   /** purpose(目的欄)から、この行の権利と対象の権利・順位を読み取る。 */

@@ -23,8 +23,8 @@ describe('extractChildren', () => {
     expect(registration).not.toBeNull()
     if (registration === null) return
 
-    expect(extractChildren(registration, '１').map((child) => child.rankLocation)).toEqual(['１-１', '１-２'])
-    expect(extractChildren(registration, '１-１').map((child) => child.rankLocation)).toEqual(['１-１-１'])
+    expect(extractChildren(registration, '１').map((child) => child.createId())).toEqual(['１-１', '１-２'])
+    expect(extractChildren(registration, '１-１').map((child) => child.createId())).toEqual(['１-１-１'])
   })
 
   it('同順位記号を含む親 ID でも子を特定する', () => {
@@ -32,7 +32,7 @@ describe('extractChildren', () => {
       row('１（あ）'), row('付記１号'), row('１（い）'), row('付記２号'),
     ]))!
 
-    expect(extractChildren(registration, '１（あ）').map((child) => child.rankLocation)).toEqual(['１（あ）-１'])
+    expect(extractChildren(registration, '１（あ）').map((child) => child.createId())).toEqual(['１（あ）-１'])
   })
 })
 
@@ -52,7 +52,7 @@ describe('findParentRow / extractDescendants', () => {
 
     expect(findParentRow(registration, '１-１-１')).toBe(registration.rows[1])
     expect(findParentRow(registration, '１')).toBeNull()
-    expect(extractDescendants(registration, '１').map((descendant) => descendant.rankLocation))
+    expect(extractDescendants(registration, '１').map((descendant) => descendant.createId()))
       .toEqual(['１-１', '１-１-１', '１-２'])
   })
 })

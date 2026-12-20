@@ -1,7 +1,5 @@
-import type {
-  RightRegistrationRow,
-  RightRegistrationItem,
-} from "./RightRegistration";
+import type { RightRegistrationRow } from "./RightRegistrationRow";
+import type { RightRegistrationItem } from "./RightRegistrationItem";
 import { compareReceipts } from "./receipt/sortReceipts";
 
 /** 区分を失わずに甲区・乙区の行を一つの受付順へ並べた要素。 */

@@ -3,7 +3,7 @@ import type { RegisteredHolder } from "../../registered-person/RegisteredHolder"
 import { RightType } from "../../constants/RightType";
 import { Right } from "../Right";
 // import { ActionType } from "../../constants/ActionType";
-// import type { RightRegistrationItem } from "../../registration/RightRegistration";
+// import type { RightRegistrationItem } from "../../registration/RightRegistrationItem";
 
 const REQUIRED_MATTER_KEYS: readonly string[] = [];
 const OPTIONAL_MATTER_KEYS = ["共有物分割禁止の定め"] as const;

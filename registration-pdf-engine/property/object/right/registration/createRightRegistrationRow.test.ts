@@ -7,7 +7,7 @@ import {
 import { SectionType } from "../../../physical/section/SectionType";
 import { TableFrame } from "../../../physical/frame/TableFrame";
 import { RightSection } from "../../../physical/section/right/RightSection";
-import { RightRegistrationRow } from "./RightRegistration";
+import { RightRegistrationRow } from "./RightRegistrationRow";
 
 const mainRow = createRightTableRow([
   "１",

@@ -2,7 +2,7 @@ import { ActionType } from "../constants/ActionType";
 import { RightType } from "../constants/RightType";
 import type { Right } from "../model/Right";
 import { OwnershipRight } from "../model/ownership/OwnershipRight";
-import type { RightRegistrationItem } from "./RightRegistration";
+import type { RightRegistrationItem } from "./RightRegistrationItem";
 
 /** 登記の動作と権利の種類から、対応する権利モデルを生成する。 */
 export class RightModelFactory {

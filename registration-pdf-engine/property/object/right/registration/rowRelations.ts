@@ -1,7 +1,5 @@
-import type {
-  RightRegistrationRow,
-  RightRegistrationItem,
-} from "./RightRegistration";
+import type { RightRegistrationRow } from "./RightRegistrationRow";
+import type { RightRegistrationItem } from "./RightRegistrationItem";
 
 /** 指定した順位の位置から直近の親の位置を返す。主登記なら null。 */
 export function getParentRankLocation(rankLocation: string): string | null {
@@ -17,7 +15,7 @@ export function findParentRow(
   const parentRankLocation = getParentRankLocation(childRankLocation);
   if (parentRankLocation === null) return null;
 
-  return registration.rows.find((row) => row.rankLocation === parentRankLocation) ?? null;
+  return registration.rows.find((row) => row.createId() === parentRankLocation) ?? null;
 }
 
 /** 指定した順位の位置から直下の付記行を取り出す。 */
@@ -26,10 +24,10 @@ export function extractChildren(
   parentRankLocation: string,
 ): readonly RightRegistrationItem[] {
   const prefix = `${parentRankLocation}-`;
-  return registration.rows.filter(({ rankLocation }) =>
-    rankLocation.startsWith(prefix) &&
-    !rankLocation.slice(prefix.length).includes("-"),
-  );
+  return registration.rows.filter((row) => {
+    const rankId = row.createId();
+    return rankId.startsWith(prefix) && !rankId.slice(prefix.length).includes("-");
+  });
 }
 
 /** 指定した順位の位置に属する子孫を登記簿の順に返す。 */
@@ -38,7 +36,7 @@ export function extractDescendants(
   parentRankLocation: string,
 ): readonly RightRegistrationItem[] {
   const prefix = `${parentRankLocation}-`;
-  return registration.rows.filter(({ rankLocation }) =>
-    rankLocation.startsWith(prefix),
+  return registration.rows.filter((row) =>
+    row.createId().startsWith(prefix),
   );
 }

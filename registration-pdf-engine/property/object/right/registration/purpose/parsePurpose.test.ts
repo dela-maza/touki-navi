@@ -11,6 +11,8 @@ describe('Purpose.fromText', () => {
   it('登記の目的欄の原文を保持する', () => {
     expect(Purpose.fromText('奥秀史持分全部移転', SectionType.KOU_RIGHT, mainRank)).toEqual({
       originalText: '奥秀史持分全部移転',
+      targetRightType: null,
+      targetRankText: null,
       rightType: '所有権',
       action: new Action('移転'),
       scope: { target: null, actionScope: '全部' },
@@ -54,6 +56,9 @@ describe('Purpose.fromText', () => {
     ['仮差押', '仮差押'],
     ['甲某持分差押', '差押'],
     ['抵当権設定', '設定'],
+    ['２９番登記名義人住所変更', '登記名義人変更'],
+    ['３番登記名義人氏名更正', '登記名義人更正'],
+    ['３番登記名義人住所変更抹消', '抹消'],
     ['登記名義人住所変更、氏名更正', null],
     ['登記名義人住所変更、氏名変更', null],
   ])('「%s」の動作を判定する', (text, action) => {

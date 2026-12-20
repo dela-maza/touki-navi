@@ -31,7 +31,7 @@ describe('sortRowsByReceipt', () => {
     const sorted = sortRowsByReceipt([kou, otsu])
     expect(sorted.map(({ sectionType, row }) => [
       sectionType,
-      row.rankLocation,
+      row.createId(),
     ])).toEqual([
       [SectionType.KOU_RIGHT, '２'],
       [SectionType.OTSU_RIGHT, '１'],
@@ -40,6 +40,6 @@ describe('sortRowsByReceipt', () => {
       [SectionType.OTSU_RIGHT, '３'],
     ])
     expect(sorted[2].row.receipt).toEqual(sorted[3].row.receipt)
-    expect(kou.rows.map((row) => row.rankLocation)).toEqual(['１', '２'])
+    expect(kou.rows.map((row) => row.createId())).toEqual(['１', '２'])
   })
 })
