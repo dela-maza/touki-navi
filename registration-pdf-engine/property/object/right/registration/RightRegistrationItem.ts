@@ -1,6 +1,8 @@
 import type { MatterRecord } from "../../../physical/section/right/MatterRecord";
 import type { RightSection } from "../../../physical/section/right/RightSection";
 import type { RightTableRow } from "../../../physical/section/right/RightTableRow";
+import type { Right } from "../model/Right";
+import { RightModelFactory } from "./RightModelFactory";
 import { Purpose } from "./purpose/Purpose";
 import type { Rank } from "./rank/Rank";
 import type { Receipt } from "./receipt/Receipt";
@@ -10,9 +12,10 @@ import { parseReceipt } from "./receipt/parseReceipt";
 export class RightRegistrationItem {
   readonly purpose: Purpose;
   readonly receipt: Receipt | null;
-  readonly matter: MatterRecord;
+  readonly matterRecord: MatterRecord;
+  readonly right: Right | null;
 
-  /** 区内の連番と順位の位置を保持し、順位と区分を使って各列を読み取る。 */
+  /** 区内の連番と順位の位置を保持し、各列を読み取って権利モデルを作る。生成対象外や解析できない場合は right が null。 */
   constructor(
     readonly id: number,
     readonly rankLocation: readonly string[],
@@ -22,7 +25,8 @@ export class RightRegistrationItem {
   ) {
     this.purpose = Purpose.fromText(row.registrationPurpose, sectionType, rank);
     this.receipt = parseReceipt(row.receipt);
-    this.matter = row.matter;
+    this.matterRecord = row.matterRecord;
+    this.right = RightModelFactory.create(this);
   }
 
   /** 主登記からこの行までの順位をつなぎ、区内で使う順位 ID を返す。 */

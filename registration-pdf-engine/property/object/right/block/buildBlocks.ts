@@ -1,16 +1,15 @@
-import { RightModelFactory } from "../registration/RightModelFactory";
 import type { RightRegistrationItem } from "../registration/RightRegistrationItem";
-import type { RightRegistrationRow } from "../registration/RightRegistrationRow";
-import { RightModelBlock } from "./RightModelBlock";
+import type { RightRegistration } from "../registration/RightRegistration";
+import { Block } from "./Block";
 import { Tag } from "./tag/tag";
 
 /** 区内の登記行から権利ブロックを作り、所属を確定できない行も返す。 */
-export function buildRightModelBlocks(registration: RightRegistrationRow): {
-  blocks: readonly RightModelBlock[];
+export function buildBlocks(registration: RightRegistration): {
+  blocks: readonly Block[];
   unassignedItems: readonly RightRegistrationItem[];
 } {
   // 作った RightModelBlock を登記行の走査順に入れる配列
-  const blocks: RightModelBlock[] = [];
+  const blocks: Block[] = [];
   // どの権利ブロックにも入らなかった登記行を残す配列
   const unassignedItems: RightRegistrationItem[] = [];
 
@@ -19,12 +18,12 @@ export function buildRightModelBlocks(registration: RightRegistrationRow): {
   for (const item of registration.rows) {
     // 主登記は深さ 0、付記は 1、付記の付記は 2。
     const depth = item.rank.getAppendixDepth();
-    const right = RightModelFactory.create(item);
+    const right = item.right;
 
     // 権利モデルを作れた場合は新しいブロックを作る。
     if (right !== null) {
       const tags = [Tag.fromPurpose(item.purpose)];
-      const block = new RightModelBlock(right, item, [], tags);
+      const block = new Block(right, item, [], tags);
       blocks.push(block);
 
       index = blocks.length - 1; // 今作ったブロックの位置。

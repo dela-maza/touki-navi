@@ -1,16 +1,22 @@
 import type { RightSection } from "../../../physical/section/right/RightSection";
+import { BlockIndex } from "../block/BlockIndex";
 import { Rank } from "./rank/Rank";
 import { RightRegistrationItem } from "./RightRegistrationItem";
 
-/** 権利部の登記行を、登記簿に現れた順に保持する。 */
-export class RightRegistrationRow {
+/** 権利部の登記行を登記簿順に保持し、行IDから所属ブロックを引けるようにする。 */
+export class RightRegistration {
+  readonly blockIndex: BlockIndex;
+
+  /** 区内の登記行を保持し、その行から権利ブロックの索引を作る。 */
   private constructor(
     readonly sectionType: RightSection["sectionType"],
     readonly rows: readonly RightRegistrationItem[],
-  ) {}
+  ) {
+    this.blockIndex = BlockIndex.fromRegistration(this);
+  }
 
   /** 区内の行に 0 始まりの連番を振る。順位の位置を確定できない場合や、重複した場合は null。 */
-  static fromSection(section: RightSection): RightRegistrationRow | null {
+  static fromSection(section: RightSection): RightRegistration | null {
     const rows: RightRegistrationItem[] = [];
     const usedRankIds = new Set<string>();
     let currentMainRank: Rank | null = null;
@@ -37,7 +43,7 @@ export class RightRegistrationRow {
       if (rank.isMain) currentMainRank = rank;
     }
 
-    return new RightRegistrationRow(section.sectionType, rows);
+    return new RightRegistration(section.sectionType, rows);
   }
 
   /** 区内の連番に対応する登記行を返す。該当する行がなければ null。 */

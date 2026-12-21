@@ -3,7 +3,7 @@ import { SectionType } from "../../../../physical/section/SectionType";
 import { createRightTableRow } from "../../../../physical/section/right/RightTableRow";
 import { TableFrame } from "../../../../physical/frame/TableFrame";
 import { RightSection } from "../../../../physical/section/right/RightSection";
-import { RightRegistrationRow } from "../RightRegistrationRow";
+import { RightRegistration } from "../RightRegistration";
 
 function createRow(
   rank: string,
@@ -15,7 +15,7 @@ function createRow(
     ? [createRightTableRow(["１", "", "", ""]), rawRow]
     : [rawRow];
   const section = new RightSection("", sectionType, new TableFrame(rows));
-  return RightRegistrationRow.fromSection(section)!.rows.at(-1)!;
+  return RightRegistration.fromSection(section)!.rows.at(-1)!;
 }
 
 describe("RightRegistrationRow.createRight", () => {

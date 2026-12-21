@@ -7,20 +7,20 @@ import {
 import { SectionType } from "../../../physical/section/SectionType";
 import { TableFrame } from "../../../physical/frame/TableFrame";
 import { RightSection } from "../../../physical/section/right/RightSection";
-import { RightRegistrationRow } from "./RightRegistrationRow";
+import { RightRegistration } from "./RightRegistration";
 
 const mainRow = createRightTableRow([
   "１",
   "所有権移転",
   "平成３年５月１６日↩第９７６１号",
-  "原因　平成３年５月１６日売買↩所有者　川崎市宮前区宮前平三丁目９番地１９",
+  "原因　平成３年５月１６日売買↩所有者　川崎市宮前区宮前平三丁目９番地１９↩　甲某",
 ]);
 
 function registration(
   sectionType: RightSection["sectionType"],
   ...rows: RightTableRow[]
 ) {
-  return RightRegistrationRow.fromSection(
+  return RightRegistration.fromSection(
     new RightSection("", sectionType, new TableFrame(rows)),
   );
 }
@@ -31,20 +31,21 @@ describe("RightRegistration.fromSection の行解析", () => {
       {
         row: mainRow,
         rank: { value: ["１"], isCanceled: false },
-        purpose: { originalText: "所有権移転" },
-        tags: [
-          { kind: "right", value: "所有権" },
-          { kind: "action", value: "移転" },
-        ],
+        purpose: {
+          originalText: "所有権移転",
+          rightType: "所有権",
+          action: { type: "移転" },
+        },
+        right: { kind: "所有権" },
         receipt: {
           original: "平成３年５月１６日↩第９７６１号",
           date: "平成３年５月１６日",
           number: "９７６１",
         },
-        matter: {
+        matterRecord: {
           records: {
             原因: "平成３年５月１６日売買",
-            所有者: "川崎市宮前区宮前平三丁目９番地１９",
+            所有者: "川崎市宮前区宮前平三丁目９番地１９↩　甲某",
           },
         },
       },
@@ -76,11 +77,12 @@ describe("RightRegistration.fromSection の行解析", () => {
       receipt: createReceiptRecord(""),
     };
     expect(registration(SectionType.OTSU_RIGHT, row)?.rows[0]).toMatchObject({
-      purpose: { originalText: "抵当権設定" },
-      tags: [
-        { kind: "right", value: "抵当権" },
-        { kind: "action", value: "設定" },
-      ],
+      purpose: {
+        originalText: "抵当権設定",
+        rightType: "抵当権",
+        action: { type: "設定" },
+      },
+      right: null,
       receipt: null,
     });
   });

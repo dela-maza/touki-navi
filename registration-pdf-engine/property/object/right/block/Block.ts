@@ -3,7 +3,7 @@ import type { RightRegistrationItem } from "../registration/RightRegistrationIte
 import type { Tag } from "./tag/tag";
 
 /** 一つの権利と、その権利に関わる登記行をまとめる。 */
-export class RightModelBlock {
+export class Block {
   /** 権利モデル、起点行、関連行とタグを保持する。 */
   constructor(
     readonly right: Right,

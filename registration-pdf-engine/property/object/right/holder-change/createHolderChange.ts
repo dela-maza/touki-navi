@@ -13,8 +13,8 @@ export function createHolderChange(row: RightTableRow): HolderChange | null {
 
   if (parseHolderChangePurpose(row.registrationPurpose) === null) return null;
 
-  const entries = Object.entries(row.matter.records).filter(
-    (entry): entry is [string, string] => typeof entry[1] === "string"
+  const entries = Object.entries(row.matterRecord.records).filter(
+    (entry): entry is [string, string] => typeof entry[1] === "string",
   );
   if (entries.length < 2) return null;
 
@@ -23,10 +23,10 @@ export function createHolderChange(row: RightTableRow): HolderChange | null {
   if (causeLabel !== "原因") return null;
 
   const hasAddress = Object.values(HolderLocationType).some((type) =>
-    holderLabel.includes(type)
+    holderLabel.includes(type),
   );
   const hasName = Object.values(HolderNameType).some((type) =>
-    holderLabel.includes(type)
+    holderLabel.includes(type),
   );
   if (!hasAddress && !hasName) return null;
 

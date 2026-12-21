@@ -43,7 +43,11 @@ export function PropertyRegistrationView({
   const address = locationSection?.location.current ?? "";
 
   return (
-    <Tabs value={activeTab} onValueChange={setActiveTab} className={styles.document}>
+    <Tabs
+      value={activeTab}
+      onValueChange={setActiveTab}
+      className={styles.document}
+    >
       <div className="flex flex-wrap items-center justify-between gap-2">
         {/* 元の線型に戻す場合: variant="line" */}
         <TabsList variant="segmented" aria-label="登記内容の表示切替">
@@ -85,7 +89,9 @@ export function PropertyRegistrationView({
             ) : (
               <RightRegistrationTable
                 rightSection={registration.kouSection}
-                rightRegistration={createRightRegistration(registration.kouSection)}
+                rightRegistrationRow={createRightRegistration(
+                  registration.kouSection,
+                )}
                 selectedRow={selectedRow}
                 setSelectedRow={setSelectedRow}
               />
@@ -97,8 +103,8 @@ export function PropertyRegistrationView({
             ) : (
               <RightRegistrationTable
                 rightSection={registration.otsuSection}
-                rightRegistration={createRightRegistration(
-                  registration.otsuSection
+                rightRegistrationRow={createRightRegistration(
+                  registration.otsuSection,
                 )}
                 selectedRow={selectedRow}
                 setSelectedRow={setSelectedRow}

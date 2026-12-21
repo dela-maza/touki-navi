@@ -55,9 +55,9 @@ describe("createHolderChange", () => {
     const withExtraItem = {
       ...bothChanged,
       matter: {
-        ...bothChanged.matter,
+        ...bothChanged.matterRecord,
         records: {
-          ...bothChanged.matter.records,
+          ...bothChanged.matterRecord.records,
           代位者: "熊本市中央区大江四丁目１０番１号",
         },
       },
@@ -68,14 +68,12 @@ describe("createHolderChange", () => {
   });
 
   it("主登記や抹消の目的は名変オブジェクトにしない", () => {
-    expect(
-      createHolderChange({ ...row, rankNumber: "３７" })
-    ).toBeNull();
+    expect(createHolderChange({ ...row, rankNumber: "３７" })).toBeNull();
     expect(
       createHolderChange({
         ...row,
         registrationPurpose: "３７番登記名義人表示変更抹消",
-      })
+      }),
     ).toBeNull();
   });
 });

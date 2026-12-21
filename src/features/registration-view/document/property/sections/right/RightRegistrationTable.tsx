@@ -1,6 +1,6 @@
-import type { MouseEvent } from "react";
 import type { RightSection } from "../../../../../../../registration-pdf-engine/property/physical/section/right/RightSection";
-import type { RightRegistrationRow } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistrationRow";
+import type { MouseEvent } from "react";
+import type { RightRegistration } from "../../../../../../../registration-pdf-engine/property/object/right/registration/RightRegistration";
 import { SectionType } from "../../../../../../../registration-pdf-engine/property/physical/section/SectionType";
 import type { SelectedRightRow } from "../../../../SelectedRightRow";
 import { renderRegistrationCellText } from "../renderRegistrationCellText";
@@ -10,7 +10,7 @@ const BASE_COLUMN_COUNT = 25;
 
 type RightRegistrationTableProps = {
   readonly rightSection: RightSection;
-  readonly rightRegistration: RightRegistrationRow | null;
+  readonly rightRegistrationRow: RightRegistration | null;
   readonly selectedRow: SelectedRightRow | null;
   readonly setSelectedRow: (selectedRow: SelectedRightRow) => void;
 };
@@ -20,7 +20,7 @@ type RightRegistrationTableProps = {
  *------------------------------------------------------------------------------------*/
 export function RightRegistrationTable({
   rightSection,
-  rightRegistration,
+  rightRegistrationRow: rightRegistrationRow,
   selectedRow,
   setSelectedRow,
 }: RightRegistrationTableProps) {
@@ -28,10 +28,11 @@ export function RightRegistrationTable({
 
   /** 区内の連番から解析済みの登記行を取得し、選択状態を更新する。 */
   function handleRowClick(event: MouseEvent<HTMLTableRowElement>) {
+    //rows.length を item.id にしているので、data-registration-id がない場合はクリック対象外。
     const id = event.currentTarget.dataset.registrationId;
-    if (!id || !rightRegistration) return;
+    if (!id || !rightRegistrationRow) return;
 
-    const row = rightRegistration.getItemById(Number(id));
+    const row = rightRegistrationRow.getItemById(Number(id));
     if (!row) return;
 
     setSelectedRow({
@@ -73,14 +74,16 @@ export function RightRegistrationTable({
           </tr>
 
           {rightSection.tableFrame.rows.map((row, rowIndex) => {
-            const objectRow = rightRegistration?.rows.find(
+            const regRow = rightRegistrationRow?.rows.find(
               (parsedRow) => parsedRow.row === row,
             );
-            const id = objectRow?.id;
+            const id = regRow?.id;
+            // クリックされた行が選択状態かどうかを判定する。
             const isSelected =
               id !== undefined &&
               selectedRow?.sectionType === rightSection.sectionType &&
               selectedRow.row.row === row;
+            // 次の行が付記登記かどうかを判定し、付記登記が続く場合は下線を消す。
             const nextRow = rightSection.tableFrame.rows[rowIndex + 1];
             const continuesToSupplementaryRegistration =
               nextRow !== undefined && isSupplementaryRank(nextRow.rankNumber);
@@ -110,7 +113,7 @@ export function RightRegistrationTable({
                   {renderRegistrationCellText(row.receipt.originalText)}
                 </td>
                 <td colSpan={9} className="property-registration-table__value">
-                  {renderRegistrationCellText(row.matter.originalText)}
+                  {renderRegistrationCellText(row.matterRecord.originalText)}
                 </td>
               </tr>
             );

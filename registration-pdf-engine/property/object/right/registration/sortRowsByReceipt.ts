@@ -1,16 +1,16 @@
-import type { RightRegistrationRow } from "./RightRegistrationRow";
+import type { RightRegistration } from "./RightRegistration";
 import type { RightRegistrationItem } from "./RightRegistrationItem";
 import { compareReceipts } from "./receipt/sortReceipts";
 
 /** 区分を失わずに甲区・乙区の行を一つの受付順へ並べた要素。 */
 export type SectionedRightRegistrationRow = {
-  readonly sectionType: RightRegistrationRow["sectionType"];
+  readonly sectionType: RightRegistration["sectionType"];
   readonly row: RightRegistrationItem;
 };
 
 /** 甲区・乙区を合わせて受付順に並べる。受付を読めない行は末尾に残す。 */
 export function sortRowsByReceipt(
-  registrations: readonly RightRegistrationRow[],
+  registrations: readonly RightRegistration[],
 ): readonly SectionedRightRegistrationRow[] {
   const combined = registrations.flatMap((registration) =>
     registration.rows.map((row) => ({

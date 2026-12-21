@@ -3,7 +3,7 @@ import { SectionType } from "../../../physical/section/SectionType";
 import { createRightTableRow } from "../../../physical/section/right/RightTableRow";
 import { TableFrame } from "../../../physical/frame/TableFrame";
 import { RightSection } from "../../../physical/section/right/RightSection";
-import { RightRegistrationRow } from "../registration/RightRegistrationRow";
+import { RightRegistration } from "../registration/RightRegistration";
 import { createHolderChanges } from "./createHolderChanges";
 
 describe("createHolderChanges", () => {
@@ -37,7 +37,7 @@ describe("createHolderChanges", () => {
       SectionType.KOU_RIGHT,
       new TableFrame([main, oldChange, other, newChange]),
     );
-    const registration = RightRegistrationRow.fromSection(section);
+    const registration = RightRegistration.fromSection(section);
     expect(registration).not.toBeNull();
     if (registration === null) return;
 
