@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { PropertyPdfAnalysis } from "../../../../../registration-pdf-engine";
-import { createRightRegistration } from "../../../../../registration-pdf-engine/property/object/right/registration/createRightRegistration";
+import type { RightRegistration } from "../../../../../registration-pdf-engine/property/object/right/registration/RightRegistration";
 import { BuildingTitleSection } from "../../../../../registration-pdf-engine/property/physical/section/title/building/BuildingTitleSection";
 import { LandTitleSection } from "../../../../../registration-pdf-engine/property/physical/section/title/land/LandTitleSection";
 import { WholeBuildingTitleSection } from "../../../../../registration-pdf-engine/property/physical/section/title/wholeBuilding/WholeBuildingTitleSection";
@@ -19,10 +19,14 @@ import styles from "./PropertyRegistrationView.module.css";
 
 export function PropertyRegistrationView({
   analysis,
+  kouRegistration,
+  otsuRegistration,
   selectedRow,
   setSelectedRow,
 }: {
   analysis: PropertyPdfAnalysis | null;
+  kouRegistration: RightRegistration | null;
+  otsuRegistration: RightRegistration | null;
   selectedRow: SelectedRightRow | null;
   setSelectedRow: (selectedRow: SelectedRightRow) => void;
 }) {
@@ -89,9 +93,7 @@ export function PropertyRegistrationView({
             ) : (
               <RightRegistrationTable
                 rightSection={registration.kouSection}
-                rightRegistrationRow={createRightRegistration(
-                  registration.kouSection,
-                )}
+                rightRegistrationRow={kouRegistration}
                 selectedRow={selectedRow}
                 setSelectedRow={setSelectedRow}
               />
@@ -103,9 +105,7 @@ export function PropertyRegistrationView({
             ) : (
               <RightRegistrationTable
                 rightSection={registration.otsuSection}
-                rightRegistrationRow={createRightRegistration(
-                  registration.otsuSection,
-                )}
+                rightRegistrationRow={otsuRegistration}
                 selectedRow={selectedRow}
                 setSelectedRow={setSelectedRow}
               />

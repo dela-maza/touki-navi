@@ -1,4 +1,4 @@
-import type { PropertyRegistration } from "../PropertyRegistration";
+import { PropertyRegistrationType, type PropertyRegistration } from "../PropertyRegistration";
 import {
   BuildingTitleSection,
   ExclusivePartTitleSection,
@@ -27,7 +27,7 @@ export function descriptionPropertyRegistration(
     return landTitleSection.description;
   }
 
-  if (propertyRegistrationType === "一般建物") {
+  if (propertyRegistrationType === PropertyRegistrationType.BUILDING) {
     const buildingTitleSection = titleSections.find(
       (section) => section instanceof BuildingTitleSection,
     );

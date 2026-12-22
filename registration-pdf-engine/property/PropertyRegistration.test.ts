@@ -4,7 +4,8 @@ import { PropertyRegistration } from "./PropertyRegistration";
 describe("PropertyRegistration", () => {
   test.each([
     ["┃表題部（土地の表示）┃", "一般土地"],
-    ["┃表題部（建物の表示）┃", "一般建物"],
+    ["┃表題部（建物の表示）┃", "主たる建物"],
+    ["┃表題部（主である建物の表示）┃", "主たる建物"],
     [
       "┃表題部（一棟の建物の表示）┃\n┃表題部（専有部分の建物の表示）┃",
       "区分建物",

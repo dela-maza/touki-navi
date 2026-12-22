@@ -54,7 +54,7 @@ describe("createHolderChange", () => {
 
     const withExtraItem = {
       ...bothChanged,
-      matter: {
+      matterRecord: {
         ...bothChanged.matterRecord,
         records: {
           ...bothChanged.matterRecord.records,

@@ -1,7 +1,6 @@
 import type { RightRegistrationItem } from "../registration/RightRegistrationItem";
 import type { RightRegistration } from "../registration/RightRegistration";
 import { Block } from "./Block";
-import { Tag } from "./tag/tag";
 
 /** 区内の登記行から権利ブロックを作り、所属を確定できない行も返す。 */
 export function buildBlocks(registration: RightRegistration): {
@@ -18,19 +17,18 @@ export function buildBlocks(registration: RightRegistration): {
   for (const item of registration.rows) {
     // 主登記は深さ 0、付記は 1、付記の付記は 2。
     const depth = item.rank.getAppendixDepth();
-    const right = item.right;
+    const { model } = item;
 
     // 権利モデルを作れた場合は新しいブロックを作る。
-    if (right !== null) {
-      const tags = [Tag.fromPurpose(item.purpose)];
-      const block = new Block(right, item, [], tags);
+    if (model?.kind === "right") {
+      const block = new Block(model.value, item, []);
       blocks.push(block);
 
       index = blocks.length - 1; // 今作ったブロックの位置。
       continue;
     }
 
-    if (depth > 0 && !item.createRight()) {
+    if (depth > 0 && !item.isRightCreation()) {
       // 主登記番号を含むので、直近の親の順位配列の長さは今の行の depth と同じ。
       /** 候補行が、今の行の直近の親かを判定する。 */
       const isParentItem = (candidate: RightRegistrationItem): boolean =>
@@ -52,7 +50,6 @@ export function buildBlocks(registration: RightRegistration): {
         const currentBlock = blocks[index];
 
         currentBlock.relatedItems.push(item);
-        currentBlock.tags.push(Tag.fromPurpose(item.purpose));
         continue;
       }
     }

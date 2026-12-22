@@ -1,6 +1,6 @@
 import type { ActionType } from "../../constants/ActionType";
 import type { RightType } from "../../constants/RightType";
-import type { Purpose } from "../../registration/purpose/Purpose";
+import type { Purpose } from "../purpose/Purpose";
 
 /** 一行の登記における権利の種類と、その対象を表す。 */
 export class RightTypeTag {

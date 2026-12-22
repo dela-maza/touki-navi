@@ -1,4 +1,4 @@
-import type { PropertyRegistration } from "../../PropertyRegistration";
+import { PropertyRegistrationType, type PropertyRegistration } from "../../PropertyRegistration";
 import {
   BuildingTitleSection,
   ExclusivePartTitleSection,
@@ -24,7 +24,7 @@ export function formatPropertyListLabel(
       );
     }
 
-    case "一般建物": {
+    case PropertyRegistrationType.BUILDING: {
       const building = titleSections.find(
         (section) => section instanceof BuildingTitleSection,
       );

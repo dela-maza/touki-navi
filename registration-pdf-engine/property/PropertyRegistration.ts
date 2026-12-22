@@ -22,7 +22,7 @@ import { pickPropertyNumber } from "./pickPropertyNumber";
 /** 登記簿全体の不動産種別。 */
 export const PropertyRegistrationType = {
   LAND: "一般土地",
-  BUILDING: "一般建物",
+  BUILDING: "主たる建物",
   CONDOMINIUM: "区分建物",
   CONDOMINIUM_WITH_SITE_RIGHT: "敷地権付区分建物",
 } as const;
@@ -37,7 +37,7 @@ export class PropertyRegistration extends Registration {
   // 不動産番号
   readonly propertyNumber: FixFrame;
 
-  // 不動産種別（一般土地・一般建物・区分建物・敷地権付区分建物）
+  // 不動産種別（一般土地・主たる建物・区分建物・敷地権付区分建物）
   readonly propertyRegistrationType: PropertyRegistrationType;
 
   // 表題部（土地の表示・建物の表示・敷地権の表示...）
@@ -189,8 +189,11 @@ export class PropertyRegistration extends Registration {
       return "一般土地";
     }
 
-    if (hasTitleSection("建物の表示")) {
-      return "一般建物";
+    if (
+      hasTitleSection("建物の表示") ||
+      hasTitleSection("主である建物の表示")
+    ) {
+      return PropertyRegistrationType.BUILDING;
     }
 
     return null;

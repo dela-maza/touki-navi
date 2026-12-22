@@ -1,6 +1,8 @@
 import type { RightSection } from "../../../physical/section/right/RightSection";
 import { BlockIndex } from "../block/BlockIndex";
+import type { RegisteredHolder } from "../registered-person/RegisteredHolder";
 import { Rank } from "./rank/Rank";
+import { resolveValidHolders } from "./resolveValidHolders";
 import { RightRegistrationItem } from "./RightRegistrationItem";
 
 /** 権利部の登記行を登記簿順に保持し、行IDから所属ブロックを引けるようにする。 */
@@ -49,6 +51,11 @@ export class RightRegistration {
   /** 区内の連番に対応する登記行を返す。該当する行がなければ null。 */
   getItemById(id: number): RightRegistrationItem | null {
     return this.rows[id] ?? null;
+  }
+
+  /** 権利行の名義人に後続の名変を反映する。権利モデルや所属先がなければ null。 */
+  getValidHolders(itemId: number): readonly RegisteredHolder[] | null {
+    return resolveValidHolders(this, itemId);
   }
 
   /** 指定行が属する主登記を返す。指定行が主登記ならその行、見つからなければ null。 */

@@ -1,10 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   analyzePropertyPdf,
   type PropertyPdfAnalysis,
 } from "../../../registration-pdf-engine";
+import { createRightRegistration } from "../../../registration-pdf-engine/property/object/right/registration/createRightRegistration";
+import { SectionType } from "../../../registration-pdf-engine/property/physical/section/SectionType";
 import { PropertyRegistrationView } from "./document/property/PropertyRegistrationView";
 import { RegistrationInspector } from "./inspector/RegistrationInspector";
 import { RegistrationProperties } from "./properties/RegistrationProperties";
@@ -61,6 +63,54 @@ export function RegistrationWorkspace({
     };
   }, [file]);
 
+  const analysis =
+    file !== null && state.status === "ready" ? state.analysis : null;
+  const kouSection = analysis?.registration.kouSection ?? null;
+  const otsuSection = analysis?.registration.otsuSection ?? null;
+  const kouRegistration = useMemo(
+    () => (kouSection === null ? null : createRightRegistration(kouSection)),
+    [kouSection],
+  );
+  const otsuRegistration = useMemo(
+    () => (otsuSection === null ? null : createRightRegistration(otsuSection)),
+    [otsuSection],
+  );
+
+  const selectedRegistration =
+    selectedRow?.sectionType === SectionType.KOU_RIGHT
+      ? kouRegistration
+      : otsuRegistration;
+  const currentSelection =
+    selectedRow !== null &&
+    selectedRegistration?.getItemById(selectedRow.row.id) === selectedRow.row
+      ? selectedRow
+      : null;
+
+  // 選択行の名義人を解決する。権利モデルや所属先がなければ undefined。
+  const validValue = useMemo(() => {
+    if (currentSelection === null || selectedRegistration === null) {
+      return undefined;
+    }
+
+    const { model } = currentSelection.row;
+    if (model?.kind !== "right" || model.value.registeredHolders.length === 0) {
+      return undefined;
+    }
+
+    try {
+      return {
+        holders: selectedRegistration.getValidHolders(currentSelection.row.id),
+      };
+    } catch (error: unknown) {
+      return {
+        error:
+          error instanceof Error
+            ? error.message
+            : "名義人の解決に失敗しました。",
+      };
+    }
+  }, [currentSelection, selectedRegistration]);
+
   return (
     <div className={styles.panels}>
       <section
@@ -77,14 +127,19 @@ export function RegistrationWorkspace({
         {(file === null ||
           (state.status === "ready" && view === "document")) && (
           <PropertyRegistrationView
-            analysis={file !== null && state.status === "ready" ? state.analysis : null}
-            selectedRow={selectedRow}
+            analysis={analysis}
+            kouRegistration={kouRegistration}
+            otsuRegistration={otsuRegistration}
+            selectedRow={currentSelection}
             setSelectedRow={setSelectedRow}
           />
         )}
       </section>
       <section className={styles.panel} aria-label="プロパティ">
-        <RegistrationProperties selectedRow={selectedRow} />
+        <RegistrationProperties
+          selectedRow={currentSelection}
+          validValue={validValue}
+        />
       </section>
     </div>
   );

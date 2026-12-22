@@ -36,7 +36,7 @@ describe("RightRegistration.fromSection の行解析", () => {
           rightType: "所有権",
           action: { type: "移転" },
         },
-        right: { kind: "所有権" },
+        model: { kind: "right", value: { kind: "所有権" } },
         receipt: {
           original: "平成３年５月１６日↩第９７６１号",
           date: "平成３年５月１６日",
@@ -82,7 +82,7 @@ describe("RightRegistration.fromSection の行解析", () => {
         rightType: "抵当権",
         action: { type: "設定" },
       },
-      right: null,
+      model: null,
       receipt: null,
     });
   });

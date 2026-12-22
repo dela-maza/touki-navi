@@ -1,3 +1,4 @@
+import type { RightRegistrationItem } from "../registration/RightRegistrationItem";
 import type { RightRegistration } from "../registration/RightRegistration";
 import { buildBlocks } from "./buildBlocks";
 
@@ -35,5 +36,16 @@ export class BlockIndex {
     if (block === undefined) return null;
 
     return [block.rightItemId, ...block.relatedItemIds];
+  }
+
+  /** 同じ区の rows から所属ブロックの行を起点行順に返す。所属先がなければ null。 */
+  getBlockItems(
+    itemId: number,
+    rows: readonly RightRegistrationItem[],
+  ): readonly RightRegistrationItem[] | null {
+    const itemIds = this.getBlockItemIds(itemId);
+    if (itemIds === null) return null;
+
+    return itemIds.map((id) => rows[id]);
   }
 }

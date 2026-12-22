@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
-import type { HolderChange } from './HolderChange'
-import { findHolderChangeValue } from './findHolderChangeValue'
+import { HolderChange } from './HolderChange'
+import { findHolderChangeValue } from '../registration/resolveValidHolders'
 
-const change = (item: string, address: string | null, name: string | null = null): HolderChange => ({
-  cause: '住所移転', item, address, name, remains: {},
-})
+/** 探索に使う、事項欄を読み取った後の名変モデルを作る。 */
+const change = (item: string, address: string | null, name: string | null = null) =>
+  new HolderChange(item, address, name, null, {});
 
 describe('findHolderChangeValue', () => {
   it('名前付きの変更を優先し、下線付きの値を飛ばす', () => {

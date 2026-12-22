@@ -6,7 +6,7 @@ export class Action {
   constructor(readonly type: ActionType) {}
 
   /** 保存・設定・質入なら、権利モデルの生成対象として true を返す。 */
-  createsRight(): boolean {
+  isRightCreation(): boolean {
     return (
       this.type === ActionType.PRESERVATION ||
       this.type === ActionType.ESTABLISHMENT ||

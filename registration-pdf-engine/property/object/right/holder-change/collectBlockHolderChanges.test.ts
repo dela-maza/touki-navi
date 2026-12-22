@@ -4,9 +4,9 @@ import { createRightTableRow } from "../../../physical/section/right/RightTableR
 import { TableFrame } from "../../../physical/frame/TableFrame";
 import { RightSection } from "../../../physical/section/right/RightSection";
 import { RightRegistration } from "../registration/RightRegistration";
-import { createHolderChanges } from "./createHolderChanges";
+import { collectBlockHolderChanges } from "../registration/resolveValidHolders";
 
-describe("createHolderChanges", () => {
+describe("collectBlockHolderChanges", () => {
   it("名変だけを新しい順に返す", () => {
     const oldChange = createRightTableRow([
       "付記１号",
@@ -41,8 +41,9 @@ describe("createHolderChanges", () => {
     expect(registration).not.toBeNull();
     if (registration === null) return;
 
+    const models = registration.rows.map((row) => row.model);
     expect(
-      createHolderChanges(registration.rows.slice(1)).map(
+      collectBlockHolderChanges(models).map(
         (change) => change.address,
       ),
     ).toEqual(["熊本市３番地", "熊本市１番地"]);
