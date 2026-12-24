@@ -30,13 +30,7 @@ export class RightRegistration {
       const location = rank.getFullLocation(currentMainRank);
       if (location === null) return null;
 
-      const row = new RightRegistrationItem(
-        rows.length,
-        location,
-        sourceRow,
-        rank,
-        section.sectionType,
-      );
+      const row = new RightRegistrationItem(rows.length, location, sourceRow, rank);
       const rankId = row.createId();
       if (usedRankIds.has(rankId)) return null;
 

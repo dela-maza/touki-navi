@@ -1,4 +1,4 @@
-import { ActionType } from "../constants/ActionType";
+import { RightActionType } from "../constants/ActionType";
 import { RightType } from "../constants/RightType";
 import { HolderChange } from "../holder-change/HolderChange";
 import type { RightRegistrationItem } from "../registration/RightRegistrationItem";
@@ -31,15 +31,19 @@ export class RightModelFactory {
   private static createRight(
     item: Pick<RightRegistrationItem, "purpose" | "rank" | "matterRecord">,
   ): Right | null {
-    const { action, rightType } = item.purpose;
+    const { actionType, rightType, provisionalRegistration } = item.purpose;
 
-    if (rightType !== RightType.OWNERSHIP || !item.rank.isMain) {
+    if (
+      rightType !== RightType.OWNERSHIP ||
+      !item.rank.isMain ||
+      provisionalRegistration !== null
+    ) {
       return null;
     }
 
     // 登記の動作が所有権を創設するか、所有権移転の主登記であれば、所有権モデルを生成する。
     // 甲区で移転の主登記があれば、所有権を創設する登記がなくても所有権モデルを生成する。
-    if (action?.isRightCreation() || action?.type === ActionType.TRANSFER) {
+    if (item.purpose.isRightCreation() || actionType === RightActionType.TRANSFER) {
       return OwnershipRight.fromMatter(item.matterRecord);
     }
 

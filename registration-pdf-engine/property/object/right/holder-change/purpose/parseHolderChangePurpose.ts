@@ -1,4 +1,4 @@
-import { ActionType } from "../../constants/ActionType";
+import { RightActionType } from "../../constants/ActionType";
 import { HOLDER_CHANGE_PATTERN } from "../../registration/purpose/constants";
 
 /** 目的欄から、対象順位番号と名義人の変更・更正の別を取得する。 */
@@ -6,18 +6,18 @@ export function parseHolderChangePurpose(
   originalText: string
 ): {
   originalText: string;
-  action: typeof ActionType.HOLDER_CHANGE | typeof ActionType.HOLDER_CORRECTION;
+  action: typeof RightActionType.CHANGE | typeof RightActionType.CORRECTION;
   targetRankNumber: string;
 } | null {
   const match = originalText.match(HOLDER_CHANGE_PATTERN);
   if (!match) return null;
 
   // 抹消は別概念。末尾の動作から変更と更正を区別する。
-  if (originalText.includes(ActionType.CANCELLATION)) return null;
-  const action = originalText.endsWith(ActionType.CORRECTION)
-    ? ActionType.HOLDER_CORRECTION
-    : originalText.endsWith(ActionType.CHANGE)
-      ? ActionType.HOLDER_CHANGE
+  if (originalText.includes(RightActionType.CANCELLATION)) return null;
+  const action = originalText.endsWith(RightActionType.CORRECTION)
+    ? RightActionType.CORRECTION
+    : originalText.endsWith(RightActionType.CHANGE)
+      ? RightActionType.CHANGE
       : null;
   if (action === null) return null;
 

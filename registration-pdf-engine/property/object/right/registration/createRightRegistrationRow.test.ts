@@ -34,7 +34,7 @@ describe("RightRegistration.fromSection の行解析", () => {
         purpose: {
           originalText: "所有権移転",
           rightType: "所有権",
-          action: { type: "移転" },
+          actionType: "移転",
         },
         model: { kind: "right", value: { kind: "所有権" } },
         receipt: {
@@ -80,7 +80,7 @@ describe("RightRegistration.fromSection の行解析", () => {
       purpose: {
         originalText: "抵当権設定",
         rightType: "抵当権",
-        action: { type: "設定" },
+        actionType: "設定",
       },
       model: null,
       receipt: null,

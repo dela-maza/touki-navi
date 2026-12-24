@@ -1,8 +1,7 @@
-import { removeSpacesAndLineBreaks } from "../../../../../shared/text/removeSpaces";
-import { ActionType } from "../constants/ActionType";
 import type { RightRegistrationItem } from "../registration/RightRegistrationItem";
 import { Cause } from "../registration/matter/cause/Cause";
 import { readHolderChangeValues } from "./createHolderChange";
+import { parseHolderChangePurpose } from "./purpose/parseHolderChangePurpose";
 
 /** 一行に記録された登記名義人の変更・更正を保持する。 */
 export class HolderChange {
@@ -17,13 +16,7 @@ export class HolderChange {
 
   /** 名変・更正の行から値を読み取る。対象外や読み取れない場合は null。 */
   static fromItem(item: RightRegistrationItem): HolderChange | null {
-    const text = removeSpacesAndLineBreaks(item.purpose.originalText);
-    if (text.endsWith(ActionType.CANCELLATION)) return null;
-
-    const isHolderChange =
-      text.includes("登記名義人") &&
-      (text.includes(ActionType.CHANGE) || text.includes(ActionType.CORRECTION));
-    if (!isHolderChange) return null;
+    if (parseHolderChangePurpose(item.purpose.originalText) === null) return null;
 
     const values = readHolderChangeValues(item.matterRecord);
     if (values === null) return null;

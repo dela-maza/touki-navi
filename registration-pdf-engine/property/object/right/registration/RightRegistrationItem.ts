@@ -1,5 +1,4 @@
 import type { MatterRecord } from "../../../physical/section/right/MatterRecord";
-import type { RightSection } from "../../../physical/section/right/RightSection";
 import type { RightTableRow } from "../../../physical/section/right/RightTableRow";
 import { RightModelFactory, type RightModel } from "../model/RightModel";
 import { Purpose } from "./purpose/Purpose";
@@ -23,9 +22,8 @@ export class RightRegistrationItem {
     readonly rankLocation: readonly string[],
     readonly row: RightTableRow,
     readonly rank: Rank,
-    sectionType: RightSection["sectionType"],
   ) {
-    this.purpose = Purpose.fromText(row.registrationPurpose, sectionType, rank);
+    this.purpose = Purpose.fromText(row.registrationPurpose);
     this.tag = Tag.fromPurpose(this.purpose);
     this.receipt = parseReceipt(row.receipt);
     this.matterRecord = row.matterRecord;
@@ -39,6 +37,6 @@ export class RightRegistrationItem {
 
   /** 目的欄の動作が権利モデルの生成対象なら true を返す。動作を特定できなければ false。 */
   isRightCreation(): boolean {
-    return this.purpose.action?.isRightCreation() ?? false;
+    return this.purpose.isRightCreation();
   }
 }

@@ -1,26 +1,39 @@
-/** 登記の目的に記された行為・処分の類型。原文や主登記・付記登記の区別とは別に保持する。 */
-export const ActionType = {
-  ESTABLISHMENT: '設定',
-  PLEDGE: '質入',
-  PRESERVATION: '保存',
-  TRANSFER: '移転',
-  CHANGE: '変更',
-  CORRECTION: '更正',
-  CANCELLATION: '抹消',
-  HOLDER_CHANGE: '登記名義人変更',
-  HOLDER_CORRECTION: '登記名義人更正',
-  CANCELLATION_RESTORATION: '抹消回復',
-  FINAL_REGISTRATION_OF_PROVISIONAL: '仮登記の本登記',
-  ATTACHMENT: '差押',
-  PROVISIONAL_ATTACHMENT: '仮差押',
-  PROVISIONAL_DISPOSITION: '仮処分',
-} as const
+/** 権利に対する動作。 */
+export const RightActionType = {
+  PRESERVATION: "保存",
+  ESTABLISHMENT: "設定",
+  PLEDGE: "質入",
+  TRANSFER: "移転",
+  CHANGE: "変更",
+  CORRECTION: "更正",
+  CANCELLATION: "抹消",
+  CANCELLATION_RESTORATION: "抹消回復",
+} as const;
 
-export type ActionType = typeof ActionType[keyof typeof ActionType]
+export type RightActionType =
+  (typeof RightActionType)[keyof typeof RightActionType];
 
-const ACTION_TYPES_BY_LENGTH = Object.values(ActionType)
-  .sort((a, b) => b.length - a.length)
+/** 保存・設定・質入のいずれかがあり、抹消がなければ true を返す。 */
+export function isRightCreation(actions: readonly RightActionType[]): boolean {
+  if (actions.includes(RightActionType.CANCELLATION)) return false;
 
-export function findActionAtEnd(text: string): ActionType | null {
-  return ACTION_TYPES_BY_LENGTH.find((action) => text.endsWith(action)) ?? null
+  return actions.some(
+    (action) =>
+      action === RightActionType.PRESERVATION ||
+      action === RightActionType.ESTABLISHMENT ||
+      action === RightActionType.PLEDGE,
+  );
 }
+
+/** 名義人の表示事項、処分制限、仮登記などの登記の区分。 */
+export const RegistrationKind = {
+  HOLDER_DETAILS_CHANGE: "名義人表示事項の変更・更正",
+  ATTACHMENT: "差押",
+  PROVISIONAL_ATTACHMENT: "仮差押",
+  PROVISIONAL_DISPOSITION: "仮処分",
+  PROVISIONAL: "仮登記",
+  FINAL_REGISTRATION_OF_PROVISIONAL: "仮登記に基づく本登記",
+} as const;
+
+export type RegistrationKind =
+  (typeof RegistrationKind)[keyof typeof RegistrationKind];

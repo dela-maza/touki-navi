@@ -1,4 +1,4 @@
-/** 登記の対象となる権利の種類。根抵当権は解析上、抵当権と区別する。 */
+/** 登記の対象として読み取る権利と登記記録の種類。 */
 export const RightType = {
   OWNERSHIP: "所有権",
   SUPERFICIES: "地上権",
@@ -12,11 +12,12 @@ export const RightType = {
   SPOUSAL_RESIDENCE: "配偶者居住権",
   QUARRYING: "採石権",
   REPURCHASE: "買戻権",
+  PROVISIONAL_REGISTRATION: "仮登記",
 } as const;
 
 export type RightType = (typeof RightType)[keyof typeof RightType];
 
-type RightCategory = "所有権" | "用益権" | "担保権" | "その他";
+type RightCategory = "所有権" | "用益権" | "担保権" | "その他" | "登記記録";
 
 /** 登記の目的を解析する際に使う、権利の種類ごとの分類。 */
 export const RIGHT_CATEGORY = {
@@ -35,6 +36,8 @@ export const RIGHT_CATEGORY = {
   [RightType.REVOLVING_MORTGAGE]: "担保権",
 
   [RightType.REPURCHASE]: "その他",
+
+  [RightType.PROVISIONAL_REGISTRATION]: "登記記録",
 } satisfies Record<RightType, RightCategory>;
 
 const RIGHT_TYPES_BY_LENGTH = Object.values(RightType).sort(
@@ -43,4 +46,9 @@ const RIGHT_TYPES_BY_LENGTH = Object.values(RightType).sort(
 
 export function findRightAtEnd(text: string): RightType | null {
   return RIGHT_TYPES_BY_LENGTH.find((right) => text.endsWith(right)) ?? null;
+}
+
+/** 文字列の先頭に一致する最も長い権利名を返す。一致がなければ null。 */
+export function findRightAtStart(text: string): RightType | null {
+  return RIGHT_TYPES_BY_LENGTH.find((right) => text.startsWith(right)) ?? null;
 }
