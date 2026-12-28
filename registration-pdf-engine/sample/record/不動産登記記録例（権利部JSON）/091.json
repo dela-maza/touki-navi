@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 91,
+  "title": "（二）法第49条第1項後段の申請がある場合",
+  "pages": [
+    {
+      "pdf": 34,
+      "printed": 33
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "合体による所有権登記 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共有者\n　何市何町何番地\n　持分３分の２\n　甲 　某\n　何市何町何番地\n　３分の１\n　乙 　某\n平成何年何月何日登記\n乙某持分につき平成何年何月何日受付第何号",
+          "pages": [
+            34
+          ],
+          "purposeSearchText": "合体による所有権登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

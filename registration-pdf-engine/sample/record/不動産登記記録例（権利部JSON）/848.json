@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 848,
+  "title": "15 共に権利の目的である旨の記録を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 267,
+      "printed": 266
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　乙 　某\n抵当権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            267
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共同担保 　目録(あ)第３１１号\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            267
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

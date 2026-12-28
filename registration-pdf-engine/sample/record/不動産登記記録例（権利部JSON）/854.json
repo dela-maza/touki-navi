@@ -1,0 +1,63 @@
+{
+  "exampleNumber": 854,
+  "title": "21 仮登記に基づく本登記の際，仮登記に後れる登記の抹消を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 270,
+      "printed": 269
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            270
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            270
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日贈与_\n_所有者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            270
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番所有権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "２番仮登記の本登記につき\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            270
+          ],
+          "purposeSearchText": "３番所有権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

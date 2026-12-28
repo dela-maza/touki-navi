@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 308,
+  "title": "２ 相続による移転",
+  "pages": [
+    {
+      "pdf": 110,
+      "printed": 109
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番賃借権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n賃借権者\n　何市何町何番地\n　持分２分の１\n　何 　某\n　何市何町何番地\n　２分の１\n　何 　某",
+          "pages": [
+            110
+          ],
+          "purposeSearchText": "何番賃借権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

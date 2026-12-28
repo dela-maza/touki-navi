@@ -1,0 +1,58 @@
+{
+  "exampleNumber": 430,
+  "title": "（五）転抵当の転抵当",
+  "pages": [
+    {
+      "pdf": 140,
+      "printed": 139
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権転抵当 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n転抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            140
+          ],
+          "purposeSearchText": "何番抵当権転抵当"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番付記１号転抵当の転抵当 ",
+          "receiptText": "平成何年何月何日 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定",
+          "pages": [
+            140
+          ],
+          "purposeSearchText": "何番付記１号転抵当の転抵当"
+        },
+        {
+          "rankText": "の付記１号 ",
+          "purposeText": "",
+          "receiptText": "第何号 ",
+          "matterText": "債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n転抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            140
+          ]
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 140,
+          "text": "２ 抵当権のみの譲渡又は放棄の登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

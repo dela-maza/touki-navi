@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 201,
+  "title": "（十一）法人の権利義務の包括承継の場合  (例 宗教法人法(昭和26年法律第126号)附則第18項)",
+  "pages": [
+    {
+      "pdf": 81,
+      "printed": 80
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日宗教法人法附則第１８\n　項の権利承継\n所有者 　何市何町何番地\n　何 　神 　社",
+          "pages": [
+            81
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

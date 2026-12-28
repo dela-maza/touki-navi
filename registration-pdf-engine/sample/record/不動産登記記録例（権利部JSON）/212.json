@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 212,
+  "title": "（九）共有者の各持分の一部移転",
+  "pages": [
+    {
+      "pdf": 83,
+      "printed": 82
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　乙 　某",
+          "pages": [
+            83
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "甲某持分４分の１、乙某持分４分の \n１移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分４分の２\n　丙 　某",
+          "pages": [
+            83
+          ],
+          "purposeSearchText": "甲某持分４分の１、乙某持分４分の１移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

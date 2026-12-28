@@ -1,0 +1,73 @@
+{
+  "exampleNumber": 703,
+  "title": "２ 登記上の利害関係人の承諾を証する情報が提供されない場合",
+  "pages": [
+    {
+      "pdf": 224,
+      "printed": 223
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定保全仮登記（甲区何番仮 \n処分） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金１００万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "抵当権設定保全仮登記（甲区何番仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番抵当権保全仮登記更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n債権額 　金１，０００万円",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "１番抵当権保全仮登記更正"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

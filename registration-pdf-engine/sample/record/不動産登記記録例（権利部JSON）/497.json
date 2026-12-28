@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 497,
+  "title": "10 元本の確定",
+  "pages": [
+    {
+      "pdf": 158,
+      "printed": 157
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            158
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権元本確定 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日確定",
+          "pages": [
+            158
+          ],
+          "purposeSearchText": "１番根抵当権元本確定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

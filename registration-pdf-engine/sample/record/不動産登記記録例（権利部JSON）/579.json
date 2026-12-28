@@ -1,0 +1,78 @@
+{
+  "exampleNumber": 579,
+  "title": "13 仮登記義務者の一人が仮登記された移転請求権の一部移転を受けた場合の権利混同による登記の目的の変更の登記",
+  "pages": [
+    {
+      "pdf": 193,
+      "printed": 192
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（一部事項省略）\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　３分の１\n　乙 　某\n　何市何町何番地\n　３分の１\n　丙 　某",
+          "pages": [
+            193
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "_共有者全員持分全部移転請求権仮登 _\n_記 _",
+          "receiptText": "（事項省略） ",
+          "matterText": "（一部事項省略）\n権利者 　何市何町何番地\n　丁 　某",
+          "pages": [
+            193
+          ],
+          "purposeSearchText": "共有者全員持分全部移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            193
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番共有者全員持分全部移転請求権 \n一部移転 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　持分３分の１\n　乙 　某",
+          "pages": [
+            193
+          ],
+          "purposeSearchText": "３番共有者全員持分全部移転請求権一部移転"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "３番仮登記変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日共有者中乙某持分につ\n　き権利混同\n登記の目的 　乙某を除く共有者全員持分全部\n　移転請求権仮登記",
+          "pages": [
+            193
+          ],
+          "purposeSearchText": "３番仮登記変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 193,
+      "text": "（注）変更前の登記の目的を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

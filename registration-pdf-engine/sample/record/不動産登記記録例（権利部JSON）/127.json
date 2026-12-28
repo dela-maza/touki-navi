@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 127,
+  "title": "（５）非区分建物の附属建物に係る敷地権の登記をした場合の敷地権である旨の登記",
+  "pages": [
+    {
+      "pdf": 46,
+      "printed": 45
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１２ ",
+          "purposeText": "３番共有持分全部敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　何市何町何番地\n　建物の名称 　何\n平成何年何月何日登記",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "３番共有持分全部敷地権"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

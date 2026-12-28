@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 229,
+  "title": "（十）法人格のない社団の構成員全員の共有名義を代表者の単有名義とする所有権移転",
+  "pages": [
+    {
+      "pdf": 88,
+      "printed": 87
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　３分の１\n　乙 　某\n　何市何町何番地\n　３分の１\n　丙 　某",
+          "pages": [
+            88
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "乙某、丙某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日委任の終了\n所有者 　何市何町何番地\n　持分３分の２\n　甲 　某",
+          "pages": [
+            88
+          ],
+          "purposeSearchText": "乙某、丙某持分全部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

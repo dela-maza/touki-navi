@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 625,
+  "title": "九 氏名の更正及び住所移転",
+  "pages": [
+    {
+      "pdf": 205,
+      "printed": 204
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番登記名義人住所、氏名変更、更 \n正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤、平成何年何月何日住所移転\n氏名住所 　何市何町何番地\n　何 　某",
+          "pages": [
+            205
+          ],
+          "purposeSearchText": "何番登記名義人住所、氏名変更、更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 205,
+      "text": "（注）更正前の氏名及び変更前の住所を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

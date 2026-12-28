@@ -1,0 +1,53 @@
+{
+  "exampleNumber": 616,
+  "title": "十一 仮登記に基づく本登記及び仮登記の抹消",
+  "pages": [
+    {
+      "pdf": 204,
+      "printed": 203
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_所有権移転仮登記 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_権利者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            204
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_所有者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            204
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番所有権本登記及び仮登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日解除",
+          "pages": [
+            204
+          ],
+          "purposeSearchText": "何番所有権本登記及び仮登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

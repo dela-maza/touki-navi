@@ -1,0 +1,35 @@
+{
+  "exampleNumber": 153,
+  "title": "（６）転写すべき登記が一個の場合の抵当権等の登記の転写",
+  "pages": [
+    {
+      "pdf": 57,
+      "printed": 56
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "３ ",
+          "purposeText": "何某持分抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "何某持分抵当権設定"
+        }
+      ],
+      "labelText": "（土地の乙区）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 57,
+      "text": "（注）登記の目的の「何某」は，設定時の所有者を記録する。"
+    }
+  ],
+  "review": []
+}

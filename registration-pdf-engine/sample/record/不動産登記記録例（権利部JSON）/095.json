@@ -1,0 +1,45 @@
+{
+  "exampleNumber": 95,
+  "title": "５ 合体前の建物の抵当権等の登記について消滅の承諾を証する情報の提供がある場合",
+  "pages": [
+    {
+      "pdf": 35,
+      "printed": 34
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　消滅承諾\n平成何年何月何日付記",
+          "pages": [
+            35
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        }
+      ],
+      "labelText": "（合体前の建物）",
+      "unparsedText": [
+        {
+          "page": 35,
+          "text": "１ 抵当権設定 （ 事 項 一 部 省 略 ）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 35,
+      "text": "（注）付記登記の年月日は合体登記の年月日である。\n１ 所在の変更又は更正の場合"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

@@ -13,16 +13,27 @@ export const RightActionType = {
 export type RightActionType =
   (typeof RightActionType)[keyof typeof RightActionType];
 
-/** 保存・設定・質入のいずれかがあり、抹消がなければ true を返す。 */
-export function isRightCreation(actions: readonly RightActionType[]): boolean {
-  if (actions.includes(RightActionType.CANCELLATION)) return false;
+const ACTIONS_BY_LENGTH = Object.values(RightActionType).sort(
+  (a, b) => b.length - a.length,
+);
 
-  return actions.some(
-    (action) =>
-      action === RightActionType.PRESERVATION ||
-      action === RightActionType.ESTABLISHMENT ||
-      action === RightActionType.PLEDGE,
-  );
+/** 末尾に一致する最も長い動作名を返す。一致がなければ null。 */
+export function findActionAtEnd(text: string): RightActionType | null {
+  return ACTIONS_BY_LENGTH.find((action) => text.endsWith(action)) ?? null;
+}
+
+/** 権利の創設として扱う動作。 */
+export const CreateRightType = [
+  RightActionType.ESTABLISHMENT,
+  RightActionType.PRESERVATION,
+  RightActionType.PLEDGE,
+] as const;
+
+/** 目的欄に抹消があれば false。設定・保存・質入のいずれかがあれば true を返す。 */
+export function isRightCreation(text: string): boolean {
+  if (text.includes(RightActionType.CANCELLATION)) return false;
+
+  return CreateRightType.some((type) => text.includes(type));
 }
 
 /** 名義人の表示事項、処分制限、仮登記などの登記の区分。 */

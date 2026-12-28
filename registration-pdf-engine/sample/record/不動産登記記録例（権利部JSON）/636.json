@@ -1,0 +1,68 @@
+{
+  "exampleNumber": 636,
+  "title": "三 抵当権の設定の登記の回復",
+  "pages": [
+    {
+      "pdf": 208,
+      "printed": 207
+    },
+    {
+      "pdf": 209,
+      "printed": 208
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n_債権額 _　_金何万円_\n_利息 _　_年何％_\n_債務者 _　_何市何町何番地_\n　_何 _　_某_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            208
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某\n平成何年何月何日登記",
+          "pages": [
+            208,
+            209
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            209
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番抵当権回復 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            209
+          ],
+          "purposeSearchText": "１番抵当権回復"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

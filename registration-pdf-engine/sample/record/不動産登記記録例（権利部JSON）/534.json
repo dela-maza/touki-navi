@@ -1,0 +1,57 @@
+{
+  "exampleNumber": 534,
+  "title": "（一）所有権の移転の登記と同時にする場合",
+  "pages": [
+    {
+      "pdf": 172,
+      "printed": 171
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　何 　某",
+          "pages": [
+            172
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第何号\n代位申請人（受益者） 　何市何町何番地\n　何 　某\n代位原因 　不動産登記法第９９条",
+          "pages": [
+            172
+          ],
+          "purposeSearchText": "信託"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 172,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第何号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 何市何町何番地\n何 某\n２ 受託者に関する事項 何市何町何番地\n何 某\n３ 受益者に関する事項等 受益者 何市何町何番地\n何 某\n４ 信託条項 （事項省略）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 172,
+      "text": "（注）受益者が受託者に代位して委託者と共同して申請する例"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

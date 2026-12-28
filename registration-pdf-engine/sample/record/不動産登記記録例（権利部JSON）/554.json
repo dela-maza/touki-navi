@@ -1,0 +1,95 @@
+{
+  "exampleNumber": 554,
+  "title": "（四）共有物分割の場合④(固有財産と信託財産を固有財産とする場合)",
+  "pages": [
+    {
+      "pdf": 181,
+      "printed": 180
+    },
+    {
+      "pdf": 182,
+      "printed": 181
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　乙 　某",
+          "pages": [
+            181,
+            182
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "甲某持分全部移転（合有） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者\n　何市何町何番地\n　乙 　某\n　何市何町何番地\n　丙 　某\n（受託者乙某、丙某持分２分の１）",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "甲某持分全部移転（合有）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_信託 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_信託目録第何号_",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "受託者乙某、丙某持分２分の１（順 \n位３番で登記した持分）の固有財産 \nとなった旨の登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日共有物分割\n所有者 　何市何町何番地\n　持分２分の１\n　乙 　某",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "受託者乙某、丙某持分２分の１（順位３番で登記した持分）の固有財産となった旨の登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "３番信託登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　共有物分割",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "３番信託登記抹消"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 182,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第何号 平成何年何月何日 信託抹消 平成何年何月何日受付第何号抹消\n第何号\n１ 委託者に関する事項 何市何町何番地\n甲 某\n２ 受託者に関する事項 何市何町何番地\n乙 某\n何市何町何番地\n丙 某\n３ 受益者に関する事項等 受益者 何市何町何番地\n甲 某\n４ 信託条項 （事項省略）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 182,
+      "text": "（注）１ 受託者が二人以上の場合\n２ 信託法第19条第1項"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

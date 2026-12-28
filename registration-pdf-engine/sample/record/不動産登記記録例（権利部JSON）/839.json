@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 839,
+  "title": "６ 承役地の範囲に誤りがある場合",
+  "pages": [
+    {
+      "pdf": 265,
+      "printed": 264
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "地役権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　通行\n_範囲 _　_東側２０平方メートル_\n要役地 　何市何町何番地\n地役権図面第何号",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "地役権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番地役権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "範囲 　東側３０平方メートル\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "何番地役権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

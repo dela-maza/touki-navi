@@ -1,0 +1,48 @@
+{
+  "exampleNumber": 595,
+  "title": "８ 利息増額による抵当権の変更の仮登記",
+  "pages": [
+    {
+      "pdf": 197,
+      "printed": 196
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番抵当権変更仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n利息 　年何％",
+          "pages": [
+            197
+          ],
+          "purposeSearchText": "何番抵当権変更仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            197
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 197,
+      "text": "（注）登記上の利害関係人が存する場合には，その者が承諾したことを証する情報を提供したときに限り，付記登記による。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

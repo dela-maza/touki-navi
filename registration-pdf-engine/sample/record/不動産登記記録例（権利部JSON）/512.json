@@ -1,0 +1,48 @@
+{
+  "exampleNumber": 512,
+  "title": "２ 地上権を目的とする場合",
+  "pages": [
+    {
+      "pdf": 162,
+      "printed": 161
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番地上権付記１号の付記１号買戻 ",
+          "receiptText": "平成何年何月何日 ",
+          "matterText": "原因 　平成何年何月何日売買",
+          "pages": [
+            162
+          ],
+          "purposeSearchText": "何番地上権付記１号の付記１号買戻"
+        },
+        {
+          "rankText": "の付記１号 ",
+          "purposeText": "権移転 ",
+          "receiptText": "第何号 ",
+          "matterText": "買戻権者 　何市何町何番地",
+          "pages": [
+            162
+          ],
+          "purposeSearchText": "権移転"
+        },
+        {
+          "rankText": "の付記１号",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　何 　某",
+          "pages": [
+            162
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

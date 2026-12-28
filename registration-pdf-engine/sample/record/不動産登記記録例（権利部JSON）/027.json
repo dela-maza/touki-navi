@@ -1,0 +1,53 @@
+{
+  "exampleNumber": 27,
+  "title": "（十二）甲土地について抵当権の消滅承諾があった場合，甲土地についてする職権付記",
+  "pages": [
+    {
+      "pdf": 12,
+      "printed": 11
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            12
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１ ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　消滅承諾",
+          "pages": [
+            12
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        },
+        {
+          "rankText": "付記１号",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 12,
+      "text": "（注）１ 付記登記の年月日は分筆登記の年月日である。\n２ 規則第104条第3項"
+    }
+  ],
+  "review": []
+}

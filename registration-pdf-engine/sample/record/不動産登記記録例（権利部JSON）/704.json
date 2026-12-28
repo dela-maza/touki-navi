@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 704,
+  "title": "１ 法第111条第3項又は第114条の規定による仮処分の登記の職権抹消",
+  "pages": [
+    {
+      "pdf": 224,
+      "printed": 223
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": null,
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）仮処分登 \n記抹消",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "仮処分の目的達成により平成何年何月何日登記",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）仮処分登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 224,
+      "text": "（注）仮処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "page": 224,
+      "reason": "権利部の表見出しはあるが甲区・乙区の表示を特定できない"
+    }
+  ]
+}

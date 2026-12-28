@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 216,
+  "title": "（２）持分を取得した特定の登記に係る持分の一部を移転するとき",
+  "pages": [
+    {
+      "pdf": 85,
+      "printed": 84
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "３ ",
+          "purposeText": "丙某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分１０分の２\n　乙 　某",
+          "pages": [
+            85
+          ],
+          "purposeSearchText": "丙某持分全部移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "丁某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分１０分の３\n　乙 　某",
+          "pages": [
+            85
+          ],
+          "purposeSearchText": "丁某持分全部移転"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "乙某持分一部（順位４番で登記した \n持分一部）移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分１０分の１\n　甲 　某",
+          "pages": [
+            85
+          ],
+          "purposeSearchText": "乙某持分一部（順位４番で登記した持分一部）移転"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 85,
+      "text": "（注）順位３番で移転した持分又は順位４番で移転した持分を目的とする抵当権の設定登記等がある場合である。"
+    }
+  ],
+  "review": []
+}

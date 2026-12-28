@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 568,
+  "title": "３ 法第157条第4項の法務局又は地方法務局の長の命令による仮登記",
+  "pages": [
+    {
+      "pdf": 191,
+      "printed": 190
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　何 　某\n平成何年何月何日何法務局長の命令により平成\n　何年何月何日仮登記",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

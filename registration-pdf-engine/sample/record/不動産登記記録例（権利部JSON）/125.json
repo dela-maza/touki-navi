@@ -1,0 +1,84 @@
+{
+  "exampleNumber": 125,
+  "title": "（３）所有権の共有部分の全部が敷地権の場合の敷地権である旨の登記",
+  "pages": [
+    {
+      "pdf": 46,
+      "printed": 45
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n所有者 　（住所省略）\n　甲 　某",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権一部移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n共有者 　（住所省略）\n　持分９分の１\n　乙 　某",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "所有権一部移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "甲某持分一部移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n共有者 　（住所省略）\n　持分９分の１\n　丙 　某",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "甲某持分一部移転"
+        },
+        {
+          "rankText": "（省略） ",
+          "purposeText": "（省略） ",
+          "receiptText": "（省略） ",
+          "matterText": "（省略）",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "（省略）"
+        },
+        {
+          "rankText": "１１ ",
+          "purposeText": "甲某持分全部移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n共有者 　（住所省略）\n　持分９分の１\n　癸 　某",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "甲某持分全部移転"
+        },
+        {
+          "rankText": "１２ ",
+          "purposeText": "共有者全員持分全部敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　何市何町何丁目何番地\n　一棟の建物の名称 　ひばりが丘一号館\n平成何年何月何日登記",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "共有者全員持分全部敷地権"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 46,
+      "text": "（注）１ 一棟の建物の名称がないときは構造及び床面積を記録することを要する。\n２ 一棟の建物に属する全区分建物について敷地権があるときは各区分建物の家屋番号を記録することを要しない。"
+    }
+  ],
+  "review": []
+}

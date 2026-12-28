@@ -1,0 +1,62 @@
+{
+  "exampleNumber": 248,
+  "title": "11 法第105条第2号の仮登記を法第105条第1号の仮登記に更正する場合",
+  "pages": [
+    {
+      "pdf": 94,
+      "printed": 93
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "_所有権移転請求権仮登記 _",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日_売買予約_\n権利者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "所有権移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番仮登記更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n登記の目的 　所有権移転仮登記\n原因 　売買",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "何番仮登記更正"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 94,
+          "text": "１ 所有権の保存の登記の抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

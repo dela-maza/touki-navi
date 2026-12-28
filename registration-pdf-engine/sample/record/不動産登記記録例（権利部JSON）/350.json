@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 350,
+  "title": "２ 債権額の更正",
+  "pages": [
+    {
+      "pdf": 119,
+      "printed": 118
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番質権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n債権額 　金何万円",
+          "pages": [
+            119
+          ],
+          "purposeSearchText": "何番質権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 119,
+      "text": "（注）１ 更正前の債権額を抹消する記号（下線）を記録する。\n２ 登記上の利害関係人が存する場合には，その者が承諾したことを証する情報を提供したときに限り，付記登記による。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 462,
+  "title": "（三）抵当証券作成の嘱託があった場合",
+  "pages": [
+    {
+      "pdf": 148,
+      "printed": 147
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権につき何法務局何出張所 \nの嘱託により平成何年何月何日第何\n号の抵当証券作成",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            148
+          ],
+          "purposeSearchText": "何番抵当権につき何法務局何出張所の嘱託により平成何年何月何日第何号の抵当証券作成"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

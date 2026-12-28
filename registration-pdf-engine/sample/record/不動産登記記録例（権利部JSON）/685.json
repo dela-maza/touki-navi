@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 685,
+  "title": "（三）抵当権の目的となっている地上権の場合",
+  "pages": [
+    {
+      "pdf": 219,
+      "printed": 218
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "１番地上権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却\n地上権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "１番地上権移転"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "１番付記１号抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "１番付記１号抵当権抹消"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "１番付記何号差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "１番付記何号差押登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 219,
+      "text": "（注）担保不動産競売による売却により抹消の対象となる権利の登記及び差押え等の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

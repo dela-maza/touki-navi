@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 575,
+  "title": "９ 仮登記した所有権の移転の仮登記",
+  "pages": [
+    {
+      "pdf": 192,
+      "printed": 191
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番仮登記所有権移転の仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            192
+          ],
+          "purposeSearchText": "何番仮登記所有権移転の仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            192
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

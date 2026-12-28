@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 542,
+  "title": "（二）信託財産管理命令の取消し",
+  "pages": [
+    {
+      "pdf": 176,
+      "printed": 175
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_信託財産管理命令 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何地方裁判所（支部）_\n　_決定_",
+          "pages": [
+            176
+          ],
+          "purposeSearchText": "信託財産管理命令"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番信託財産管理命令抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　取消",
+          "pages": [
+            176
+          ],
+          "purposeSearchText": "何番信託財産管理命令抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 176,
+      "text": "（注）取消しに係る命令を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

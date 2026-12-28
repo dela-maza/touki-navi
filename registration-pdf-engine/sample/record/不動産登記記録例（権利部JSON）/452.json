@@ -1,0 +1,120 @@
+{
+  "exampleNumber": 452,
+  "title": "８ 順位の譲渡又は放棄の解除",
+  "pages": [
+    {
+      "pdf": 145,
+      "printed": 144
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_１ _",
+          "purposeText": "_１番抵当権の３番抵当権への順位譲 _",
+          "receiptText": "_平成何年何月何日 _",
+          "matterText": "_原因 _　_平成何年何月何日順位譲渡（又は順位放_",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "１番抵当権の３番抵当権への順位譲"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "_渡（又は順位放棄） _",
+          "receiptText": "_第何号 _",
+          "matterText": "　_棄）_",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "渡（又は順位放棄）"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "（事項省略） ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "（事項省略）"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            145
+          ]
+        },
+        {
+          "rankText": "_１_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            145
+          ]
+        },
+        {
+          "rankText": "_付１_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            145
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            145
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番付記１号順位譲渡（又は順位放 \n棄）抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日合意解除",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "１番付記１号順位譲渡（又は順位放棄）抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 145,
+      "text": "（注）１番付記１号の順位譲渡(又は順位放棄)の登記及び順位３番の抵当権の順位番号に付された順位譲渡(又は順位放棄)の登記\nの付記番号を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

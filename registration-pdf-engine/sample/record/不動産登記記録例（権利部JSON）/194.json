@@ -1,0 +1,47 @@
+{
+  "exampleNumber": 194,
+  "title": "（六）相続財産分離の場合",
+  "pages": [
+    {
+      "pdf": 79,
+      "printed": 78
+    },
+    {
+      "pdf": 80,
+      "printed": 79
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "相続財産分離 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続財産分離\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            79,
+            80
+          ],
+          "purposeSearchText": "相続財産分離"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 80,
+          "text": "（七）相続人不存在の場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

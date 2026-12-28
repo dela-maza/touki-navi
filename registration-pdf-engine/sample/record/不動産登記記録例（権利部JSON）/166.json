@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 166,
+  "title": "（二）甲区分建物及び乙区分建物を合併する場合(新たに登記記録を作成する場合)",
+  "pages": [
+    {
+      "pdf": 67,
+      "printed": 66
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "合併による所有権登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            67
+          ],
+          "purposeSearchText": "合併による所有権登記"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            67
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 67,
+      "text": "（注）付記登記の年月日は合併登記の年月日である。"
+    }
+  ],
+  "review": []
+}

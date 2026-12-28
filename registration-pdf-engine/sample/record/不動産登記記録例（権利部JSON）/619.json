@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 619,
+  "title": "三 氏名及び住所の変更",
+  "pages": [
+    {
+      "pdf": 204,
+      "printed": 203
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番登記名義人住所、氏名変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日氏名変更\n　平成何年何月何日住所移転\n氏名住所 　何市何町何番地\n　何 　某",
+          "pages": [
+            204
+          ],
+          "purposeSearchText": "何番登記名義人住所、氏名変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 204,
+      "text": "（注）変更前の氏名及び住所を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

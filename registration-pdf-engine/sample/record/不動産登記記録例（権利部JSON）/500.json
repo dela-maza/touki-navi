@@ -1,0 +1,164 @@
+{
+  "exampleNumber": 500,
+  "title": "（二）順位譲渡を受けた根抵当権を分割譲渡する場合",
+  "pages": [
+    {
+      "pdf": 159,
+      "printed": 158
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            159
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権の２番根抵当権への順位 \n譲渡 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日順位譲渡",
+          "pages": [
+            159
+          ],
+          "purposeSearchText": "１番抵当権の２番根抵当権への順位譲渡"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            159
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "_極度額 _　_金１，０００万円_",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者 　何市何町何番地",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "付１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　甲 　銀 　行",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "(あ)",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番(あ)根抵当権変更 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "極度額 　金３００万円\n分割譲渡により平成何年何月何日付記",
+          "pages": [
+            159
+          ],
+          "purposeSearchText": "２番(あ)根抵当権変更"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "２番根抵当権分割譲渡 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            159
+          ],
+          "purposeSearchText": "２番根抵当権分割譲渡"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "極度額 　金７００万円",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者 　何市何町何番地",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "付１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　乙 　銀 　行",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            159
+          ]
+        },
+        {
+          "rankText": "(い)",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            159
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 159,
+      "text": "（注）分割前の極度額を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

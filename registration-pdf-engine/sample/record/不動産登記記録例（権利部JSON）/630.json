@@ -1,0 +1,58 @@
+{
+  "exampleNumber": 630,
+  "title": "十四 住所を同じくする同名異人の共有者が併存する場合",
+  "pages": [
+    {
+      "pdf": 206,
+      "printed": 205
+    },
+    {
+      "pdf": 207,
+      "printed": 206
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　野 　花 　子\n　何市何町何番地\n　２分の１\n　甲 　野 　一 　郎",
+          "pages": [
+            206
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番登記名義人生年月日表示 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "共有者甲野花子の生年月日 　昭和何年何月何日\n　生",
+          "pages": [
+            206
+          ],
+          "purposeSearchText": "２番登記名義人生年月日表示"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "甲野一郎持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n共有者\n　何市何町何番地\n　持分４分の１\n　甲 　野 　花 　子\n　平成何年何月何日生\n　何市何町何番地\n　４分の１\n　甲 　野 　二 　郎",
+          "pages": [
+            206,
+            207
+          ],
+          "purposeSearchText": "甲野一郎持分全部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 843,
+  "title": "10 被担保債権の発生原因日付に誤りがある場合",
+  "pages": [
+    {
+      "pdf": 266,
+      "printed": 265
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "_原因 _　_平成何年何月何日保証契約による求償債_\n　_権同日設定_\n（事項一部省略）",
+          "pages": [
+            266
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　平成何年何月何日保証契約による求償債\n　権同日設定\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            266
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

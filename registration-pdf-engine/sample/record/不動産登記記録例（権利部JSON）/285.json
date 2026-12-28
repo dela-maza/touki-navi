@@ -1,0 +1,65 @@
+{
+  "exampleNumber": 285,
+  "title": "４ 地上権を目的とする地役権の設定",
+  "pages": [
+    {
+      "pdf": 104,
+      "printed": 103
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権地役権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　電線路の障害となる工作物を設置しない\n範囲 　東側６０平方メートル\n要役地 　何市何町何番\n地役権図面第何号",
+          "pages": [
+            104
+          ],
+          "purposeSearchText": "１番地上権地役権設定"
+        }
+      ],
+      "labelText": "（承役地）",
+      "unparsedText": [
+        {
+          "page": 104,
+          "text": "（要役地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "要役地地役権 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "承役地 　何市何町何番\n　順位１番の地上権\n目的 　電線路の障害となる工作物を設置しない\n範囲 　東側６０平方メートル",
+          "pages": [
+            104
+          ],
+          "purposeSearchText": "要役地地役権"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 104,
+      "text": "（注）登記権利者(地役権者)の氏名及び住所を登記することを要しない(法第80条第2項)。"
+    },
+    {
+      "page": 104,
+      "text": "（注）要役地が他の登記所の管轄にある場合のその登記所における記録例である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

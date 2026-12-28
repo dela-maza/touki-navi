@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 834,
+  "title": "１ 登記名義人の住所の変更の登記に誤りがある場合",
+  "pages": [
+    {
+      "pdf": 263,
+      "printed": 262
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番登記名義人住所変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日住所移転\n_住所 _　_何市何町何番地_",
+          "pages": [
+            263
+          ],
+          "purposeSearchText": "何番登記名義人住所変更"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "何番登記名義人住所更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "住所 　何市何町何番地\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            263
+          ],
+          "purposeSearchText": "何番登記名義人住所更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

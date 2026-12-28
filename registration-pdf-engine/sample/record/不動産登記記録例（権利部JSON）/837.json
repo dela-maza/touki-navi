@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 837,
+  "title": "４ 更正の登記により更正した登記の目的を再度更正する場合",
+  "pages": [
+    {
+      "pdf": 264,
+      "printed": 263
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番所有権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_登記の目的 _　_甲某持分全部移転_\n（事項一部省略）",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "何番所有権更正"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "何番所有権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "登記の目的 　乙某持分全部移転\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "何番所有権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

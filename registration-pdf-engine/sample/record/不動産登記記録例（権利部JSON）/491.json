@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 491,
+  "title": "５ 根抵当権者の相続と合意",
+  "pages": [
+    {
+      "pdf": 156,
+      "printed": 155
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n根抵当権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            156
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n根抵当権者\n　何市何町何番地\n　乙 　某\n　何市何町何番地\n　丙 　某\n　何市何町何番地\n　丁 　某",
+          "pages": [
+            156
+          ],
+          "purposeSearchText": "１番根抵当権移転"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合意\n指定根抵当権者 　何市何町何番地\n　乙 　某",
+          "pages": [
+            156
+          ],
+          "purposeSearchText": "１番根抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

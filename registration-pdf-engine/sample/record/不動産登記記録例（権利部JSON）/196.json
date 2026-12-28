@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 196,
+  "title": "（２）死亡時の住所氏名と登記記録に記録されている住所氏名とが異なるとき",
+  "pages": [
+    {
+      "pdf": 80,
+      "printed": 79
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n所有者 　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            80
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番登記名義人住所、氏名変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日氏名変更\n　平成何年何月何日住所移転\n　平成何年何月何日相続人不存在\n登記名義人 　何市何町何番地\n　亡 　乙 　某 　相 　続 　財 　産",
+          "pages": [
+            80
+          ],
+          "purposeSearchText": "２番登記名義人住所、氏名変更"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

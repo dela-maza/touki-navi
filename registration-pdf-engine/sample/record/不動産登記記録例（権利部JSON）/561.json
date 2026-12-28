@@ -1,0 +1,95 @@
+{
+  "exampleNumber": 561,
+  "title": "３ 「持分に関する信託の登記」が一つある物件の場合",
+  "pages": [
+    {
+      "pdf": 187,
+      "printed": 186
+    },
+    {
+      "pdf": 188,
+      "printed": 187
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　何 　某",
+          "pages": [
+            187
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "甲某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　乙 　某\n（受託者持分２分の１）",
+          "pages": [
+            187
+          ],
+          "purposeSearchText": "甲某持分全部移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_信託 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_信託目録第１００号_",
+          "pages": [
+            187
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "合併による所有権登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "共有者 　何市何町何番地\n　持分２分の１\n　何 　某\n受託者 　何市何町何番地\n　乙 　某\n（受託者持分２分の１）",
+          "pages": [
+            187,
+            188
+          ],
+          "purposeSearchText": "合併による所有権登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第２００号",
+          "pages": [
+            188
+          ],
+          "purposeSearchText": "信託"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 188,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第１００号 平成何年何月何日 信託抹消 平成何年何月何日受付第何号抹消\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）\n信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第２００号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 188,
+      "text": "（注）規則第107条第1項第4号，第134条第1項等参照。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

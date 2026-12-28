@@ -1,0 +1,107 @@
+{
+  "exampleNumber": 139,
+  "title": "（１）所有権の登記以外の所有権に関する登記に建物のみに関する旨の付記をする場合",
+  "pages": [
+    {
+      "pdf": 51,
+      "printed": 50
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "買戻特約 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "買戻特約"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番付記１号登記は建物のみに関す ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "２番付記１号登記は建物のみに関す"
+        },
+        {
+          "rankText": "の付記１号 ",
+          "purposeText": "る",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転請求権仮登記 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "所有権移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "余 　白 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番登記は建物のみに関する ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "３番登記は建物のみに関する"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 51,
+      "text": "（注）付記登記の年月日は敷地権の登記の年月日である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

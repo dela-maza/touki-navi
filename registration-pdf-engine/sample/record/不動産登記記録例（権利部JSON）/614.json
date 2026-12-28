@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 614,
+  "title": "九 仮登記の抹消",
+  "pages": [
+    {
+      "pdf": 203,
+      "printed": 202
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_所有権移転仮登記 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_権利者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余白抹消 _",
+          "receiptText": "_余白抹消 _",
+          "matterText": "余白抹消",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "余白抹消"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番仮登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日解除",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "何番仮登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 203,
+      "text": "（注）仮登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 421,
+  "title": "（五）取扱店の変更又は追加の場合",
+  "pages": [
+    {
+      "pdf": 136,
+      "printed": 135
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "取扱店 　何支店",
+          "pages": [
+            136
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 136,
+      "text": "（注）１ 既存の抵当権の登記で「取扱店」の登記をしていないものについては，取扱店の追加の登記をすることができる。\n２ 変更前の取扱店を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

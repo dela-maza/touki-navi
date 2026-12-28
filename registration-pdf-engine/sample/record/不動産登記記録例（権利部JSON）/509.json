@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 509,
+  "title": "１ 所有権を目的とする場合",
+  "pages": [
+    {
+      "pdf": 161,
+      "printed": 160
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第１００号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            161
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "買戻特約 ",
+          "receiptText": "平成何年何月何日 \n第１００号 ",
+          "matterText": "原因 　平成何年何月何日特約\n売買代金 　金何万円\n契約費用 　金何万円\n期間 　平成何年何月何日から何年間\n買戻権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            161
+          ],
+          "purposeSearchText": "買戻特約"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

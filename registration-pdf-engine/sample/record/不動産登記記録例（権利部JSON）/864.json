@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 864,
+  "title": "五 包括許可による承認(平成17年4月18日付け法務省民二第1009号民事局長通達第2)の場合",
+  "pages": [
+    {
+      "pdf": 273,
+      "printed": 272
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日共有物分割による交換\n所有者 　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番登記名義人住所、氏名更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "住所氏名 　何市何町何番地\n　何 　某\n平成何年何月何日受付\n第何号\n登記官の過誤につき職権更正",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "何番登記名義人住所、氏名更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

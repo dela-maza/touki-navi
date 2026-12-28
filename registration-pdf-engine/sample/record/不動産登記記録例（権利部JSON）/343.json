@@ -1,0 +1,45 @@
+{
+  "exampleNumber": 343,
+  "title": "３ 追加担保の場合",
+  "pages": [
+    {
+      "pdf": 118,
+      "printed": 117
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "質権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n質権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            118
+          ],
+          "purposeSearchText": "質権設定"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番質権担保追加 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共同担保 　目録(あ)第何号\n平成何年何月何日付記",
+          "pages": [
+            118
+          ],
+          "purposeSearchText": "何番質権担保追加"
+        }
+      ],
+      "labelText": "（原質権の権利部）"
+    }
+  ],
+  "notes": [],
+  "review": []
+}

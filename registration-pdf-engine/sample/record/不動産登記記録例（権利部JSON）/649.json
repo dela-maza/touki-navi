@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 649,
+  "title": "（２）地上権の準共有持分権の場合",
+  "pages": [
+    {
+      "pdf": 211,
+      "printed": 210
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番地上権何某持分差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　強制管理開始決定\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            211
+          ],
+          "purposeSearchText": "何番地上権何某持分差押"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 211,
+          "text": "（三）強制競売による売却の登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

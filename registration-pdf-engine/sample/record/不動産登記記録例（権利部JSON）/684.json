@@ -1,0 +1,69 @@
+{
+  "exampleNumber": 684,
+  "title": "（二）滞納処分による差押えの登記のある共有持分権の場合",
+  "pages": [
+    {
+      "pdf": 219,
+      "printed": 218
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "５ ",
+          "purposeText": "何某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却\n共有者 　何市何町何番地\n　持分何分の何\n　何 　某",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "何某持分全部移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "何番差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "何番差押登記抹消"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "何番差押登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日５番の登記をしたので滞納処\n　分と強制執行等との手続の調整に関する法律\n　第３２条の規定により抹消",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "何番差押登記抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番、何番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "何番、何番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 219,
+      "text": "（注）担保不動産競売による売却により抹消の対象となる権利の登記及び差押え等の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

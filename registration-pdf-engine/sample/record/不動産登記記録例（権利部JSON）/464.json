@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 464,
+  "title": "（五）元本利息の支払場所の変更",
+  "pages": [
+    {
+      "pdf": 148,
+      "printed": 147
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n元本利息の支払場所 　何市何町何番地\n　株式会社何銀行乙支店",
+          "pages": [
+            148
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 148,
+      "text": "（注）変更前の支払場所を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

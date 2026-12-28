@@ -1,0 +1,100 @@
+{
+  "exampleNumber": 357,
+  "title": "４ 質権の順位の譲渡又は放棄",
+  "pages": [
+    {
+      "pdf": 121,
+      "printed": 120
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "質権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            121
+          ],
+          "purposeSearchText": "質権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番質権の４番抵当権への順位譲渡 \n（又は放棄） ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因　平成何年何月何日順位譲渡（又は放棄）",
+          "pages": [
+            121
+          ],
+          "purposeSearchText": "１番質権の４番抵当権への順位譲渡（又は放棄）"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            121
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            121
+          ]
+        },
+        {
+          "rankText": "１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            121
+          ]
+        },
+        {
+          "rankText": "付１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            121
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            121
+          ]
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 121,
+          "text": "中 略"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 121,
+      "text": "（注）民法第361条，第376条参照。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

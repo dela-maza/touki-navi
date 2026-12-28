@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 459,
+  "title": "（二）債権額を基準に一括して記録する場合",
+  "pages": [
+    {
+      "pdf": 147,
+      "printed": 146
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日債権分割\n分割後の債権 　金何万円何口\n　金何万円何口",
+          "pages": [
+            147
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 147,
+          "text": "３ 抵当証券に関する変更の場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

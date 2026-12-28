@@ -1,0 +1,81 @@
+{
+  "exampleNumber": 743,
+  "title": "５ 第三者の権利に関する登記がある場合",
+  "pages": [
+    {
+      "pdf": 232,
+      "printed": 231
+    },
+    {
+      "pdf": 233,
+      "printed": 232
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            233
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番所有権移転登記原因の破産法に \nよる否認 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日判決（又は決定）",
+          "pages": [
+            233
+          ],
+          "purposeSearchText": "３番所有権移転登記原因の破産法による否認"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　甲 　銀 　行",
+          "pages": [
+            233
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "２番抵当権登記名義人株式会社甲銀 \n行に対する甲区３番所有権移転登記 \n原因の破産法による否認",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日判決（又は決定）",
+          "pages": [
+            233
+          ],
+          "purposeSearchText": "２番抵当権登記名義人株式会社甲銀行に対する甲区３番所有権移転登記原因の破産法による否認"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 233,
+          "text": "１ 嘱託による場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

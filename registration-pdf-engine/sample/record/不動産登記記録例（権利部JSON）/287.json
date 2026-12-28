@@ -1,0 +1,35 @@
+{
+  "exampleNumber": 287,
+  "title": "１ 民法第286条の特約追加",
+  "pages": [
+    {
+      "pdf": 105,
+      "printed": 104
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地役権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n特約 　承役地の所有者は地役権行使のための工\n　作物の設置又はその修繕の義務を負う",
+          "pages": [
+            105
+          ],
+          "purposeSearchText": "１番地役権変更"
+        }
+      ],
+      "labelText": "（承役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 105,
+      "text": "（注）要役地については，特約追加の記録をすることを要しない。"
+    }
+  ],
+  "review": []
+}

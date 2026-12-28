@@ -1,0 +1,73 @@
+{
+  "exampleNumber": 284,
+  "title": "３ 観望地役権",
+  "pages": [
+    {
+      "pdf": 103,
+      "printed": 102
+    },
+    {
+      "pdf": 104,
+      "printed": 103
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地役権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　庭園観望\n範囲 　全部\n特約 　地役権は要役地と共に移転せず要役地の\n　上の他の権利の目的とならない\n要役地 　何市何町何番",
+          "pages": [
+            103,
+            104
+          ],
+          "purposeSearchText": "地役権設定"
+        }
+      ],
+      "labelText": "（承役地）",
+      "unparsedText": [
+        {
+          "page": 104,
+          "text": "（要役地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "要役地地役権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "承役地 　何市何町何番\n　同所何番\n　同所何番\n目的 　庭園観望\n範囲 　全部\n平成何年何月何日登記",
+          "pages": [
+            104
+          ],
+          "purposeSearchText": "要役地地役権"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 104,
+      "text": "（注）登記権利者(地役権者)の氏名及び住所を登記することを要しない(法第80条第2項)。"
+    },
+    {
+      "page": 104,
+      "text": "（注）要役地が承役地と同一登記所の管轄に属する場合の例である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 345,
+  "title": "５ 地上権を目的とする質権の設定",
+  "pages": [
+    {
+      "pdf": 118,
+      "printed": 117
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番地上権質権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日米穀取引同日設定\n債権価格 　金何万円ただし米穀何キログラム引\n　渡債権\n存続期間 　平成何年何月何日から何年\n債務者 　何市何町何番地\n　何 　某\n質権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            118
+          ],
+          "purposeSearchText": "何番地上権質権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

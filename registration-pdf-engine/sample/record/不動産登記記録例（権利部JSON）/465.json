@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 465,
+  "title": "４ 嘱託による抵当証券作成の付記登記の抹消",
+  "pages": [
+    {
+      "pdf": 148,
+      "printed": 147
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番付記何号抵当証券作成付記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            148
+          ],
+          "purposeSearchText": "何番付記何号抵当証券作成付記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 148,
+      "text": "（注）嘱託による抵当証券作成の付記登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

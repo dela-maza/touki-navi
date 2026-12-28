@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 817,
+  "title": "２ 所有権の保存の登記(１で表題登記をした建物に対するもの)",
+  "pages": [
+    {
+      "pdf": 258,
+      "printed": 257
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　何マンション敷地売却組合",
+          "pages": [
+            258
+          ],
+          "purposeSearchText": "所有権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 258,
+      "text": "（注）マンションの建替え等の円滑化に関する法律第150条第1項，マンションの建替え等の円滑化に関する法律による不動産登記\nに関する政令第10条第2項第2号"
+    }
+  ],
+  "review": []
+}

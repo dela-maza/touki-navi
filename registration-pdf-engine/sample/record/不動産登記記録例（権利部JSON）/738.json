@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 738,
+  "title": "６ 否認権のための保全処分に係る手続を続行しない場合",
+  "pages": [
+    {
+      "pdf": 231,
+      "printed": 230
+    },
+    {
+      "pdf": 232,
+      "printed": 231
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）保全処分 \n抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日保全処分効力消滅",
+          "pages": [
+            231,
+            232
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）保全処分抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 232,
+      "text": "（注）保全処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

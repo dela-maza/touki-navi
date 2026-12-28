@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 655,
+  "title": "（二）転付命令等による移転等の登記",
+  "pages": [
+    {
+      "pdf": 213,
+      "printed": 212
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番抵当権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日転付命令（又は譲渡命\n　令、売却命令による売却）\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            213
+          ],
+          "purposeSearchText": "何番抵当権移転"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番付記何号差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日転付命令（又は譲渡命\n　令、売却命令による売却）",
+          "pages": [
+            213
+          ],
+          "purposeSearchText": "何番付記何号差押登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 213,
+      "text": "（注）差押えの登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

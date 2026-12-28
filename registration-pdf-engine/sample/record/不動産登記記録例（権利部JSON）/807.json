@@ -1,0 +1,158 @@
+{
+  "exampleNumber": 807,
+  "title": "（一）敷地利用権が所有権である場合",
+  "pages": [
+    {
+      "pdf": 250,
+      "printed": 249
+    },
+    {
+      "pdf": 251,
+      "printed": 250
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　甲市乙町二丁目３５番１、３５番\n　_地２_\n　_一棟の建物の名称 _　_霞が関マンション_\n_平成２年３月２１日登記_",
+          "pages": [
+            250
+          ],
+          "purposeSearchText": "所有権敷地権"
+        },
+        {
+          "rankText": "_４ _",
+          "purposeText": "_マンションの建替え等の円滑化に関 _\n_する法律による権利変換手続開始 _",
+          "receiptText": "_平成１８年７月１４日 _\n_第２１号 _",
+          "matterText": "_施行者 _　_何市何町何番地_\n　_何マンション建替組合_",
+          "pages": [
+            250
+          ],
+          "purposeSearchText": "マンションの建替え等の円滑化に関する法律による権利変換手続開始"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "３番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更により平成１８年７月１４日登\n　記",
+          "pages": [
+            250
+          ],
+          "purposeSearchText": "３番登記抹消"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "共有者全員持分全部移転 ",
+          "receiptText": "平成１８年７月１４日 \n第２２号 ",
+          "matterText": "原因 　平成１８年７月１４日マンションの建替\n　え等の円滑化に関する法律による権利変換\n共有者 　何市何町何番地\n　持分何分の何\n　Ａ\n　何市何町何番地\n　何分の何\n　Ｂ … …",
+          "pages": [
+            250
+          ],
+          "purposeSearchText": "共有者全員持分全部移転"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "４番権利変換手続開始登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "マンションの建替え等の円滑化に関する法律に\n　よる不動産登記に関する政令第５条第５項の\n　規定により平成１８年７月１４日登記",
+          "pages": [
+            250
+          ],
+          "purposeSearchText": "４番権利変換手続開始登記抹消"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "共有者全員持分全部敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　甲市乙町二丁目３５番１、３５番\n　地２\n　一棟の建物の名称 　何（施行再建マンション\n　名）\n平成１９年３月１１日登記",
+          "pages": [
+            250
+          ],
+          "purposeSearchText": "共有者全員持分全部敷地権"
+        }
+      ],
+      "labelText": "（施行再建マンション①の敷地１・２）"
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第４号",
+          "matterText": "（事項省略）",
+          "pages": [
+            251
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成５年９月３日 \n第１７号",
+          "matterText": "（事項省略）",
+          "pages": [
+            251
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "不動産登記令第４条の特例等を定める省令第１\n８条第１項の規定により移記閉鎖\n不動産の表示 　甲市乙町二丁目３５番何の土地\n平成１８年７月１４日",
+          "pages": [
+            251
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "labelText": "（旧登記記録）"
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第４号 ",
+          "matterText": "（事項一部省略）\n不動産登記令第４条の特例等を定める省令第１\n　８条第１項の規定により順位１番の登記を移\n　記\n平成１８年７月１４日登記",
+          "pages": [
+            251
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_A持分抵当権設定 _",
+          "receiptText": "_平成２年５月１日 _\n_第７号 _",
+          "matterText": "_原因 _　_平成２年５月１日金銭消費貸借同日設定_\n　_（平成１８年７月１４日マンションの建替え_\n　_等の円滑化に関する法律による権利変換）_\n_債権額 _　_金何万円_\n_利息 _　_年何％_\n_損害金 _　_年何％_\n_債務者 _　_何市何町何番地_\n　_Ａ_\n_抵当権者 _　_何市何町何番地_\n　_甲_",
+          "pages": [
+            251
+          ],
+          "purposeSearchText": "A持分抵当権設定"
+        }
+      ],
+      "labelText": "（新登記記録）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 251,
+      "text": "（注）申請に係る抹消すべき権利の登記がある場合には，その抹消の登記は一括してすることができる。この場合には登記の\n目的を「何番、何番抵当権、何番地上権抹消」のように記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

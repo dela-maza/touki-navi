@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 211,
+  "title": "（八）共有持分の一部移転(数個の持分取得の登記がある場合)",
+  "pages": [
+    {
+      "pdf": 83,
+      "printed": 82
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "甲某持分一部（順位５番で登記した \n持分）移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分１０分の１\n　乙 　某",
+          "pages": [
+            83
+          ],
+          "purposeSearchText": "甲某持分一部（順位５番で登記した持分）移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

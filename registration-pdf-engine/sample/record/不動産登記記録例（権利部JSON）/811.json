@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 811,
+  "title": "１ 施行再建マンションの利用権が所有権である場合",
+  "pages": [
+    {
+      "pdf": 256,
+      "printed": 255
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成１８年３月１１日 \n第３００号 ",
+          "matterText": "所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            256
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "差押 ",
+          "receiptText": "平成３年９月１８日 \n第何号 ",
+          "matterText": "原因 　平成３年９月１７日何地方裁判所（支\n　部）差押命令（平成１８年３月１１日マンシ\n　ョンの建替え等の円滑化に関する法律による\n　権利変換）\n債権者 　何市何町何番地\n　何 　某\n平成１８年３月１１日受付\n第３０１号",
+          "pages": [
+            256
+          ],
+          "purposeSearchText": "差押"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成２年５月１日 \n第何号 ",
+          "matterText": "原因 　平成２年５月１日金銭消費貸借同日設定\n　（平成１８年３月１１日マンションの建替え\n　等の円滑化に関する法律による権利変換）\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            256
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

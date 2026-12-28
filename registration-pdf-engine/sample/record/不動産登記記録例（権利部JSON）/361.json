@@ -1,0 +1,59 @@
+{
+  "exampleNumber": 361,
+  "title": "（二）同順位で数個の抵当権が設定される場合",
+  "pages": [
+    {
+      "pdf": 122,
+      "printed": 121
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１(あ) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            122
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１(い) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            122
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１(う) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            122
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１(え) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            122
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

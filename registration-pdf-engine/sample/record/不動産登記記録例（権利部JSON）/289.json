@@ -1,0 +1,65 @@
+{
+  "exampleNumber": 289,
+  "title": "１ 放棄",
+  "pages": [
+    {
+      "pdf": 105,
+      "printed": 104
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "１番地役権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日放棄",
+          "pages": [
+            105
+          ],
+          "purposeSearchText": "１番地役権抹消"
+        }
+      ],
+      "labelText": "（承役地）",
+      "unparsedText": [
+        {
+          "page": 105,
+          "text": "（要役地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "１番要役地地役権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "承役地地役権抹消の登記により平成何年何月何\n　日登記",
+          "pages": [
+            105
+          ],
+          "purposeSearchText": "１番要役地地役権抹消"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 105,
+      "text": "（注）順位１番の地役権の登記に抹消する記号（下線）を記録する。"
+    },
+    {
+      "page": 105,
+      "text": "（注）１ 順位１番の地役権の登記に抹消する記号（下線）を記録する。\n２ 要役地が承役地と同一登記所の管轄に属する場合の例である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

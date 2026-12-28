@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 460,
+  "title": "（一）抵当証券発行の定めの廃止",
+  "pages": [
+    {
+      "pdf": 147,
+      "printed": 146
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n抵当証券発行の定の廃止",
+          "pages": [
+            147
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 147,
+      "text": "（注）変更前の抵当証券発行の定めを抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

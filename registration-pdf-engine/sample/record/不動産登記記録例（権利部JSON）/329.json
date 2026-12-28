@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 329,
+  "title": "１ 一般の先取特権",
+  "pages": [
+    {
+      "pdf": 114,
+      "printed": 113
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "一般の先取特権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月から同年何月までの給料債\n　権の先取特権発生\n債権額 　金何万円\n債務者 　何市何町何番地\n　何 　株 　式 　会 　社\n先取特権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            114
+          ],
+          "purposeSearchText": "一般の先取特権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

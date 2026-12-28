@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 331,
+  "title": "３ 建物の新築工事の先取特権",
+  "pages": [
+    {
+      "pdf": 115,
+      "printed": 114
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "登記義務者表示 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "何市何町何番地\n　何 　某\n不動産工事の先取特権保存の登記により登記",
+          "pages": [
+            115
+          ],
+          "purposeSearchText": "登記義務者表示"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "不動産工事先取特権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日新築請負の先取特権発\n　生\n工事費用予算額 　金何万円\n債務者 　何市何町何番地\n　何 　某\n先取特権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            115
+          ],
+          "purposeSearchText": "不動産工事先取特権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

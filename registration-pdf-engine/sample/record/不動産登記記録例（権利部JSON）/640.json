@@ -1,0 +1,66 @@
+{
+  "exampleNumber": 640,
+  "title": "四 代位による相続(差押え後，公売前の相続の場合)の登記",
+  "pages": [
+    {
+      "pdf": 209,
+      "printed": 208
+    },
+    {
+      "pdf": 210,
+      "printed": 209
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            209
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "差押 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            209
+          ],
+          "purposeSearchText": "差押"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n所有者 　何市何町何丁目何番地\n　乙 　某\n代位者 　財務省\n代位原因 　平成何年何月何日公売",
+          "pages": [
+            209
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 210,
+          "text": "１ 不動産に対する強制執行に関する登記\n（一）強制競売開始決定に係る差押えの登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

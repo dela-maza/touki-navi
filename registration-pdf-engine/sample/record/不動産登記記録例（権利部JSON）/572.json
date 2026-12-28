@@ -1,0 +1,65 @@
+{
+  "exampleNumber": 572,
+  "title": "６ 敷地権付き区分建物の建物のみを目的とする所有権の移転の仮登記",
+  "pages": [
+    {
+      "pdf": 191,
+      "printed": 190
+    },
+    {
+      "pdf": 192,
+      "printed": 191
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番登記は建物のみに関する ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            192
+          ],
+          "purposeSearchText": "何番登記は建物のみに関する"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 192,
+      "text": "（注）登記原因の日付は区分建物の表題部の「敷地権の表示」中「原因及びその日付」に登記した敷地権の登記の登記原因の日\n付より前であることを要する(法第73条第1項第2号)。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

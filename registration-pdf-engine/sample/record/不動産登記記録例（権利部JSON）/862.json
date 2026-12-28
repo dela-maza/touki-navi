@@ -1,0 +1,59 @@
+{
+  "exampleNumber": 862,
+  "title": "１ 登記の抹消の際，誤って抹消すべきでない登記に抹消記号（下線）を付した場合",
+  "pages": [
+    {
+      "pdf": 273,
+      "printed": 272
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n１番抵当権登記の抹消誤りにつき改記",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "２番抵当権抹消 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "２番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,59 @@
+{
+  "exampleNumber": 253,
+  "title": "４ 買戻特約の付記登記がある所有権の移転の登記の抹消",
+  "pages": [
+    {
+      "pdf": 96,
+      "printed": 95
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "_買戻特約 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "買戻特約"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番付記１号買戻権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "３番付記１号買戻権抹消"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "３番所有権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "３番所有権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

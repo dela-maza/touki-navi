@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 213,
+  "title": "（十）共有名義を単有名義とする移転",
+  "pages": [
+    {
+      "pdf": 84,
+      "printed": 83
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　乙 　某",
+          "pages": [
+            84
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "共有者全員持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　丙 　某",
+          "pages": [
+            84
+          ],
+          "purposeSearchText": "共有者全員持分全部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

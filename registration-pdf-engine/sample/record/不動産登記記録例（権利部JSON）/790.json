@@ -1,0 +1,74 @@
+{
+  "exampleNumber": 790,
+  "title": "２ 職権により否認された行為を登記原因とする登記又は否認の登記を抹消する場合",
+  "pages": [
+    {
+      "pdf": 243,
+      "printed": 242
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_所有者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_４ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_所有者 _　_何市何町何番地_\n　_乙 _　_某_",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_５ _",
+          "purposeText": "_４番所有権登記名義人乙某に対する _\n_３番所有権移転登記原因の会社更生 _\n_法による否認_",
+          "receiptText": "_平成何年何月何日 _\n_第何号_",
+          "matterText": "_原因 _　_平成何年何月何日判決（又は決定）_",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "４番所有権登記名義人乙某に対する３番所有権移転登記原因の会社更生法による否認"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "４番、３番所有権、５番否認登記抹 \n消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日売買により会社更生法第２６\n　２条第２項に基づき平成何年何月何日登記",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "４番、３番所有権、５番否認登記抹消"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 243,
+      "text": "（注）否認の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

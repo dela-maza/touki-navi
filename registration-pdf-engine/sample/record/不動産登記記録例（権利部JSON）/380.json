@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 380,
+  "title": "（２）他の登記所からの通知による付記",
+  "pages": [
+    {
+      "pdf": 127,
+      "printed": 126
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            127
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権担保追加 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "共同担保 　目録(あ)第何号",
+          "pages": [
+            127
+          ],
+          "purposeSearchText": "１番抵当権担保追加"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

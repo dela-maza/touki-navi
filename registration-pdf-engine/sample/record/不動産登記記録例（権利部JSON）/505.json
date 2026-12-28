@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 505,
+  "title": "７ 抵当権を目的とした転根抵当権設定の登記",
+  "pages": [
+    {
+      "pdf": 160,
+      "printed": 159
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金１，０００万円\n利息 　年何％\n債務者 　何市何町何番地\n　甲 　某\n抵当権者 　何市何町何番地\n　乙 　某",
+          "pages": [
+            160
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号",
+          "purposeText": "１番抵当権転根抵当 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n極度額 　金５００万円\n債権の範囲 　銀行取引 　手形債権 　小切手債権\n債務者 　何市何町何番地\n　乙 　某\n転根抵当権者 　何市何町何番地\n　株 　式 　会 　社 　丙 　銀 　行",
+          "pages": [
+            160
+          ],
+          "purposeSearchText": "１番抵当権転根抵当"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 160,
+      "text": "（注）昭和49年4月3日付け法務省民三第1753号民事局民事第三課長回答"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 726,
+  "title": "５ 売却の場合",
+  "pages": [
+    {
+      "pdf": 229,
+      "printed": 228
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_２ _",
+          "purposeText": "_破産手続開始 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何時何地方裁判所（支_\n　_部）破産手続開始決定_",
+          "pages": [
+            229
+          ],
+          "purposeSearchText": "破産手続開始"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            229
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "２番破産手続開始登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日売却",
+          "pages": [
+            229
+          ],
+          "purposeSearchText": "２番破産手続開始登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 229,
+      "text": "（注）１ 登記原因の日付は，破産管財人の任意売却の日付である。\n２ 破産手続開始の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

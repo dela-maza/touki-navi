@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 828,
+  "title": "二 権利変換手続開始の登記の抹消",
+  "pages": [
+    {
+      "pdf": 262,
+      "printed": 261
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番権利変換手続開始登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設立認可取消（解散又\n　は施行認可取消）",
+          "pages": [
+            262
+          ],
+          "purposeSearchText": "何番権利変換手続開始登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 448,
+  "title": "４ 移転の付記登記のある抵当権の抹消",
+  "pages": [
+    {
+      "pdf": 144,
+      "printed": 143
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n_債権額 _　_金何万円_\n_債務者 _　_何市何町何番地_\n　_何 _　_某_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "_１番抵当権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日債権譲渡_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "１番抵当権移転"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日弁済",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 144,
+      "text": "（注）順位１番の抵当権の登記及び順位１番付記１号の抵当権の移転の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

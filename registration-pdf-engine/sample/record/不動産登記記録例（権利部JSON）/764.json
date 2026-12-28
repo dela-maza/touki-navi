@@ -1,0 +1,75 @@
+{
+  "exampleNumber": 764,
+  "title": "２ １により抹消された保全処分の登記の回復",
+  "pages": [
+    {
+      "pdf": 237,
+      "printed": 236
+    },
+    {
+      "pdf": 238,
+      "printed": 237
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "_保全処分 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何地方裁判所（支部）_\n　_会社特別清算の保全処分_\n_禁止事項 _　譲渡、質権、抵当権、賃借権の設定\n　_その他一切の処分_",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "保全処分"
+        },
+        {
+          "rankText": "",
+          "purposeText": "保全処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　会社特別清算の保全処分\n禁止事項 　譲渡、質権、抵当権、賃借権の設定\n　その他一切の処分\n平成何年何月何日登記",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "保全処分"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "２番保全処分抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日再生手続開始",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "２番保全処分抹消"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "２番保全処分回復 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日再生手続開始取消",
+          "pages": [
+            238
+          ],
+          "purposeSearchText": "２番保全処分回復"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 238,
+      "text": "（注）保全処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

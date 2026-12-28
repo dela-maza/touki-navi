@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 504,
+  "title": "６ 預金保険法(昭和46年法律第34号)第133条の2第1項による根抵当権の移転",
+  "pages": [
+    {
+      "pdf": 160,
+      "printed": 159
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n根抵当権者 　何市何町何番地\n　株 　式 　会 　社 　甲 　銀 　行",
+          "pages": [
+            160
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日預金保険法第１１３条\n　の２第１項による譲渡\n根抵当権者 　何市何町何番地\n　株 　式 　会 　社 　乙 　銀 　行",
+          "pages": [
+            160
+          ],
+          "purposeSearchText": "１番根抵当権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 237,
+  "title": "（十七）真正な登記名義の回復",
+  "pages": [
+    {
+      "pdf": 90,
+      "printed": 89
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　真正な登記名義の回復\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            90
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

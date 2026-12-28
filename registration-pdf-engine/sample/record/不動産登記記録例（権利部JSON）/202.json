@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 202,
+  "title": "２ 遺贈(特定遺贈及び包括遺贈)又は贈与(死因贈与を含む。)による場合",
+  "pages": [
+    {
+      "pdf": 81,
+      "printed": 80
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日遺贈（又は贈与）\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            81
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 81,
+          "text": "３ 売買による場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

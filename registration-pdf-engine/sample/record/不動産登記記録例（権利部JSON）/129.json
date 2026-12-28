@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 129,
+  "title": "（７）地上権が敷地権である場合の敷地権である旨の登記",
+  "pages": [
+    {
+      "pdf": 47,
+      "printed": 46
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　鉄筋コンクリート造建物所有\n存続期間 　６０年\n地代 　１平方メートル１年何円\n支払時期 　毎年何月何日\n地上権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            47
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番地上権敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　何市何町何丁目何番地\n　一棟の建物の名称 　霞が関マンション\n平成何年何月何日登記",
+          "pages": [
+            47
+          ],
+          "purposeSearchText": "１番地上権敷地権"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 47,
+          "text": "（二）附属建物に係る敷地権の登記をする場合"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 47,
+      "text": "（注）賃借権が敷地権であるときも同様である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

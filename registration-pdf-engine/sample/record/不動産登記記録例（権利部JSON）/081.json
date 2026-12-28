@@ -1,0 +1,80 @@
+{
+  "exampleNumber": 81,
+  "title": "３ 分筆錯誤による抹消の場合",
+  "pages": [
+    {
+      "pdf": 29,
+      "printed": 28
+    },
+    {
+      "pdf": 30,
+      "printed": 29
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            29
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_１ _",
+          "purposeText": "_１番抵当権変更 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_共同担保 _　_目録（あ）第何号_",
+          "pages": [
+            29
+          ],
+          "purposeSearchText": "１番抵当権変更"
+        },
+        {
+          "rankText": "_付記１号_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "_平成何年何月何日付記_",
+          "pages": [
+            30
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番付記１号抵当権変更抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日分筆錯誤により登記",
+          "pages": [
+            30
+          ],
+          "purposeSearchText": "１番付記１号抵当権変更抹消"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 30,
+          "text": "（乙土地）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 30,
+      "text": "（注）所有権以外の権利の登記のある土地の分筆の登記を錯誤により抹消する場合"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

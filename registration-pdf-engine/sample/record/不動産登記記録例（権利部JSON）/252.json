@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 252,
+  "title": "３ 分筆転写により順位１番となった所有権の移転の登記の抹消",
+  "pages": [
+    {
+      "pdf": 96,
+      "printed": 95
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_所有者 _　_何市何町何番地_\n　_何 _　_某_\n_順位５番の登記を転写_\n_平成何年何月何日受付_\n_第何号_",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番所有権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "１番所有権抹消"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某\n２番の登記をしたので順位４番の登記を転写\n平成何年何月何日受付\n第何号",
+          "pages": [
+            96
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

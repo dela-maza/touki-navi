@@ -1,0 +1,53 @@
+{
+  "exampleNumber": 645,
+  "title": "（５）所有権の登記のない場合",
+  "pages": [
+    {
+      "pdf": 210,
+      "printed": 209
+    },
+    {
+      "pdf": 211,
+      "printed": 210
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "所有者 　何市何町何番地\n　何 　某\n平成何年何月何日順位２番の差押登記をするた\n　め登記",
+          "pages": [
+            210,
+            211
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　強制競売開始決定\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            211
+          ],
+          "purposeSearchText": "差押"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 211,
+      "text": "（注）職権で所有権の保存の登記をした上，強制競売開始決定に係る差押えの登記を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

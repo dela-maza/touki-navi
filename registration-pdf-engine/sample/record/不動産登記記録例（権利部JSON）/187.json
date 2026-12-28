@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 187,
+  "title": "２ 共有の場合",
+  "pages": [
+    {
+      "pdf": 78,
+      "printed": 77
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "共有者\n　何市何町何番地\n　持分５分の３\n　甲 　某\n　何市何町何番地\n　５分の１\n　乙 　某\n　何市何町何番地\n　５分の１\n　丙 　某",
+          "pages": [
+            78
+          ],
+          "purposeSearchText": "所有権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 78,
+      "text": "（注）「持分」の表示は，筆頭の共有者のみについてする取扱いで差し支えない。"
+    }
+  ],
+  "review": []
+}

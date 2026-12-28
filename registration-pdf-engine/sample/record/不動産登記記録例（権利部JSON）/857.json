@@ -1,0 +1,79 @@
+{
+  "exampleNumber": 857,
+  "title": "３ 登記の抹消を全部遺漏している場合",
+  "pages": [
+    {
+      "pdf": 271,
+      "printed": 270
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_根抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n根抵当権者 　何市何町何番地 　株 　式 　会 　社\n　何 　商 　会\n平成何年何月何日登記",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_１番根抵当権抹消 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "１番根抵当権抹消"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番根抵当権回復 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付第何号により登記",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "１番根抵当権回復"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "２番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日弁済\n平成何年何月何日登記官の過誤につき何法務局\n　長の承認\n平成何年何月何日登記",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "２番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

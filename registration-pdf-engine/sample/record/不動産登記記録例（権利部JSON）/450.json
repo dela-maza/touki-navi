@@ -1,0 +1,64 @@
+{
+  "exampleNumber": 450,
+  "title": "６ 転抵当の目的となっている原抵当権の消滅",
+  "pages": [
+    {
+      "pdf": 145,
+      "printed": 144
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n_（事項一部省略）_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "_１番抵当権の転抵当 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n_（事項一部省略）_\n_転抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "１番抵当権の転抵当"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日放棄",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番付記１号転抵当抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "１番抵当権抹消により平成何年何月何日登記",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "１番付記１号転抵当抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 145,
+      "text": "（注）順位１番の抵当権の登記及び順位１番付記１号の転抵当の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

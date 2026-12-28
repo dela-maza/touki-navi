@@ -1,0 +1,63 @@
+{
+  "exampleNumber": 516,
+  "title": "２ 買戻期間満了又は混同の場合",
+  "pages": [
+    {
+      "pdf": 163,
+      "printed": 162
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第１００号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            163
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_何 _",
+          "purposeText": "_買戻特約 _",
+          "receiptText": "_平成何年何月何日 _",
+          "matterText": "_原因 _　_平成何年何月何日特約_",
+          "pages": [
+            163
+          ],
+          "purposeSearchText": "買戻特約"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "",
+          "receiptText": "_第１００号 _",
+          "matterText": "_売買代金 _　_金何万円_\n_契約費用 _　_金何万円_\n_期間 _　_平成何年何月何日から何年間買戻権者_\n_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            163
+          ]
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番付記１号買戻権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日買戻期間満了（又は混\n　同）",
+          "pages": [
+            163
+          ],
+          "purposeSearchText": "何番付記１号買戻権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 163,
+      "text": "（注）１ 買戻権の登記の抹消は主登記でする。\n２ 買戻の特約の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

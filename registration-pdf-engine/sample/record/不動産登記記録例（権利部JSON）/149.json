@@ -1,0 +1,72 @@
+{
+  "exampleNumber": 149,
+  "title": "（２）地上権敷地権の全部が敷地権でなくなったとき",
+  "pages": [
+    {
+      "pdf": 54,
+      "printed": 53
+    },
+    {
+      "pdf": 55,
+      "printed": 54
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            55
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権者及び持分登記 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "地上権者\n　何市何町何番地\n　持分３分の１\n　何 　某\n　何市何町何番地\n　３分の１\n　何 　某\n　何市何町何番地\n　３分の１\n　何 　某\n３番登記により平成何年何月何日登記",
+          "pages": [
+            55
+          ],
+          "purposeSearchText": "１番地上権者及び持分登記"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_１番地上権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　_何市何町何丁目何番地_\n　_一棟の建物の名称 _　_何_\n_平成何年何月何日登記_",
+          "pages": [
+            55
+          ],
+          "purposeSearchText": "１番地上権敷地権"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "２番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更登記により平成何年何月何日登\n　記",
+          "pages": [
+            55
+          ],
+          "purposeSearchText": "２番登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 55,
+      "text": "（注）賃借権が敷地権のときも同様である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

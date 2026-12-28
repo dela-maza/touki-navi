@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 189,
+  "title": "（一）通常の相続(共有の場合)",
+  "pages": [
+    {
+      "pdf": 78,
+      "printed": 77
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n共有者\n　何市何町何番地\n　持分４分の２\n　甲 　某\n　何市何町何番地\n　４分の１\n　乙 　某\n　何市何町何番地\n　４分の１\n　丙 　某",
+          "pages": [
+            78
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

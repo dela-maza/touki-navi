@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 117,
+  "title": "２ 甲建物を分棟，分割して甲建物及び乙建物とする場合(一部取壊しを伴う場合)",
+  "pages": [
+    {
+      "pdf": 43,
+      "printed": 42
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　甲 　某\n順位２番の登記を転写\n平成何年何月何日受付\n第何号",
+          "pages": [
+            43
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 43,
+          "text": "１ 敷地権付きでない区分建物についての表題登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

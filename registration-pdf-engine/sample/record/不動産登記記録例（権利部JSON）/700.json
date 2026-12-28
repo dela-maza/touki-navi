@@ -1,0 +1,53 @@
+{
+  "exampleNumber": 700,
+  "title": "５ 抵当権の順位の変更の場合",
+  "pages": [
+    {
+      "pdf": 223,
+      "printed": 222
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権処分禁止仮処分（４番保 \n全仮登記） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　仮処分命令\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            223
+          ],
+          "purposeSearchText": "１番抵当権処分禁止仮処分（４番保全仮登記）"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番、２番、３番順位変更保全仮登 \n記（１番付記１号仮処分） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合意\n第１ 　３番抵当権\n第２ 　２番抵当権\n第３ 　１番抵当権",
+          "pages": [
+            223
+          ],
+          "purposeSearchText": "１番、２番、３番順位変更保全仮登記（１番付記１号仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            223
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

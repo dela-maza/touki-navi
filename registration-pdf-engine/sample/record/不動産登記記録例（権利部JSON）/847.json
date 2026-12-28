@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 847,
+  "title": "14 分筆(分割)登記の際，抵当権消滅承諾の付記登記を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 267,
+      "printed": 266
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            267
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "分筆後の５番２の土地につき何番抵 \n当権消滅 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            267
+          ],
+          "purposeSearchText": "分筆後の５番２の土地につき何番抵当権消滅"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

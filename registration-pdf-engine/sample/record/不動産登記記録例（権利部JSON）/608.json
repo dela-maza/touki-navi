@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 608,
+  "title": "２ 抵当権の設定の場合",
+  "pages": [
+    {
+      "pdf": 201,
+      "printed": 200
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "（仮登記事項） ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "（仮登記事項）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

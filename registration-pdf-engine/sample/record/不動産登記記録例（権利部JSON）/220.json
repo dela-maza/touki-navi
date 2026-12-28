@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 220,
+  "title": "（二）時効取得",
+  "pages": [
+    {
+      "pdf": 86,
+      "printed": 85
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日時効取得\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            86
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 86,
+      "text": "（注）原因日付は，時効の起算日である。"
+    }
+  ],
+  "review": []
+}

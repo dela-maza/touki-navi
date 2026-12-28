@@ -1,0 +1,66 @@
+{
+  "exampleNumber": 702,
+  "title": "１ 登記上の利害関係人がない場合(又はその承諾を証する情報が提供された場合)",
+  "pages": [
+    {
+      "pdf": 223,
+      "printed": 222
+    },
+    {
+      "pdf": 224,
+      "printed": 223
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定保全仮登記（甲区何番仮 \n処分） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n_債権額 _　_金１００万円_\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            223,
+            224
+          ],
+          "purposeSearchText": "抵当権設定保全仮登記（甲区何番仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権保全仮登記更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n債権額 　金１，０００万円",
+          "pages": [
+            224
+          ],
+          "purposeSearchText": "何番抵当権保全仮登記更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 224,
+      "text": "（注）更正前の債権額を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "exampleNumber": 863,
+  "title": "２ 抹消登記の目的中，抹消すべき登記の順位番号を誤っている場合",
+  "pages": [
+    {
+      "pdf": 273,
+      "printed": 272
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項一部省略）_\n_抵当権者 _　_何市何町何番地_\n　_株 _　_式 _　_会 _　_社 _　_何 _　_商 _　_会_",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　商 　会\n１番抵当権登記の抹消誤りにつき改記",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項一部省略）_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "_１番抵当権抹消 _",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日弁済\n（事項一部省略）",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番抹消登記更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "登記の目的 　２番抵当権抹消\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            273
+          ],
+          "purposeSearchText": "３番抹消登記更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

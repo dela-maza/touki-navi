@@ -1,0 +1,58 @@
+{
+  "exampleNumber": 696,
+  "title": "１ 抵当権の設定の場合",
+  "pages": [
+    {
+      "pdf": 221,
+      "printed": 220
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "処分禁止仮処分（乙区１番保全仮登 \n記） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　仮処分命令\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            221
+          ],
+          "purposeSearchText": "処分禁止仮処分（乙区１番保全仮登記）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定保全仮登記（甲区２番仮 \n処分） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n権利者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            221
+          ],
+          "purposeSearchText": "抵当権設定保全仮登記（甲区２番仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            221
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

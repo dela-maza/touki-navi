@@ -1,0 +1,82 @@
+{
+  "exampleNumber": 161,
+  "title": "（一）区分建物でない建物を区分して甲区分建物及び乙区分建物とする場合",
+  "pages": [
+    {
+      "pdf": 62,
+      "printed": 61
+    },
+    {
+      "pdf": 63,
+      "printed": 62
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n所有者 　何市何町何番地\n　何 　某\n順位２番の登記を移記\n平成何年何月何日受付\n第何号",
+          "pages": [
+            62
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某\n順位１番の登記を移記",
+          "pages": [
+            62
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n所有者 　何市何町何番地\n　何 　某\n順位２番の登記を移記\n平成何年何月何日受付\n第何号",
+          "pages": [
+            63
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某\n順位１番の登記を移記",
+          "pages": [
+            63
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

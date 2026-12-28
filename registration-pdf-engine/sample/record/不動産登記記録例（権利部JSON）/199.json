@@ -1,0 +1,47 @@
+{
+  "exampleNumber": 199,
+  "title": "（九）単有名義に登記した後相続放棄の申述受理の審判が取り消された場合",
+  "pages": [
+    {
+      "pdf": 80,
+      "printed": 79
+    },
+    {
+      "pdf": 81,
+      "printed": 80
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n_所有者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            81
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続放棄取消\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　３分の１\n　乙 　某\n　何市何町何番地\n　３分の１\n　丙 　某",
+          "pages": [
+            81
+          ],
+          "purposeSearchText": "２番所有権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

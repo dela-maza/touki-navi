@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 763,
+  "title": "１ 特別清算手続における保全処分の登記の抹消",
+  "pages": [
+    {
+      "pdf": 237,
+      "printed": 236
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_保全処分 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何地方裁判所（支部）_\n　_会社特別清算の保全処分_\n_禁止事項 _　譲渡、質権、抵当権、賃借権の設定\n　_その他一切の処分_",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "保全処分"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番保全処分抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日再生手続開始",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "何番保全処分抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 237,
+      "text": "（注）保全処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

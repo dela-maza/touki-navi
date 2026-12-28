@@ -1,0 +1,89 @@
+{
+  "exampleNumber": 716,
+  "title": "１ 公売による権利の移転及び差押えの登記の職権抹消",
+  "pages": [
+    {
+      "pdf": 227,
+      "printed": 226
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_３ _",
+          "purposeText": "_差押 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何税務署差押_\n_債権者 _　_財務省_",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "差押"
+        },
+        {
+          "rankText": "_４ _",
+          "purposeText": "_差押 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何地方裁判所（支部）_\n　_強制競売開始決定_\n_債権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "差押"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日公売\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "３番差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日公売",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "３番差押登記抹消"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "４番差押登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日５番の登記をしたので、滞納\n　処分と強制執行等との手続の調整に関する法\n　律第１６条の規定により抹消",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "４番差押登記抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番、何番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日公売",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "何番、何番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 227,
+      "text": "（注）１ 競落の場合において，嘱託に係る抹消すべき権利の登記が数個ある場合には，その抹消の登記は一括したもので足り\nる。ただし，この場合には，登記の目的を「何番、何番抵当権、何番根抵当権抹消」のように記録する。\n２ 差押えの登記及び消滅する担保権等の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

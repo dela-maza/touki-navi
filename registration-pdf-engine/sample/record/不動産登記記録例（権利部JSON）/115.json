@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 115,
+  "title": "３ 甲建物の数棟の附属建物を分割して乙建物とする場合",
+  "pages": [
+    {
+      "pdf": 42,
+      "printed": 41
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　甲市乙町二丁目９番地\n　甲 　某\n順位２番の登記を転写\n平成何年何月何日受付\n第何号",
+          "pages": [
+            42
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "所有者 　甲市乙町二丁目９番地\n　甲 　某\n平成何年何月何日分割により附属建物につき登\n　記",
+          "pages": [
+            42
+          ],
+          "purposeSearchText": "所有権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 41,
+      "text": "（注）符号２の建物が規則第128条第2項該当の附属建物である場合には，同項の規定に基づき，分割した符号２の建物について\n所有権の登記をすることを要する。"
+    }
+  ],
+  "review": []
+}

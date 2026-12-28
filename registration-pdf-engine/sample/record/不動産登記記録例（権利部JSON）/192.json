@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 192,
+  "title": "（四）共有持分についての数次の相続(遺産相続を含む。)が一括して申請された場合の登記",
+  "pages": [
+    {
+      "pdf": 79,
+      "printed": 78
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "甲某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　昭和何年何月何日乙某遺産相続平成何年\n　何月何日相続\n共有者\n　何市何町何番地\n　持分４分の１\n　丙 　某\n　何市何町何番地\n　４分の１\n　丁 　某",
+          "pages": [
+            79
+          ],
+          "purposeSearchText": "甲某持分全部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 351,
+  "title": "３ 利息の変更",
+  "pages": [
+    {
+      "pdf": 119,
+      "printed": 118
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番質権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n利息 　年何％",
+          "pages": [
+            119
+          ],
+          "purposeSearchText": "何番質権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 119,
+      "text": "（注）１ 変更前の利息を抹消する記号（下線）を記録する。\n２ 登記上の利害関係人が存する場合には，その者が承諾したことを証する情報を提供したときに限り，付記登記による。"
+    }
+  ],
+  "review": []
+}

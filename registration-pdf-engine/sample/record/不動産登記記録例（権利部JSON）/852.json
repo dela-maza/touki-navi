@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 852,
+  "title": "19 共同担保目録の番号に誤りがある場合",
+  "pages": [
+    {
+      "pdf": 269,
+      "printed": 268
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n連帯債務者\n　何市何町何番地\n　乙 　某\n　何市何町何番地\n　甲 　某\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            269
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

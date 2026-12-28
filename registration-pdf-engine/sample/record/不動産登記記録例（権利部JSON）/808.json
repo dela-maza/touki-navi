@@ -1,0 +1,131 @@
+{
+  "exampleNumber": 808,
+  "title": "（二）敷地利用権が地上権又は賃借権である場合",
+  "pages": [
+    {
+      "pdf": 251,
+      "printed": 250
+    },
+    {
+      "pdf": 252,
+      "printed": 251
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "昭和６０年８月１４日 \n第何号",
+          "matterText": "（事項省略）",
+          "pages": [
+            251
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_１番地上権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　甲市乙町二丁目３５番１、３５番\n　_地２_\n　　_一棟の建物の名称 _　_霞が関マンション_\n_平成２年３月２１日登記_",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "１番地上権敷地権"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成５年９月３日 \n第何号 ",
+          "matterText": "原因 　平成５年９月３日設定\n目的 　地下鉄道敷設\n範囲 　土地の東南隅の地点を含む水平面を基準\n　として下１０メートルから下３０メートルの\n　間\n存続期間 　５０年\n特約 　地上に何トン以上の工作物を設置しては\n　ならない\n地上権者 　何市何町何番何号\n　株式会社東都地下鉄",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "２番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更により平成１８年７月１４日登\n　記",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "２番登記抹消"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "不動産登記令第４条の特例等を定める省令第１\n８条第１項の規定により移記閉鎖\n不動産の表示 　甲市乙町二丁目３２番の土地\n平成１８年７月１４日",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "labelText": "（旧登記記録）",
+      "unparsedText": [
+        {
+          "page": 252,
+          "text": "（新登記記録）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "昭和６０年８月１４日 \n第何号 ",
+          "matterText": "（事項一部省略）\n不動産登記令第４条の特例等を定める省令第１\n　８条第１項の規定により順位１番の登記を移\n　記\n平成１８年７月１４日登記",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権共有者全員持分全部移転 ",
+          "receiptText": "平成１８年７月１４日 \n第１００号 ",
+          "matterText": "原因 　平成１８年７月１４日マンションの建替\n　え等の円滑化に関する法律による権利変換\n地上権者 　何市何町何番地\n　持分何分の何\n　甲 　某\n　何市何町何番地\n　何分の何\n　乙 　某\n　　… …",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "１番地上権共有者全員持分全部移転"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番地上権（甲某持分）抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第何号 ",
+          "matterText": "原因 　平成１年６月１５日金銭消費貸借同日設\n　定（平成１８年７月１４日マンションの建替\n　え等の円滑化に関する法律による権利変換）\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　甲 　某\n抵当権者 　何市何町何番地\n　丙 　某",
+          "pages": [
+            252
+          ],
+          "purposeSearchText": "１番地上権（甲某持分）抵当権設定"
+        }
+      ],
+      "labelText": "（新登記記録）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 252,
+      "text": "（注）権利変換手続開始の登記は，建物の登記記録に記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

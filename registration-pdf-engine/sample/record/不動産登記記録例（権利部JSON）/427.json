@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 427,
+  "title": "（二）債権の一部を担保するための転抵当",
+  "pages": [
+    {
+      "pdf": 139,
+      "printed": 138
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権転抵当 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借債権額１\n　，０００万円のうち５００万円の同月何日設\n　定\n債権額 　金５００万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n転抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            139
+          ],
+          "purposeSearchText": "何番抵当権転抵当"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

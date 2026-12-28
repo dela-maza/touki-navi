@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 258,
+  "title": "（一）借地借家法第23条第1項の事業用定期借地権",
+  "pages": [
+    {
+      "pdf": 97,
+      "printed": 96
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　借地借家法第２３条第１項の建物所有\n存続期間 　４５年\n地代 　１平方メートル１年何万円\n支払時期 　毎年何月何日\n特約 　借地借家法第２３条第１項の特約\n地上権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            97
+          ],
+          "purposeSearchText": "地上権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

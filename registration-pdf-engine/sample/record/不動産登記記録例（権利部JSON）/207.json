@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 207,
+  "title": "（１）失効の定め",
+  "pages": [
+    {
+      "pdf": 82,
+      "printed": 81
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            82
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番所有権移転失効の定 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "買主何某が死亡した時は所有権移転が失効する\n平成何年何月何日付記",
+          "pages": [
+            82
+          ],
+          "purposeSearchText": "２番所有権移転失効の定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

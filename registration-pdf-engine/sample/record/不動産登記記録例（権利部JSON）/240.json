@@ -1,0 +1,100 @@
+{
+  "exampleNumber": 240,
+  "title": "３ 共有名義を単有名義にする場合",
+  "pages": [
+    {
+      "pdf": 91,
+      "printed": 90
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n_共有者_\n　_何市何町何番地_\n　_持分２分の１_\n　_甲 _　_某_\n　_何市何町何番地_\n　_２分の１_\n　_乙 _　_某_",
+          "pages": [
+            91
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            91
+          ],
+          "purposeSearchText": "２番所有権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "甲某持分抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　信 　用 　金 　庫",
+          "pages": [
+            91
+          ],
+          "purposeSearchText": "甲某持分抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "抵当権の目的 　所有権２分の１\n甲区２番付記１号の登記により平成何年何月何\n　日付記",
+          "pages": [
+            91
+          ],
+          "purposeSearchText": "１番抵当権更正"
+        }
+      ],
+      "labelText": "（甲某持分を目的とする抵当権が設定されていた場合）"
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_乙某持分抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n_債権額 _　_金何万円_\n_利息 _　_年何％_\n_損害金 _　_年何％_\n_債務者 _　_何市何町何番地_\n　_何 _　_某_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_信 _　_用 _　_金 _　_庫_",
+          "pages": [
+            91
+          ],
+          "purposeSearchText": "乙某持分抵当権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "甲区２番付記１号の登記により平成何年何月何\n　日登記",
+          "pages": [
+            91
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        }
+      ],
+      "labelText": "（乙某持分を目的とする抵当権が設定されていた場合）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 91,
+      "text": "（注）所有権の更正の登記をしたときは，甲某の持分を目的とする抵当権の登記を職権により更正する。"
+    },
+    {
+      "page": 91,
+      "text": "（注）所有権の更正の登記をしたときは，乙某の持分を目的とする抵当権の登記を職権により抹消する。"
+    }
+  ],
+  "review": []
+}

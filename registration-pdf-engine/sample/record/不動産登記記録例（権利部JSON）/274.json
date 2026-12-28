@@ -1,0 +1,64 @@
+{
+  "exampleNumber": 274,
+  "title": "４ 移転した地上権の消滅",
+  "pages": [
+    {
+      "pdf": 101,
+      "printed": 100
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_地上権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "_１番地上権移転 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番地上権移転"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "（事項省略）",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番地上権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日放棄",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番地上権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 101,
+      "text": "（注）順位１番の地上権の登記及び順位１番付記１号の地上権の移転の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

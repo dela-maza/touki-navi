@@ -1,0 +1,42 @@
+{
+  "exampleNumber": 727,
+  "title": "６ 裁判所から破産手続開始の登記及び破産終結の登記の抹消の嘱託があった場合",
+  "pages": [
+    {
+      "pdf": 229,
+      "printed": 228
+    },
+    {
+      "pdf": 230,
+      "printed": 229
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番破産手続開始登記、何番破産手 \n続終結登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            230
+          ],
+          "purposeSearchText": "何番破産手続開始登記、何番破産手続終結登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 230,
+      "text": "（注）破産手続開始及び破産手続終結の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

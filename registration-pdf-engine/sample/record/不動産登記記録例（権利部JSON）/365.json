@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 365,
+  "title": "（六）抵当権の消滅に関する定めがある場合",
+  "pages": [
+    {
+      "pdf": 123,
+      "printed": 122
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日保証委託契約同日設定\n債権額 　金何万円\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            123
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権消滅の定 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "抵当権者が死亡した時に抵当権は消滅する\n平成何年何月何日付記",
+          "pages": [
+            123
+          ],
+          "purposeSearchText": "１番抵当権消滅の定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

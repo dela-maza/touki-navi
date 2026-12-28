@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 836,
+  "title": "３ 登記の目的に誤りがある場合",
+  "pages": [
+    {
+      "pdf": 264,
+      "printed": 263
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　乙 　某",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "_乙某持分一部移転 _",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分２分の１\n　丙 　某",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "乙某持分一部移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番所有権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "登記の目的 　乙某持分全部移転\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "３番所有権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

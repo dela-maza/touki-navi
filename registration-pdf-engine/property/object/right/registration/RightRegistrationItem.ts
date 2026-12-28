@@ -1,4 +1,5 @@
 import type { MatterRecord } from "../../../physical/section/right/MatterRecord";
+import type { RightSection } from "../../../physical/section/right/RightSection";
 import type { RightTableRow } from "../../../physical/section/right/RightTableRow";
 import { RightModelFactory, type RightModel } from "../model/RightModel";
 import { Purpose } from "./purpose/Purpose";
@@ -16,14 +17,15 @@ export class RightRegistrationItem {
   readonly model: RightModel | null;
 
   /** 区内の連番と順位の位置を保持し、各列から権利または名変のモデルを作る。
-   * 生成対象外や解析できない場合は model が null。 */
+   * 目的欄の解析には区分を渡す。生成対象外や解析できない場合は model が null。 */
   constructor(
     readonly id: number,
     readonly rankLocation: readonly string[],
     readonly row: RightTableRow,
     readonly rank: Rank,
+    sectionType: RightSection.type,
   ) {
-    this.purpose = Purpose.fromText(row.registrationPurpose);
+    this.purpose = Purpose.fromText(row.registrationPurpose, sectionType);
     this.tag = Tag.fromPurpose(this.purpose);
     this.receipt = parseReceipt(row.receipt);
     this.matterRecord = row.matterRecord;

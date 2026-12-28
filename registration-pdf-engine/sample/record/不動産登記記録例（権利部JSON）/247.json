@@ -1,0 +1,53 @@
+{
+  "exampleNumber": 247,
+  "title": "10 所有権に関する仮登記及び本登記を更正する場合",
+  "pages": [
+    {
+      "pdf": 94,
+      "printed": 93
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転請求権仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買予約\n_権利者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "所有権移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n_所有者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番仮登記、本登記更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　乙 　某",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "２番仮登記、本登記更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

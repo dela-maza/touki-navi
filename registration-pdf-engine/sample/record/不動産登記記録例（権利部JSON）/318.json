@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 318,
+  "title": "２ 転借権の登記の抹消の場合",
+  "pages": [
+    {
+      "pdf": 112,
+      "printed": 111
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番付記何号転借権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日解約（又は「放棄」若\n　しくは「存続期間満了」）",
+          "pages": [
+            112
+          ],
+          "purposeSearchText": "何番付記何号転借権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 112,
+      "text": "（注）１ 転借権の登記の抹消も主登記による。\n２ 転借権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

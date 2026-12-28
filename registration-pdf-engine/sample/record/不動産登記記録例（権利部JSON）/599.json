@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 599,
+  "title": "12 仮登記した所有権を目的とする抵当権の設定請求権の仮登記",
+  "pages": [
+    {
+      "pdf": 198,
+      "printed": 197
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "甲区何番仮登記所有権の抵当権設定 \n請求権仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n　予約\n債権額 　金何万円\n債務者 　何市何町何番地\n　何 　某\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            198
+          ],
+          "purposeSearchText": "甲区何番仮登記所有権の抵当権設定請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            198
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "exampleNumber": 437,
+  "title": "（三）同一順位で記号を付した数個の抵当権がある場合の順位の譲渡",
+  "pages": [
+    {
+      "pdf": 142,
+      "printed": 141
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１(あ) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番(あ)抵当権の２番(い)抵当権へ \nの順位譲渡 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日順位譲渡",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "１番(あ)抵当権の２番(い)抵当権への順位譲渡"
+        },
+        {
+          "rankText": "１(い) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "１(う) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２(あ) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２(い) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "１(あ)",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "付１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

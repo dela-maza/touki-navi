@@ -1,0 +1,37 @@
+{
+  "exampleNumber": 471,
+  "title": "（一）社債総額についての登記",
+  "pages": [
+    {
+      "pdf": 149,
+      "printed": 148
+    },
+    {
+      "pdf": 150,
+      "printed": 149
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日物上担保付社債信託\n社債の総額 　金何億円\n何回分割発行\n社債の利率の最高限度 　年何％\n債務者 　何市何町何番地\n　何 　株 　式 　会 　社\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            150
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

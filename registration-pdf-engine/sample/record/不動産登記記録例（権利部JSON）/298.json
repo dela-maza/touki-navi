@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 298,
+  "title": "（二）借地借家法第23条第2項の事業用定期借地権",
+  "pages": [
+    {
+      "pdf": 108,
+      "printed": 107
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "賃借権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　借地借家法第２３条第２項の建物所有\n賃料 　１月何万円（又は「１平方メートル１月\n　何万円」）\n支払時期 　毎月末日\n存続期間 　２５年\n特約 　譲渡、転貸ができる\n賃借権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            108
+          ],
+          "purposeSearchText": "賃借権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

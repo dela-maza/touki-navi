@@ -1,0 +1,77 @@
+{
+  "exampleNumber": 842,
+  "title": "９ 主登記で登記すべき抵当権の債権額増額の登記を付記登記でしている場合",
+  "pages": [
+    {
+      "pdf": 266,
+      "printed": 265
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　商 　会",
+          "pages": [
+            266
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            266
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番抵当権変更 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            266
+          ],
+          "purposeSearchText": "１番抵当権変更"
+        },
+        {
+          "rankText": "_１_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            266
+          ]
+        },
+        {
+          "rankText": "_付記１号_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            266
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番付記１号を３番抵当権変更登記 \nに順位番号更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            266
+          ],
+          "purposeSearchText": "１番付記１号を３番抵当権変更登記に順位番号更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

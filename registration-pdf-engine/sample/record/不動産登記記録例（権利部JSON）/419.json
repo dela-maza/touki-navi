@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 419,
+  "title": "（三）被担保債権の発生原因を遺漏した場合",
+  "pages": [
+    {
+      "pdf": 136,
+      "printed": 135
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　遺漏\n原因 　平成何年何月何日金銭消費貸借同日設定",
+          "pages": [
+            136
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 136,
+      "text": "（注）登記原因の日付の記録を要しない。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 742,
+  "title": "４ 登記の転得者に対する否認の場合",
+  "pages": [
+    {
+      "pdf": 232,
+      "printed": 231
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            232
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　乙 　某",
+          "pages": [
+            232
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "４番所有権登記名義人乙某に対する \n３番所有権移転登記の破産法による \n否認",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日判決（又は決定）",
+          "pages": [
+            232
+          ],
+          "purposeSearchText": "４番所有権登記名義人乙某に対する３番所有権移転登記の破産法による否認"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 232,
+      "text": "（注）所有権以外の権利の登記の登記原因である行為の否認の場合の登記の記録は，この例に準ずる。"
+    }
+  ],
+  "review": []
+}

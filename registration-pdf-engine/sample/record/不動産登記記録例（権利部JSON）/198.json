@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 198,
+  "title": "（八）遺留分減殺の場合",
+  "pages": [
+    {
+      "pdf": 80,
+      "printed": 79
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日遺留分減殺\n共有者\n　何市何町何番地\n　持分４分の１\n　甲 　某\n　何市何町何番地\n　４分の１\n　乙 　某",
+          "pages": [
+            80
+          ],
+          "purposeSearchText": "所有権一部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 446,
+  "title": "２ 抵当権の放棄又は解除(合意解除)",
+  "pages": [
+    {
+      "pdf": 144,
+      "printed": 143
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日放棄又は解除（合意解\n　除）",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "何番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 144,
+      "text": "（注）抵当権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 249,
+  "title": "（一）登記記録を閉鎖する場合",
+  "pages": [
+    {
+      "pdf": 95,
+      "printed": 94
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_所有権保存 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_所有者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            95
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番所有権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            95
+          ],
+          "purposeSearchText": "１番所有権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 95,
+      "text": "（注）所有権の保存の登記を抹消した場合は，登記記録を閉鎖することが原則である(昭和34年5月13日付け民事甲第455号民事局長\n通達，昭和36年9月2日付け民事甲第2163号民事局長回答)。"
+    }
+  ],
+  "review": []
+}

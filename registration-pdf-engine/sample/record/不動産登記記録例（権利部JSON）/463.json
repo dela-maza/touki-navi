@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 463,
+  "title": "（四）抵当証券交付の付記登記の嘱託があった場合",
+  "pages": [
+    {
+      "pdf": 148,
+      "printed": 147
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権につき抵当証券交付 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "平成何年何月何日何法務局何出張所において第\n何号抵当証券交付",
+          "pages": [
+            148
+          ],
+          "purposeSearchText": "何番抵当権につき抵当証券交付"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

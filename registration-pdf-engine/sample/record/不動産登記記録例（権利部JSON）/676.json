@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 676,
+  "title": "（二）抵当権(地上権)の場合",
+  "pages": [
+    {
+      "pdf": 217,
+      "printed": 216
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番抵当権（地上権）仮処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　仮処分命令\n禁止事項 　譲渡その他一切の処分\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            217
+          ],
+          "purposeSearchText": "何番抵当権（地上権）仮処分"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

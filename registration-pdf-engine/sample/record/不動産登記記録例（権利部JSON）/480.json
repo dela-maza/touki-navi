@@ -1,0 +1,64 @@
+{
+  "exampleNumber": 480,
+  "title": "（一）交替的変更の場合及び追加的変更の場合",
+  "pages": [
+    {
+      "pdf": 152,
+      "printed": 151
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n_債権の範囲 _　平成何年何月何日手形貸付契約",
+          "pages": [
+            152
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n債権の範囲 　売買取引",
+          "pages": [
+            152
+          ],
+          "purposeSearchText": "１番根抵当権変更"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n_債権の範囲 _　_銀行取引_",
+          "pages": [
+            152
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n債権の範囲 　銀行取引 　手形債権 　小切手債権",
+          "pages": [
+            152
+          ],
+          "purposeSearchText": "２番根抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 152,
+      "text": "（注）１ １付記１号は交替的変更，２付記１号は追加的変更の場合である。\n２ 債権の範囲の変更については，後順位の抵当権者その他の第三者の承諾を得ることは要しない(民法第398条の4第2項）。\n３ 変更前の債権の範囲を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

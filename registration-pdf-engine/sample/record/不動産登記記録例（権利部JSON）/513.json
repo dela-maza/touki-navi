@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 513,
+  "title": "１ 買戻代金の変更",
+  "pages": [
+    {
+      "pdf": 162,
+      "printed": 161
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番付記１号買戻権変更 ",
+          "receiptText": "平成何年何月何日 ",
+          "matterText": "原因 　平成何年何月何日変更",
+          "pages": [
+            162
+          ],
+          "purposeSearchText": "何番付記１号買戻権変更"
+        },
+        {
+          "rankText": "の付記１号 ",
+          "purposeText": "",
+          "receiptText": "第何号 ",
+          "matterText": "売買代金 　金何万円",
+          "pages": [
+            162
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 162,
+      "text": "（注）１ 登記上の利害関係人が存する場合には，その者が承諾したことを証する情報を提供したときに限り，付記登記による。\n２ 変更前の売買代金を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

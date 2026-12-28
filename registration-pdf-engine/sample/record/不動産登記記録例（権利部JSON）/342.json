@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 342,
+  "title": "２ 二個以上の質権の設定",
+  "pages": [
+    {
+      "pdf": 117,
+      "printed": 116
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "質権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n質権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            117
+          ],
+          "purposeSearchText": "質権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

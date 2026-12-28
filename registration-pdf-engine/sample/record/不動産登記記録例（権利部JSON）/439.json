@@ -1,0 +1,85 @@
+{
+  "exampleNumber": 439,
+  "title": "（五）抵当権の一部の順位の譲渡又は放棄",
+  "pages": [
+    {
+      "pdf": 142,
+      "printed": 141
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n債権額 　金１，５００万円",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権の一部（金１，５００万 \n円のうち１，０００万円分）の２番 \n抵当権への順位譲渡（又は順位放\n棄）",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日抵当権一部順位譲渡\n（又は順位放棄）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "１番抵当権の一部（金１，５００万円のうち１，０００万円分）の２番抵当権への順位譲渡（又は順位放棄）"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "債権額 　金１，２００万円",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "付１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

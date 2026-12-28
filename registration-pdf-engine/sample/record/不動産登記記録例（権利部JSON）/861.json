@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 861,
+  "title": "４ 現に効力を有しない登記を移記したため現に効力を有する登記を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 272,
+      "printed": 271
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_\n_順位２番の登記を移記_\n_平成何年何月何日受付_\n_第何号_",
+          "pages": [
+            272
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番所有権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平何年何月何日受付\n第何号により登記",
+          "pages": [
+            272
+          ],
+          "purposeSearchText": "１番所有権抹消"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "所有者 　何市何町何番地\n　何 　某\n２番の登記をしたので順位何番の登記を移記\n平成何年何月何日登記",
+          "pages": [
+            272
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

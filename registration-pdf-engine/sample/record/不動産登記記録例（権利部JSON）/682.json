@@ -1,0 +1,55 @@
+{
+  "exampleNumber": 682,
+  "title": "（五）特定の区分建物に係る敷地権のみを目的とする既存の抵当権の実行としての差押えの場合",
+  "pages": [
+    {
+      "pdf": 218,
+      "printed": 217
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１２ ",
+          "purposeText": "共有者全員持分全部敷地権 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            218
+          ],
+          "purposeSearchText": "共有者全員持分全部敷地権"
+        },
+        {
+          "rankText": "１３ ",
+          "purposeText": "何某持分差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　担保不動産競売開始決定\n債権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            218
+          ],
+          "purposeSearchText": "何某持分差押"
+        }
+      ],
+      "labelText": "（敷地権の目的である土地の甲区）",
+      "unparsedText": [
+        {
+          "page": 218,
+          "text": "２ 担保権の実行としての担保不動産競売による売却の登記"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 218,
+      "text": "（注）「何某」は区分建物の所有者を記録する。「何某」の敷地権取得の登記を転写することを要しない。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

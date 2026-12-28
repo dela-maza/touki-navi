@@ -1,0 +1,63 @@
+{
+  "exampleNumber": 276,
+  "title": "６ 移転した地上権の移転原因の解除の場合",
+  "pages": [
+    {
+      "pdf": 101,
+      "printed": 100
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "_１ _",
+          "purposeText": "_１番地上権移転 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番地上権移転"
+        },
+        {
+          "rankText": "_付記１号_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            101
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番付記１号地上権移転抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日解除",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番付記１号地上権移転抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 102,
+      "text": "（注）順位１番付記１号の地上権の移転の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

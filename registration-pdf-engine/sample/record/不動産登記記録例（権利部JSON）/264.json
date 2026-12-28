@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 264,
+  "title": "４ 地上権の一部移転により取得した共有地上権の持分の一部移転",
+  "pages": [
+    {
+      "pdf": 99,
+      "printed": 98
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "地上権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            99
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n地上権者 　何市何町何番地\n　持分４分の１\n　乙 　某\n　何市何町何番地\n　４分の１\n　丙 　某",
+          "pages": [
+            99
+          ],
+          "purposeSearchText": "１番地上権一部移転"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番地上権乙某持分一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n地上権者 　何市何町何番地\n　持分８分の１\n　丁 　某",
+          "pages": [
+            99
+          ],
+          "purposeSearchText": "１番地上権乙某持分一部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

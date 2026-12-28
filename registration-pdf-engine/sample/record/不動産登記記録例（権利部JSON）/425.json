@@ -1,0 +1,204 @@
+{
+  "exampleNumber": 425,
+  "title": "の登記がされ，さらに区分建物に他の抵当権が設定された場合に両抵当権の順位を変更するとき",
+  "pages": [
+    {
+      "pdf": 138,
+      "printed": 137
+    },
+    {
+      "pdf": 139,
+      "printed": 138
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番登記は建物のみに関する ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "１番登記は建物のみに関する"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番、２番順位変更 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "原因 　平成何年何月何日合意\n第１ 　２番抵当権\n第２ 　１番抵当権",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "１番、２番順位変更"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番登記は建物のみに関する ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "３番登記は建物のみに関する"
+        }
+      ],
+      "labelText": "（専有部分の乙区）"
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権担保追加 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "１番抵当権担保追加"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番抵当権及び甲市乙町何番地一棟 \nの建物の名称何家屋番号何番の建物 \nの敷地権の抵当権（建物につき順位 \n２番で登記した抵当権）順位変更",
+          "receiptText": "（事項省略） ",
+          "matterText": "原因 　平成何年何月何日合意\n第１ 　建物につき順位２番で登記した抵当権\n第２ 　１番抵当権",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "１番抵当権及び甲市乙町何番地一棟の建物の名称何家屋番号何番の建物の敷地権の抵当権（建物につき順位２番で登記した抵当権）順位変更"
+        }
+      ],
+      "labelText": "（土地の乙区）",
+      "unparsedText": [
+        {
+          "page": 139,
+          "text": "１ 転抵当の登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

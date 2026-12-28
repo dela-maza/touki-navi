@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 391,
+  "title": "４ 相続による場合",
+  "pages": [
+    {
+      "pdf": 130,
+      "printed": 129
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n抵当権者\n　何市何町何番地\n　持分２分の１\n　何 　某\n　何市何町何番地\n　２分の１\n　何 　某",
+          "pages": [
+            130
+          ],
+          "purposeSearchText": "１番抵当権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

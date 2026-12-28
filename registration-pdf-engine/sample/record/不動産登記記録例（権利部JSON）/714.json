@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 714,
+  "title": "２ 延納担保物処分による差押えの場合",
+  "pages": [
+    {
+      "pdf": 227,
+      "printed": 226
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何税務署担保物処分の\n　差押\n債権者 　財務省",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "差押"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

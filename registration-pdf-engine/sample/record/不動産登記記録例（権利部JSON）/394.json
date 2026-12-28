@@ -1,0 +1,38 @@
+{
+  "exampleNumber": 394,
+  "title": "７ 転抵当権の移転の場合",
+  "pages": [
+    {
+      "pdf": 130,
+      "printed": 129
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番付記１号転抵当権移転 ",
+          "receiptText": "平成何年何月何日 ",
+          "matterText": "原因 　平成何年何月何日債権譲渡",
+          "pages": [
+            130
+          ],
+          "purposeSearchText": "何番付記１号転抵当権移転"
+        },
+        {
+          "rankText": "の付記１号 ",
+          "purposeText": "",
+          "receiptText": "第何号 ",
+          "matterText": "転抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            130
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

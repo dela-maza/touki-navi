@@ -1,0 +1,38 @@
+{
+  "exampleNumber": 330,
+  "title": "２ 不動産の保存の先取特権",
+  "pages": [
+    {
+      "pdf": 114,
+      "printed": 113
+    },
+    {
+      "pdf": 115,
+      "printed": 114
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "不動産保存先取特権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日修繕費の先取特権発生\n債権額 　金何万円\n債務者 　何市何町何番地\n　何 　某\n先取特権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            114,
+            115
+          ],
+          "purposeSearchText": "不動産保存先取特権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

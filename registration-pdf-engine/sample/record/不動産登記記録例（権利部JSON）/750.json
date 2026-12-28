@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 750,
+  "title": "一 保全処分の登記",
+  "pages": [
+    {
+      "pdf": 235,
+      "printed": 234
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "保全処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　会社特別清算の保全処分\n禁止事項 　譲渡、質権、抵当権、賃借権の設定\n　その他一切の処分",
+          "pages": [
+            235
+          ],
+          "purposeSearchText": "保全処分"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 235,
+      "text": "（注）保全処分が会社財産又は発起人等の財産に対してされた場合である。"
+    }
+  ],
+  "review": []
+}

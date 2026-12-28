@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 279,
+  "title": "三 永小作権の変更の登記",
+  "pages": [
+    {
+      "pdf": 102,
+      "printed": 101
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番永小作権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n小作料 　１年何万円",
+          "pages": [
+            102
+          ],
+          "purposeSearchText": "１番永小作権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 102,
+      "text": "（注）変更前の小作料を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

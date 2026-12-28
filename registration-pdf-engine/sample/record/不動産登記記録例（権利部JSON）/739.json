@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 739,
+  "title": "１ 登記の原因である行為の否認の場合",
+  "pages": [
+    {
+      "pdf": 232,
+      "printed": 231
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番所有権移転登記原因の破産法に \nよる否認 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日判決（又は決定）",
+          "pages": [
+            232
+          ],
+          "purposeSearchText": "何番所有権移転登記原因の破産法による否認"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 232,
+      "text": "（注）所有権以外の権利の登記の登記原因である行為の否認の場合の登記の記録は，この記録例に準ずる。"
+    }
+  ],
+  "review": []
+}

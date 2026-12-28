@@ -1,0 +1,84 @@
+{
+  "exampleNumber": 169,
+  "title": "（一）共用部分である旨の登記",
+  "pages": [
+    {
+      "pdf": 69,
+      "printed": 68
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_所有権保存 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_所有者 _　_甲市乙二丁目９９番地_\n　_甲 _　_某_",
+          "pages": [
+            69
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_所有者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            69
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "２番、１番所有権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日不動産登記法第５８条第４項\n　の規定により抹消",
+          "pages": [
+            69
+          ],
+          "purposeSearchText": "２番、１番所有権抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第３０５３８号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n　_（事項省略）_\n_抵当権者 _　東京都千代田区大手町一丁目１番地\n　_株 _　_式 _　_会 _　_社 _　_何 _　_銀 _　_行_",
+          "pages": [
+            69
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_根抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第３１３２６号 _",
+          "matterText": "_原因 _　_平成何年何月何日設定_\n　_（事項省略）_\n_根抵当権者 _　東京都千代田区有楽町二丁目５番\n　_地_\n　_株 _　_式 _　_会 _　_社 _　_何 _　_銀 _　_行_",
+          "pages": [
+            69
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番抵当権、２番根抵当権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日不動産登記法第５８条第４項\n　の規定により抹消",
+          "pages": [
+            69
+          ],
+          "purposeSearchText": "１番抵当権、２番根抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

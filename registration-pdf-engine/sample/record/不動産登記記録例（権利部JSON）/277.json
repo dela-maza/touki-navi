@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 277,
+  "title": "一 永小作権の設定の登記",
+  "pages": [
+    {
+      "pdf": 102,
+      "printed": 101
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "永小作権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n小作料 　１年何万円\n支払時期 　毎年何月何日\n存続期間 　何年\n特約 　譲渡、賃貸することができない\n永小作権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            102
+          ],
+          "purposeSearchText": "永小作権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

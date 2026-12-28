@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 336,
+  "title": "２ 債権の一部の譲渡又は代位弁済による先取特権の一部移転",
+  "pages": [
+    {
+      "pdf": 116,
+      "printed": 115
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番先取特権一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日債権一部譲渡（又は一\n　部代位弁済）\n譲渡債権額（又は代位弁済額） 　金何万円\n先取特権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            116
+          ],
+          "purposeSearchText": "何番先取特権一部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

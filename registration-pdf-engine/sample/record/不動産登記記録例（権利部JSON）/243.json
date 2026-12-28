@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 243,
+  "title": "６ 持分のみを更正する場合",
+  "pages": [
+    {
+      "pdf": 93,
+      "printed": 92
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　_３分の１_\n　乙 　某\n　何市何町何番地\n　_３分の１_\n　丙 　某",
+          "pages": [
+            93
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n乙某持分 　９分の４\n丙某持分 　９分の２",
+          "pages": [
+            93
+          ],
+          "purposeSearchText": "２番所有権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 93,
+      "text": "（注）所有権の更正の登記は，必ず付記登記でする。"
+    }
+  ],
+  "review": []
+}

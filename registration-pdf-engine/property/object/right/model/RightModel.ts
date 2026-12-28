@@ -27,16 +27,18 @@ export class RightModelFactory {
     return null;
   }
 
-  /** 所有権を創設する主登記または所有権移転の主登記から所有権モデルを生成する。対象外の行や名義人を読めない場合は null。 */
+  /** 所有権の創設・移転を記載した主登記からモデルを作る。仮登記や名義人を読めない行は null。 */
   private static createRight(
     item: Pick<RightRegistrationItem, "purpose" | "rank" | "matterRecord">,
   ): Right | null {
-    const { actionType, rightType, provisionalRegistration } = item.purpose;
+    const { actionType, rightType, action } = item.purpose;
 
     if (
       rightType !== RightType.OWNERSHIP ||
       !item.rank.isMain ||
-      provisionalRegistration !== null
+      action?.actions.some(
+        ({ rightType }) => rightType === RightType.PROVISIONAL_REGISTRATION,
+      )
     ) {
       return null;
     }

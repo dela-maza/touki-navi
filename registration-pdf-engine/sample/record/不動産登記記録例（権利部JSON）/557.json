@@ -1,0 +1,53 @@
+{
+  "exampleNumber": 557,
+  "title": "（一）信託財産に関する保全処分",
+  "pages": [
+    {
+      "pdf": 185,
+      "printed": 184
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　乙 　某",
+          "pages": [
+            185
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第何号",
+          "pages": [
+            185
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "保全処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　信託財産保全の仮処分命令\n禁止事項 　譲渡、質権、抵当権、賃借権の設定\n　その他一切の処分",
+          "pages": [
+            185
+          ],
+          "purposeSearchText": "保全処分"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

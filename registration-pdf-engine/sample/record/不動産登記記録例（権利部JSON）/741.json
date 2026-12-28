@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 741,
+  "title": "３ 登記の否認の場合",
+  "pages": [
+    {
+      "pdf": 232,
+      "printed": 231
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権設定登記の破産法による \n否認 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日判決（又は決定）",
+          "pages": [
+            232
+          ],
+          "purposeSearchText": "何番抵当権設定登記の破産法による否認"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 232,
+      "text": "（注）所有権の登記の否認の場合の登記の記録は，この例に準ずる。"
+    }
+  ],
+  "review": []
+}

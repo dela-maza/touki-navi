@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 707,
+  "title": "１ 所有権の移転の登記の抹消",
+  "pages": [
+    {
+      "pdf": 225,
+      "printed": 224
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日売買_\n_所有者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番所有権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　仮処分による失効",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "３番所有権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 225,
+      "text": "（注）順位３番の所有権の移転の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 431,
+  "title": "（一）通常の場合",
+  "pages": [
+    {
+      "pdf": 140,
+      "printed": 139
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            140
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権譲渡（又は放棄） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同年何月\n　何日譲渡（又は放棄）\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n受益者 　何市何町何番地\n　何 　某",
+          "pages": [
+            140
+          ],
+          "purposeSearchText": "１番抵当権譲渡（又は放棄）"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 321,
+  "title": "２ 決定による場合",
+  "pages": [
+    {
+      "pdf": 113,
+      "printed": 112
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "採石権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定決定\n存続期間 　平成何年何月何日から何年\n内容 　雲母採取\n採石料 　１年何万円\n支払時期 　毎年何月何日\n採石権者 　何市何町何番地\n　何 　株 　式 　会 　社",
+          "pages": [
+            113
+          ],
+          "purposeSearchText": "採石権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

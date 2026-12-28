@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 788,
+  "title": "２ 登記の否認の場合",
+  "pages": [
+    {
+      "pdf": 242,
+      "printed": 241
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権設定登記の会社更生法に \nよる否認 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日判決（又は決定）",
+          "pages": [
+            242
+          ],
+          "purposeSearchText": "何番抵当権設定登記の会社更生法による否認"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 242,
+      "text": "（注）所有権の移転の登記等の登記の否認の登記の記録は，この例に準ずる。"
+    }
+  ],
+  "review": []
+}

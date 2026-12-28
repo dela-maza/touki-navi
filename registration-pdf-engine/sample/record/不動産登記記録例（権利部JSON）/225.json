@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 225,
+  "title": "（六）民法第287条の放棄による所有権移転",
+  "pages": [
+    {
+      "pdf": 87,
+      "printed": 86
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日民法第２８７条による\n　放棄\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            87
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

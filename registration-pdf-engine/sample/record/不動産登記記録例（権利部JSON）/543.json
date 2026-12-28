@@ -1,0 +1,42 @@
+{
+  "exampleNumber": 543,
+  "title": "（三）信託財産法人管理命令",
+  "pages": [
+    {
+      "pdf": 176,
+      "printed": 175
+    },
+    {
+      "pdf": 177,
+      "printed": 176
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "信託財産法人管理命令 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　決定",
+          "pages": [
+            177
+          ],
+          "purposeSearchText": "信託財産法人管理命令"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 177,
+      "text": "（注）物件に対し複数の信託が登記されている場合には，登記の目的を「何番信託の信託財産法人管理命令」とする。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

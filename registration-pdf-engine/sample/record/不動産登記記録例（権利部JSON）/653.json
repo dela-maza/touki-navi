@@ -1,0 +1,51 @@
+{
+  "exampleNumber": 653,
+  "title": "（四）強制競売又は強制管理の開始決定に係る差押えの登記の抹消",
+  "pages": [
+    {
+      "pdf": 212,
+      "printed": 211
+    },
+    {
+      "pdf": 213,
+      "printed": 212
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）差押登記 \n抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日取下（又は取消決定）",
+          "pages": [
+            212
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）差押登記抹消"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 213,
+          "text": "２ 担保権付債権に対する強制執行に関する登記"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 212,
+      "text": "（注）差押えの登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

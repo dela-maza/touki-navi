@@ -1,0 +1,52 @@
+{
+  "exampleNumber": 569,
+  "title": "４ 始期付所有権の移転の仮登記",
+  "pages": [
+    {
+      "pdf": 191,
+      "printed": 190
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "始期付所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買（始期 　平成何年\n　何月何日）\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "始期付所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 191,
+          "text": "５ 停止条件付所有権の移転の仮登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

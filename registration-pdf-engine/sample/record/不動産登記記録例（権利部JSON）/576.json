@@ -1,0 +1,48 @@
+{
+  "exampleNumber": 576,
+  "title": "10 仮登記した所有権の移転請求権の移転の登記",
+  "pages": [
+    {
+      "pdf": 192,
+      "printed": 191
+    },
+    {
+      "pdf": 193,
+      "printed": 192
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転請求権仮登記 \n_余 _　_白 _",
+          "receiptText": "平成何年何月何日 \n第何号 \n_余 _　_白 _",
+          "matterText": "原因 　平成何年何月何日売買予約（又は代物弁\n　済予約）\n権利者 　何市何町何番地\n　何 　某\n_余 _　_白_",
+          "pages": [
+            192,
+            193
+          ],
+          "purposeSearchText": "所有権移転請求権仮登記余白"
+        },
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番所有権移転請求権の移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            193
+          ],
+          "purposeSearchText": "何番所有権移転請求権の移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

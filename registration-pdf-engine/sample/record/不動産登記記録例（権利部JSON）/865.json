@@ -1,0 +1,58 @@
+{
+  "exampleNumber": 865,
+  "title": "一 予告登記の職権抹消(規則附則第18条の規定による場合)",
+  "pages": [
+    {
+      "pdf": 273,
+      "printed": 272
+    },
+    {
+      "pdf": 274,
+      "printed": 273
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            273,
+            274
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_２番所有権抹消予告登記 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日何地方裁判所（支部）_\n　_へ訴提起_",
+          "pages": [
+            274
+          ],
+          "purposeSearchText": "２番所有権抹消予告登記"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番予告登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "不動産登記規則附則第１８条の規定により抹消\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            274
+          ],
+          "purposeSearchText": "３番予告登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

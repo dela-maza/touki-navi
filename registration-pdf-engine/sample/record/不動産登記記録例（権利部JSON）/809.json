@@ -1,0 +1,178 @@
+{
+  "exampleNumber": 809,
+  "title": "（一）敷地利用権が所有権である場合",
+  "pages": [
+    {
+      "pdf": 253,
+      "printed": 252
+    },
+    {
+      "pdf": 254,
+      "printed": 253
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_５６ _",
+          "purposeText": "_マンションの建替え等の円滑化に関 _\n_する法律による権利変換手続開始 _",
+          "receiptText": "_平成１８年３月１日 _\n_第４５６号 _",
+          "matterText": "_施行者 _　_何市何町何番地_\n　_何マンション建替組合_",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "マンションの建替え等の円滑化に関する法律による権利変換手続開始"
+        },
+        {
+          "rankText": "５７ ",
+          "purposeText": "共有者全員持分全部移転 ",
+          "receiptText": "平成１８年３月１１日 \n第５００号 ",
+          "matterText": "原因 　平成１８年３月１１日マンションの建替\n　え等の円滑化に関する法律による権利変換\n共有者 　何市何町何番地\n　持分何分の何\n　甲 　某\n　何市何町何番地\n　何分の何\n　乙 　某\n　　… …",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "共有者全員持分全部移転"
+        },
+        {
+          "rankText": "８９ ",
+          "purposeText": "何番５５番・・・何番差押抹消 ",
+          "receiptText": "平成１８年３月１１日 \n第５０３号 ",
+          "matterText": "原因 　平成１８年３月１１日マンションの建替\n　え等の円滑化に関する法律による権利変換",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "何番５５番・・・何番差押抹消"
+        },
+        {
+          "rankText": "９０ ",
+          "purposeText": "C某持分差押 ",
+          "receiptText": "平成６年４月１６日 \n第２９号 ",
+          "matterText": "原因 　平成６年４月１５日何税務署差押（マン\n　ションの建替え等の円滑化に関する法律によ\n　る権利変換）\n債権者 　財務省\n平成１８年３月１１日受付\n第５０４号",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "C某持分差押"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "５６番権利変換手続開始登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "マンションの建替え等の円滑化に関する法律に\n　よる不動産登記に関する政令第５条第５項の\n　規定により平成１８年３月１１日登記",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "５６番権利変換手続開始登記抹消"
+        }
+      ],
+      "labelText": "（施行マンション②の敷地１・２）",
+      "unparsedText": [
+        {
+          "page": 253,
+          "text": "（旧登記記録）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第４号",
+          "matterText": "（事項省略）",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "_３２ _",
+          "purposeText": "_甲某持分抵当権設定 _",
+          "receiptText": "_平成５年７月３０日 _\n_第９号_",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "甲某持分抵当権設定"
+        },
+        {
+          "rankText": "７３ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成５年９月３日 \n第９９号",
+          "matterText": "(事項省略）",
+          "pages": [
+            253
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "８４ ",
+          "purposeText": "何番３２番・・・何番抵当権抹消 ",
+          "receiptText": "平成１８年３月１１日 \n第５０１号 ",
+          "matterText": "原因 　平成１８年３月１１日マンションの建替\n　え等の円滑化に関する法律による権利変換",
+          "pages": [
+            254
+          ],
+          "purposeSearchText": "何番３２番・・・何番抵当権抹消"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "不動産登記令第４条の特例等を定める省令第１\n８条第１項の規定により移記閉鎖\n不動産の表示 　甲市乙町一丁目２５７番の土地\n平成１８年３月１１日",
+          "pages": [
+            254
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "labelText": "（旧登記記録）",
+      "unparsedText": [
+        {
+          "page": 254,
+          "text": "（新登記記録）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第４号 ",
+          "matterText": "（事項一部省略）\n不動産登記令第４条の特例等を定める省令第１\n　８条第１項の規定により順位１番の登記を移\n　記\n平成１８年３月１１日登記",
+          "pages": [
+            254
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "甲某持分抵当権設定 ",
+          "receiptText": "平成５年７月３０日 \n第９号 ",
+          "matterText": "原因 　平成５年７月３０日金銭消費貸借同日設\n　定（平成１８年３月１１日マンションの建替\n　え等の円滑化に関する法律による権利変換）\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何丁目何番地\n　甲 　某\n抵当権者 　何市何町何丁目何番地\n　何 　某",
+          "pages": [
+            254
+          ],
+          "purposeSearchText": "甲某持分抵当権設定"
+        }
+      ],
+      "labelText": "（新登記記録）"
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

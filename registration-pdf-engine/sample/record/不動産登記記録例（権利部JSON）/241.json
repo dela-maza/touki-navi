@@ -1,0 +1,68 @@
+{
+  "exampleNumber": 241,
+  "title": "４ 共有名義人の一部が脱退する場合",
+  "pages": [
+    {
+      "pdf": 91,
+      "printed": 90
+    },
+    {
+      "pdf": 92,
+      "printed": 91
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n_共有者_\n　_何市何町何番地_\n　_持分３分の１_\n　_甲 _　_某_\n　_何市何町何番地_\n　_３分の１_\n　_乙 _　_某_\n　_何市何町何番地_\n　_３分の１_\n　_丙 _　_某_",
+          "pages": [
+            91,
+            92
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　３分の２\n　乙 　某",
+          "pages": [
+            92
+          ],
+          "purposeSearchText": "２番所有権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "抵当権の目的 　所有権３分の１（甲某持分）３\n　分の１（乙某持分の一部）\n甲区２番付記１号の登記により平成何年何月何\n　日付記",
+          "pages": [
+            92
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 92,
+      "text": "（注）１ 所有権の更正の登記をしたときは，当該不動産を目的とする抵当権の登記を職権により更正する。\n２ 丙某の持分を目的とする抵当権の登記を職権により抹消する(記録例番号240参照)。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

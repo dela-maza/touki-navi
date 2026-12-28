@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 802,
+  "title": "１ 国内倒産処理手続に係る登記の抹消",
+  "pages": [
+    {
+      "pdf": 245,
+      "printed": 244
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番破産手続開始登記（、保全処分 \n又は再生手続開始登記）抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日外国倒産処理手続の承\n　認取消に伴う失効",
+          "pages": [
+            245
+          ],
+          "purposeSearchText": "何番破産手続開始登記（、保全処分又は再生手続開始登記）抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 245,
+      "text": "（注）国内倒産処理手続に係る登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

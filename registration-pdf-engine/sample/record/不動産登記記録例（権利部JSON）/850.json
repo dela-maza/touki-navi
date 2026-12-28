@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 850,
+  "title": "17 取扱店の記録に誤りがある場合(又は遺漏している場合)",
+  "pages": [
+    {
+      "pdf": 268,
+      "printed": 267
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相互掛金契約同年同月\n　同日設定\n債権額 　金何万円\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　相 　互 　銀 　行\n　_（取扱店 _　_何支店）_",
+          "pages": [
+            268
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "取扱店 　何支店\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            268
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

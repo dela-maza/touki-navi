@@ -1,0 +1,48 @@
+{
+  "exampleNumber": 838,
+  "title": "５ 受付年月日に誤りがある場合",
+  "pages": [
+    {
+      "pdf": 264,
+      "printed": 263
+    },
+    {
+      "pdf": 265,
+      "printed": 264
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "_平成何年何月何日 _\n第何号",
+          "matterText": "（事項省略）",
+          "pages": [
+            264
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番所有権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "受付年月日 　平成何年何月何日\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            264,
+            265
+          ],
+          "purposeSearchText": "何番所有権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

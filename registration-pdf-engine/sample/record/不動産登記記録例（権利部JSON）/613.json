@@ -1,0 +1,93 @@
+{
+  "exampleNumber": 613,
+  "title": "６ 所有権に関する仮登記に基づく本登記に伴う第三者の権利に関する登記の職権抹消",
+  "pages": [
+    {
+      "pdf": 203,
+      "printed": 202
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日贈与_\n_所有者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番所有権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "２番仮登記の本登記により平成何年何月何日登\n　記",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "３番所有権抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "甲区２番仮登記の本登記により平成何年何月何\n　日登記",
+          "pages": [
+            203
+          ],
+          "purposeSearchText": "何番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 203,
+      "text": "（注）抵当権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

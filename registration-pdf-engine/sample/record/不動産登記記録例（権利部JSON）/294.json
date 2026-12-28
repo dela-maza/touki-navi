@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 294,
+  "title": "３ 賃貸人が財産の処分について行為能力の制限を受けた者又は財産の処分の権限を有しない者である場合",
+  "pages": [
+    {
+      "pdf": 107,
+      "printed": 106
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "賃借権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n賃料 　１月何万円\n支払時期 　毎月末日\n存続期間 　３年\n管理人 　何市何町何番地\n　何某の設定した賃借権\n賃借権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            107
+          ],
+          "purposeSearchText": "賃借権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

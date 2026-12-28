@@ -1,0 +1,209 @@
+{
+  "exampleNumber": 422,
+  "title": "１ 初めて変更する場合及び再変更の場合",
+  "pages": [
+    {
+      "pdf": 136,
+      "printed": 135
+    },
+    {
+      "pdf": 137,
+      "printed": 136
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n抵当権者 　何市何町何番地",
+          "pages": [
+            136
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　商 　会",
+          "pages": [
+            136
+          ]
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            136
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            136
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            136
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "抵当権者 　何市何町何番地",
+          "pages": [
+            136
+          ]
+        },
+        {
+          "rankText": "５",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　何 　某",
+          "pages": [
+            136
+          ]
+        },
+        {
+          "rankText": "）（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            137
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            137
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者 　何市何町何番地",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "５",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "）（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            137
+          ]
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "１番、２番、４番順位変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合意\n第１ 　４番根抵当権\n第２ 　２番抵当権\n第３ 　１番抵当権",
+          "pages": [
+            137
+          ],
+          "purposeSearchText": "１番、２番、４番順位変更"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "２番、４番順位変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合意\n第１ 　２番抵当権\n第２ 　４番根抵当権",
+          "pages": [
+            137
+          ],
+          "purposeSearchText": "２番、４番順位変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 137,
+      "text": "（注）５番登記事項は初めて変更する場合，６番登記事項は再変更の場合である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

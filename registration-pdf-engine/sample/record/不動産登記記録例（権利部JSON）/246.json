@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 246,
+  "title": "９ 所有権の一部移転を全部移転にする場合",
+  "pages": [
+    {
+      "pdf": 94,
+      "printed": 93
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "_所有権一部移転 _",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日贈与\n_共有者 _　_何市何町何番地_\n　_持分２分の１_\n　_甲 _　_某_",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "所有権一部移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n登記の目的 　所有権移転\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            94
+          ],
+          "purposeSearchText": "２番所有権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

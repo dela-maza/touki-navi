@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 466,
+  "title": "５ 抵当証券交付の付記登記の抹消",
+  "pages": [
+    {
+      "pdf": 148,
+      "printed": 147
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番付記１号抵当証券交付付記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            148
+          ],
+          "purposeSearchText": "何番付記１号抵当証券交付付記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 148,
+      "text": "（注）抵当証券交付の付記登記の番号を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

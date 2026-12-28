@@ -1,0 +1,233 @@
+{
+  "exampleNumber": 152,
+  "title": "（５）特定の区分建物について現在の登記名義人の登記の前に所有権移転請求権の仮登記があるとき",
+  "pages": [
+    {
+      "pdf": 56,
+      "printed": 55
+    },
+    {
+      "pdf": 57,
+      "printed": 56
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転請求権仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買予約\n権利者 　何市何町何番地\n　乙 　某",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　丙 　某",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ],
+      "labelText": "（家屋番号乙町１番の１の甲区）",
+      "unparsedText": [
+        {
+          "page": 56,
+          "text": "（家屋番号乙町１番の２の甲区）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　丁 　某",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　戊 　某",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "labelText": "（家屋番号乙町１番の２の甲区）",
+      "unparsedText": [
+        {
+          "page": 56,
+          "text": "（土地の甲区）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　_（以下省略）_",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権敷地権"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更登記により平成何年何月何日登\n　記",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "３番登記抹消"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分１００分の１\n　甲 　某\n不動産登記規則第１２４条第３項の規定により\n　家屋番号乙町１番１から平成何年何月何日転\n　写",
+          "pages": [
+            56
+          ],
+          "purposeSearchText": "所有権一部移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "甲某持分全部移転請求権仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買予約\n権利者 　何市何町何番地\n　持分１００分の１\n　乙 　某\n不動産登記規則第１２４条第３項の規定により\n　家屋番号乙町１番１から平成何年何月何日転\n　写",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "甲某持分全部移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "余 　白 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "甲某持分全部移転（４番登記による \n所有権１００分の１登記） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分１００分の１\n　丙 　某\n不動産登記規則第１２４条第３項の規定により\n　家屋番号乙町１番１から平成何年何月何日転\n　写",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "甲某持分全部移転（４番登記による所有権１００分の１登記）"
+        },
+        {
+          "rankText": "８ ",
+          "purposeText": "所有権１００分の９９登記 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共有者\n　何市何町何番地\n　持分１００分の１\n　丁 　某\n　何市何町何番地\n　１００分の１\n　何 　某\n（事項一部省略）\n４番登記により平成何年何月何日登記",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "所有権１００分の９９登記"
+        },
+        {
+          "rankText": "９ ",
+          "purposeText": "丁某持分全部移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n権利者 　何市何町何番地\n　持分１００分の１\n　戊 　某\n不動産登記規則第１２４条第３項の規定により\n　家屋番号乙町１番２から平成何年何月何日転\n　写",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "丁某持分全部移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "余 　白 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            57
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "labelText": "（土地の甲区）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 56,
+      "text": "（注）順位番号２番の登記が差押，仮差押又は仮処分の登記の場合も同様である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

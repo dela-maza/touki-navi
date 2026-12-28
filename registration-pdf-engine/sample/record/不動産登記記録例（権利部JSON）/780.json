@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 780,
+  "title": "４ 保全処分の取消しの場合",
+  "pages": [
+    {
+      "pdf": 241,
+      "printed": 240
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番保全処分抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　取消",
+          "pages": [
+            241
+          ],
+          "purposeSearchText": "何番保全処分抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 241,
+      "text": "（注）取消しのあった保全処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

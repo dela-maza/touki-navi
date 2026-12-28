@@ -1,0 +1,65 @@
+{
+  "exampleNumber": 288,
+  "title": "２ 地役権の範囲の変更",
+  "pages": [
+    {
+      "pdf": 105,
+      "printed": 104
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地役権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n範囲 　東側３０平方メートル\n地役権図面第何号",
+          "pages": [
+            105
+          ],
+          "purposeSearchText": "１番地役権変更"
+        }
+      ],
+      "labelText": "（承役地）",
+      "unparsedText": [
+        {
+          "page": 105,
+          "text": "（要役地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番要役地地役権変更 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　平成何年何月何日変更\n範囲 　東側３０平方メートル\n平成何年何月何日付記",
+          "pages": [
+            105
+          ],
+          "purposeSearchText": "１番要役地地役権変更"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 105,
+      "text": "（注）１ 登記上の利害関係人が存する場合には，その者が承諾したことを証する情報を提供したときに限り，付記登記による。\n２ 変更前の範囲に抹消する記号（下線）を記録する。"
+    },
+    {
+      "page": 105,
+      "text": "（注）変更前の範囲に抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

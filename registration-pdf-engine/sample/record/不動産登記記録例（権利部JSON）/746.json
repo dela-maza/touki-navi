@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 746,
+  "title": "（三）破産管財人がその権利を放棄した場合",
+  "pages": [
+    {
+      "pdf": 233,
+      "printed": 232
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番否認登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日権利放棄",
+          "pages": [
+            233
+          ],
+          "purposeSearchText": "何番否認登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 233,
+      "text": "（注）否認の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 756,
+  "title": "対する保全処分",
+  "pages": [
+    {
+      "pdf": 236,
+      "printed": 235
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "保全処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　再生債務者役員財産保全の仮差押（又は仮処\n　分）命令\n（事項一部省略）",
+          "pages": [
+            236
+          ],
+          "purposeSearchText": "保全処分"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

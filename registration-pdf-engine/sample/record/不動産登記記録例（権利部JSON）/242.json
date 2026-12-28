@@ -1,0 +1,78 @@
+{
+  "exampleNumber": 242,
+  "title": "５ 新たに共有者が加入する場合",
+  "pages": [
+    {
+      "pdf": 92,
+      "printed": 91
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "_共有者_\n　_何市何町何番地_\n　_持分３分の１_\n　_甲 _　_某_\n　_何市何町何番地_\n　_３分の２_\n　_乙 _　_某_",
+          "pages": [
+            92
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　３分の１\n　乙 　某\n　何市何町何番地\n　３分の１\n　丙 　某",
+          "pages": [
+            92
+          ],
+          "purposeSearchText": "１番所有権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "抵当権の目的 　所有権３分の１（甲某持分）３\n　分の１（乙某持分）\n甲区１番付記１号の登記により平成何年何月何\n　日付記",
+          "pages": [
+            92
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "抵当権の目的 　所有権３分の１（乙某持分）\n甲区１番付記１号の登記により平成何年何月何\n　日付記",
+          "pages": [
+            92
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 92,
+      "text": "（注）所有権の更正の登記をしたときは，当該不動産を目的とする抵当権の登記を職権により更正する。"
+    },
+    {
+      "page": 93,
+      "text": "（注）所有権の更正の登記をしたときは，乙某の持分を目的とする抵当権の登記を職権により更正する。"
+    }
+  ],
+  "review": []
+}

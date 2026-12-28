@@ -1,0 +1,59 @@
+{
+  "exampleNumber": 94,
+  "title": "４ 法第49条第1項後段の申請より先順位の処分の制限等の登記がある場合",
+  "pages": [
+    {
+      "pdf": 35,
+      "printed": 34
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "何某持分全部（合体前建物所有権） \n移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分３分の２\n　甲 　某\n順位２番の登記の移記のため家屋番号３番の２\n　の順位２番の登記を平成何年何月何日移記",
+          "pages": [
+            35
+          ],
+          "purposeSearchText": "何某持分全部（合体前建物所有権）移転"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "甲某持分（合体前建物所有権）処分 \n禁止仮処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所仮処分命\n　令\n債権者 　何市何町何番地\n　乙 　某\n不動産登記規則第１２０条第４項の規定により\n　家屋番号３番の２の順位３番の登記を平成何\n　年何月何日移記",
+          "pages": [
+            35
+          ],
+          "purposeSearchText": "甲某持分（合体前建物所有権）処分禁止仮処分"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "甲某持分全部（合体前建物所有権） \n移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分３分の２\n　丙 　某\n順位２番の登記の移記のため家屋番号３番の２\n　の順位４番の登記を平成何年何月何日移記",
+          "pages": [
+            35
+          ],
+          "purposeSearchText": "甲某持分全部（合体前建物所有権）移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "合体による所有権登記 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共有者\n　何市何町何番地\n　持分３分の２\n　丙 　某\n　何市何町何番地\n　３分の１\n　丁 　某\n平成何年何月何日登記",
+          "pages": [
+            35
+          ],
+          "purposeSearchText": "合体による所有権登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

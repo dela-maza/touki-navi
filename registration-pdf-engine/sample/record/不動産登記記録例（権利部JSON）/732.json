@@ -1,0 +1,42 @@
+{
+  "exampleNumber": 732,
+  "title": "四 保全処分の変更の登記",
+  "pages": [
+    {
+      "pdf": 230,
+      "printed": 229
+    },
+    {
+      "pdf": 231,
+      "printed": 230
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番保全処分変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　変更\n禁止事項 　譲渡、質権、抵当権の設定",
+          "pages": [
+            231
+          ],
+          "purposeSearchText": "何番保全処分変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 231,
+      "text": "（注）１ 保全処分の変更の登記は主登記によってする。\n２ 変更前の禁止事項を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

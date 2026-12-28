@@ -1,0 +1,62 @@
+{
+  "exampleNumber": 526,
+  "title": "（四）担保権の信託②(抵当権者が委託者となり，抵当権を受託者へ譲渡する方法)",
+  "pages": [
+    {
+      "pdf": 168,
+      "printed": 167
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％（年３６５日の日割計算）\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            168
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　何 　某",
+          "pages": [
+            168
+          ],
+          "purposeSearchText": "何番抵当権移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第何号",
+          "pages": [
+            168
+          ],
+          "purposeSearchText": "信託"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 168,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第何号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 何市何町何番地\n何 某\n２ 受託者に関する事項 何市何町何番地\n何 某\n３ 受益者に関する事項等 受益者 何市何町何番地\n何 某\n４ 信託条項 （事項省略）\n５ 法第98条第1項の権利の変更"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

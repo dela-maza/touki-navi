@@ -1,0 +1,67 @@
+{
+  "exampleNumber": 650,
+  "title": "（１）所有権の場合",
+  "pages": [
+    {
+      "pdf": 211,
+      "printed": 210
+    },
+    {
+      "pdf": 212,
+      "printed": 211
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日強制競売による売却\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            211
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "何番差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日強制競売による売却",
+          "pages": [
+            212
+          ],
+          "purposeSearchText": "何番差押登記抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番、何番抵当権、何番地上権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日強制競売による売却",
+          "pages": [
+            212
+          ],
+          "purposeSearchText": "何番、何番抵当権、何番地上権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 212,
+      "text": "（注）１ 嘱託に係る抹消すべき権利の登記が数個ある場合には，その登記の抹消は一括してすることができる。この場合には，\n登記の目的を「何番、何番抵当権、何番地上権抹消」のように記録する。\n２ 強制競売による売却により抹消の対象となる権利の登記及び差押え等の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

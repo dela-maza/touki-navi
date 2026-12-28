@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 156,
+  "title": "（９）敷地権であった権利を目的とする抵当権の消滅承諾があった場合に専有部分の抵当権の登記にする付記",
+  "pages": [
+    {
+      "pdf": 58,
+      "printed": 57
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            58
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "土地の符号何の土地の権利につき１ \n番抵当権消滅",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            58
+          ],
+          "purposeSearchText": "土地の符号何の土地の権利につき１番抵当権消滅"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 58,
+      "text": "（注）１ 消滅承諾に係る抵当権の目的である権利を敷地権の目的である土地の符号を用いて特定する。\n２ 付記登記の年月日は敷地権の登記の抹消の年月日である。"
+    }
+  ],
+  "review": []
+}

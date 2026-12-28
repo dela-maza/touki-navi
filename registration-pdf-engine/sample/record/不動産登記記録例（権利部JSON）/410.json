@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 410,
+  "title": "（一）共同相続人の一人が遺産分割により，債権者の承認を得て債務を引き受けた場合",
+  "pages": [
+    {
+      "pdf": 134,
+      "printed": 133
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n債務者 　何市何町何番地\n　何 　某",
+          "pages": [
+            134
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

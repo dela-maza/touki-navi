@@ -1,0 +1,87 @@
+{
+  "exampleNumber": 536,
+  "title": "９ 信託の併合又は分割",
+  "pages": [
+    {
+      "pdf": 173,
+      "printed": 172
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　何 　某",
+          "pages": [
+            173
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_信託 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_信託目録第１００号_",
+          "pages": [
+            173
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "信託併合（又は分割）により別信託 \nの目的となった旨の登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託併合（又は信託分\n　割）",
+          "pages": [
+            173
+          ],
+          "purposeSearchText": "信託併合（又は分割）により別信託の目的となった旨の登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "２番信託登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　信託併合（又は信託分割）",
+          "pages": [
+            173
+          ],
+          "purposeSearchText": "２番信託登記抹消"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第２００号",
+          "pages": [
+            173
+          ],
+          "purposeSearchText": "信託"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 173,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第１００号 平成何年何月何日 信託抹消 平成何年何月何日受付第何号抹消\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）\n信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第２００号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 173,
+      "text": "（注）１ 併合(又は分割)に係る信託の登記を抹消する記号（下線）を記録する。\n２ 物件に対し複数の信託が登記されている場合には登記の目的を「何番信託の信託併合により～」とする。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

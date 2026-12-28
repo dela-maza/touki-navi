@@ -17,7 +17,7 @@ const mainRow = createRightTableRow([
 ]);
 
 function registration(
-  sectionType: RightSection["sectionType"],
+  sectionType: RightSection.type,
   ...rows: RightTableRow[]
 ) {
   return RightRegistration.fromSection(

@@ -1,4 +1,4 @@
-import { parseRegisteredShare } from "../../../../../shared/share/parseRegisteredShare";
+import { ShareFraction } from "../../../../../shared/share/ShareFraction";
 import { createPerson } from "./createPerson";
 import { parseCompanyCorporateNumber } from "./pickCompanyCorporateNumber";
 import { splitNameThenAddress } from "./splitNameAndAddress";
@@ -58,7 +58,7 @@ function createSharedHolder(raw: SharedPersonText): RegisteredHolder | null {
     addressRaw: raw.addressRaw,
     nameRaw: corporateNumber.personText,
   });
-  const share = parseRegisteredShare(raw.shareRaw);
+  const share = ShareFraction.fromText(raw.shareRaw);
   if (person === null || share === null) return null;
   if (person.kind === "corporate") {
     return { ...person, companyCorporateNumber: corporateNumber.number, share };

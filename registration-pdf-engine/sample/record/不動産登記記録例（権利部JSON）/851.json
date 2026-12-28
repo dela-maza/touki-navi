@@ -1,0 +1,69 @@
+{
+  "exampleNumber": 851,
+  "title": "18 担保権の実行としての担保不動産競売による売却の登記の際，差押えの登記の抹消を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 269,
+      "printed": 268
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_３ _",
+          "purposeText": "_差押 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            269
+          ],
+          "purposeSearchText": "差押"
+        },
+        {
+          "rankText": "_４ _",
+          "purposeText": "_差押 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            269
+          ],
+          "purposeSearchText": "差押"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日競売による売却\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            269
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "３番差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日競売による売却",
+          "pages": [
+            269
+          ],
+          "purposeSearchText": "３番差押登記抹消"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "４番差押登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日５番の登記をしたので滞納処\n　分と強制執行等との手続の調整に関する法律\n　第３２条の規定により抹消\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            269
+          ],
+          "purposeSearchText": "４番差押登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,37 @@
+{
+  "exampleNumber": 320,
+  "title": "１ 契約による場合",
+  "pages": [
+    {
+      "pdf": 112,
+      "printed": 111
+    },
+    {
+      "pdf": 113,
+      "printed": 112
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "採石権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n存続期間 　何年\n内容 　花こう岩採取\n採石料 　毎年何万円（又は「１平方メートル１\n　年何万円」）\n支払時期 　毎年何月何日\n採石権者 　何市何町何番地\n　何 　株 　式 　会 　社",
+          "pages": [
+            113
+          ],
+          "purposeSearchText": "採石権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

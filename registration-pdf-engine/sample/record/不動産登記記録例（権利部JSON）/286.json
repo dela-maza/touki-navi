@@ -1,0 +1,73 @@
+{
+  "exampleNumber": 286,
+  "title": "５ 要役地が地上権である場合",
+  "pages": [
+    {
+      "pdf": 104,
+      "printed": 103
+    },
+    {
+      "pdf": 105,
+      "printed": 104
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地役権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　通行\n範囲 　西側１２０平方メートル\n要役地 　何市何町何番\n　順位１番の地上権\n地役権図面第何号",
+          "pages": [
+            104
+          ],
+          "purposeSearchText": "地役権設定"
+        }
+      ],
+      "labelText": "（承役地）",
+      "unparsedText": [
+        {
+          "page": 104,
+          "text": "（要役地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権要役地地役権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "承役地 　何市何町何番\n目的 　通行\n範囲 　西側１２０平方メートル\n平成何年何月何日登記",
+          "pages": [
+            104,
+            105
+          ],
+          "purposeSearchText": "１番地上権要役地地役権"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 104,
+      "text": "（注）登記権利者(地役権者)の氏名及び住所を登記することを要しない(法第80条第2項)。"
+    },
+    {
+      "page": 105,
+      "text": "（注）要役地が承役地と同一登記所の管轄に属する場合の例である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

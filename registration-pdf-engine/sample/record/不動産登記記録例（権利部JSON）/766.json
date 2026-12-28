@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 766,
+  "title": "１ 再生手続終結又は再生手続廃止",
+  "pages": [
+    {
+      "pdf": 238,
+      "printed": 237
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "再生手続終結（又は再生手続廃止） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日再生手続終結（又は再\n　生手続廃止）",
+          "pages": [
+            238
+          ],
+          "purposeSearchText": "再生手続終結（又は再生手続廃止）"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

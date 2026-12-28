@@ -1,0 +1,87 @@
+{
+  "exampleNumber": 174,
+  "title": "（一）区分建物でない甲建物に乙区分建物が増築されて一棟の建物となったことにより甲建物が区分建物になった場合",
+  "pages": [
+    {
+      "pdf": 70,
+      "printed": 69
+    },
+    {
+      "pdf": 71,
+      "printed": 70
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            71
+          ],
+          "purposeSearchText": "所有権保存"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 71,
+          "text": "（増築後の一棟の建物）\n専有部分の家屋番号 １５５－１ １５５－２"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　何 　某\n平成何年何月何日不動産登記規則第１４０条第\n　２項の規定により順位１番の登記を移記",
+          "pages": [
+            71
+          ],
+          "purposeSearchText": "所有権保存"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某\n平成何年何月何日不動産登記規則第１４０条第\n　２項の規定により順位１番の登記を移記",
+          "pages": [
+            71
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 71,
+          "text": "（乙区分建物，専有部分の表題部）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 71,
+      "text": "（注）法第52条"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

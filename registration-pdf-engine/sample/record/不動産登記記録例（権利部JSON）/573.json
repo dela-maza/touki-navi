@@ -1,0 +1,59 @@
+{
+  "exampleNumber": 573,
+  "title": "７ 所有権が敷地権である場合にする所有権の移転請求権の仮登記",
+  "pages": [
+    {
+      "pdf": 192,
+      "printed": 191
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１２ ",
+          "purposeText": "共有者全員持分全部敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　何市何町何丁目何番地\n　一棟の建物の名称 　何番\n平成何年何月何日登記",
+          "pages": [
+            192
+          ],
+          "purposeSearchText": "共有者全員持分全部敷地権"
+        },
+        {
+          "rankText": "１３ ",
+          "purposeText": "何某持分全部移転請求権仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買予約\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            192
+          ],
+          "purposeSearchText": "何某持分全部移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            192
+          ],
+          "purposeSearchText": "余白"
+        }
+      ],
+      "labelText": "（土地の甲区）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 192,
+      "text": "（注）１ 登記原因の日付は区分建物の表題部の「敷地権の表示」中「原因及びその日付」に登記した敷地権の登記の登記原因\nの日付より前であることを要する。\n２ １号仮登記，担保権に関する登記も同様にすることができる。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

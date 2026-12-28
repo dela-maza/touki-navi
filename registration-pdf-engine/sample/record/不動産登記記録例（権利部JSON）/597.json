@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 597,
+  "title": "10 抵当権の登記の抹消の仮登記",
+  "pages": [
+    {
+      "pdf": 198,
+      "printed": 197
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権抹消仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日放棄",
+          "pages": [
+            198
+          ],
+          "purposeSearchText": "何番抵当権抹消仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            198
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

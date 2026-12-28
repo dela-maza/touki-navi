@@ -1,0 +1,57 @@
+{
+  "exampleNumber": 856,
+  "title": "２ 工場財団に属すべき登記及び属した旨の登記を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 270,
+      "printed": 269
+    },
+    {
+      "pdf": 271,
+      "printed": 270
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　何 　株 　式 　会 　社",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "本物件は工場財団に属すべきものと \nしてその財団につき所有権保存の登 \n記の申請があった ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の承認\n平成何年何月何日登記",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "本物件は工場財団に属すべきものとしてその財団につき所有権保存の登記の申請があった"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "本物件は工場財団に属した ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の承認\n平成何年何月何日登記",
+          "pages": [
+            271
+          ],
+          "purposeSearchText": "本物件は工場財団に属した"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

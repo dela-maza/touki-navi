@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 475,
+  "title": "（二）債権の範囲が共通の場合",
+  "pages": [
+    {
+      "pdf": 151,
+      "printed": 150
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n極度額 　金何万円\n債権の範囲 　銀行取引\n確定期日 　平成何年何月何日\n債務者\n　何市何町何番地\n　甲 　株 　式 　会 　社\n　何市何町何番地\n　乙 　株 　式 　会 　社\n根抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            151
+          ],
+          "purposeSearchText": "根抵当権設定"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 151,
+          "text": "３ 根抵当権者が数人の場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

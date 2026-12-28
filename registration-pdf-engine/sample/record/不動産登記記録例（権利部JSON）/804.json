@@ -1,0 +1,289 @@
+{
+  "exampleNumber": 804,
+  "title": "四 中止した承認援助手続の失効による登記の抹消",
+  "pages": [
+    {
+      "pdf": 246,
+      "printed": 245
+    },
+    {
+      "pdf": 247,
+      "printed": 246
+    },
+    {
+      "pdf": 248,
+      "printed": 247
+    },
+    {
+      "pdf": 249,
+      "printed": 248
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番承認援助手続における管理命令 \n（又は承認援助手続における処分禁 \n止処分）登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日破産終結（再生計画認\n　可、更生計画認可又は特別清算終結）に伴う\n　失効",
+          "pages": [
+            246
+          ],
+          "purposeSearchText": "何番承認援助手続における管理命令（又は承認援助手続における処分禁止処分）登記抹消"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 246,
+          "text": "専有部分の家屋番号 ３５－１－１０１ ～ ３５－１－１１０ ３５－１－２０１ ～ ３５－１－２１５ （一部事項省略）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成１年６月１５日 \n第３号 ",
+          "matterText": "原因 　平成１年６月１５日売買\n所有者 　何市何町何番地\n　株式会社きなこ建設",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　甲市乙町二丁目３５番１、３５番\n　地２\n　一棟の建物の名称 　霞が関マンション\n平成２年３月２１日登記",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "所有権敷地権"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第４号 ",
+          "matterText": "原因 　平成１年６月１５日金銭消費貸借同日設\n定債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　株式会社きなこ建設\n抵当権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成５年９月３日 \n第１７号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　地下鉄道敷設\n範囲 　土地の東南隅の地点を含む水平面を基準\n　として下１０メートルから下３０メートルの\n　間\n存続期間 　５０年\n特約 　地上に何トン以上の工作物を設置しては\n　ならない\n地上権者 　何市何町何番地\n　株式会社東都地下鉄",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "地上権設定"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "昭和６０年８月１４日 \n第何号 ",
+          "matterText": "原因 　昭和６０年８月１４日設定\n目的 　鉄筋コンクリート造建物所有\n存続期間 　５０年\n地代 　１平方メートル１年何万円\n支払時期 　毎年年末\n地上権者 　何市何町何番地\n　株式会社きなこ建設",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番地上権敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　甲市乙町二丁目３５番１、３５番\n　地２\n　一棟の建物の名称 　霞が関マンション\n平成２年３月２１日登記",
+          "pages": [
+            247
+          ],
+          "purposeSearchText": "１番地上権敷地権"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 248,
+          "text": "専有部分の家屋番号 ２５７－１ ～ ２５７－１０"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成１年６月１５日 \n第３号 ",
+          "matterText": "原因 　平成１年６月１５日売買\n所有者 　何市何町何番地\n　株式会社きなこ建設",
+          "pages": [
+            248
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権一部移転 ",
+          "receiptText": "平成２年５月１日 \n第６号 ",
+          "matterText": "原因 　平成２年５月１日売買\n共有者 　何市何町何番地\n　持分１０００分の７\n　Ａ",
+          "pages": [
+            248
+          ],
+          "purposeSearchText": "所有権一部移転"
+        },
+        {
+          "rankText": "４７ ",
+          "purposeText": "Ｂ持分全部移転 ",
+          "receiptText": "平成４年８月２８日 \n第２４号 ",
+          "matterText": "原因 　平成４年８月２８日売買\n共有者 　何市何町何番地\n　持分１０００分の１２\n　Ｃ",
+          "pages": [
+            248
+          ],
+          "purposeSearchText": "Ｂ持分全部移転"
+        },
+        {
+          "rankText": "５５ ",
+          "purposeText": "Ｃ持分差押 ",
+          "receiptText": "平成６年４月１６日 \n第２９号 ",
+          "matterText": "原因 　平成６年４月１５日何税務署差押\n債権者 　財務省",
+          "pages": [
+            248
+          ],
+          "purposeSearchText": "Ｃ持分差押"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第４号 ",
+          "matterText": "原因 　平成１年６月１５日金銭消費貸借同日設\n　定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　株式会社きなこ建設\n抵当権者 　何市何町何番地\n　甲",
+          "pages": [
+            248
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "３２ ",
+          "purposeText": "甲某持分抵当権設定 ",
+          "receiptText": "平成５年７月３０日 \n第９号",
+          "matterText": "（事項省略）",
+          "pages": [
+            249
+          ],
+          "purposeSearchText": "甲某持分抵当権設定"
+        },
+        {
+          "rankText": "７３ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成５年９月３日 \n第９９号",
+          "matterText": "(事項省略）",
+          "pages": [
+            249
+          ],
+          "purposeSearchText": "地上権設定"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "昭和何年何月何日 \n第何号 ",
+          "matterText": "原因 　昭和何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            249
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　昭和何年何月何日設定\n目的 　鉄筋コンクリート造建物所有\n存続期間 　５０年\n地代 　１平方メートル１年何万円\n支払時期 　毎年年末\n地上権者 　何市何町何番地\n　株式会社きなこ建設",
+          "pages": [
+            249
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "付記３１号 ",
+          "purposeText": "１番地上権株式会社きなこ建設持分 \n一部移転 ",
+          "receiptText": "昭和何年何月何日 \n第何号 ",
+          "matterText": "原因 　昭和何年何月何日売買\n地上権者 　何市何町何番地\n　持分何分の何\n　甲 　某",
+          "pages": [
+            249
+          ],
+          "purposeSearchText": "１番地上権株式会社きなこ建設持分一部移転"
+        },
+        {
+          "rankText": "付記３２号 ",
+          "purposeText": "１番地上権（甲某持分）抵当権設定 ",
+          "receiptText": "平成１年６月１５日 \n第何号 ",
+          "matterText": "原因 　平成１年６月１５日金銭消費貸借同日設\n　定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何丁目何番何号\n　甲 　某\n抵当権者 　何市何町何丁目何番何号\n　丙 　某",
+          "pages": [
+            249
+          ],
+          "purposeSearchText": "１番地上権（甲某持分）抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 246,
+      "text": "（注）効力を失った承認援助手続においてされた処分禁止処分の登記又は管理命令の登記を抹消する記号（下線）を記録する。\n＜施行マンション①の表題部の当初の状態の想定＞\n下１階付き８階建 ２階 ６３８ ０３"
+    },
+    {
+      "page": 247,
+      "text": "（注）敷地権の登記のある建物の登記により公示されていた抵当権に係るものである。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

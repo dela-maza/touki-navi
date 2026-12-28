@@ -1,0 +1,76 @@
+{
+  "exampleNumber": 699,
+  "title": "４ 抵当権の変更(更正)の場合",
+  "pages": [
+    {
+      "pdf": 222,
+      "printed": 221
+    },
+    {
+      "pdf": 223,
+      "printed": 222
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "処分禁止仮処分（乙区１番付記１号 \n保全仮登記） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　仮処分命令\n債権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            222,
+            223
+          ],
+          "purposeSearchText": "処分禁止仮処分（乙区１番付記１号保全仮登記）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n極度額 　金１，０００万円\n債権の範囲 　売買取引 　手形債権 　小切手債権\n確定期日 　平成何年何月何日\n債務者 　何市何町何番地\n　何 　某\n根抵当権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            223
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権変更（又は更正）保全 \n仮登記（甲区２番仮処分） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更（又は錯誤）\n極度額 　金２，０００万円",
+          "pages": [
+            223
+          ],
+          "purposeSearchText": "１番根抵当権変更（又は更正）保全仮登記（甲区２番仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            223
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

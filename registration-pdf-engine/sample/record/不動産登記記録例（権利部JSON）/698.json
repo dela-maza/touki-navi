@@ -1,0 +1,78 @@
+{
+  "exampleNumber": 698,
+  "title": "３ 抹消された抵当権の回復の場合",
+  "pages": [
+    {
+      "pdf": 222,
+      "printed": 221
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "処分禁止仮処分（乙区３番保全仮登 \n記） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　仮処分命令\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "処分禁止仮処分（乙区３番保全仮登記）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日金銭消費貸借同日設定_\n_債権額 _　_金何万円_\n_利息 _　_年何％_\n_損害金 _　_年何％_\n_債務者 _　_何市何町何番地_\n　_何 _　_某_\n_抵当権者 _　_何市何町何番地_\n　_何 _　_某_",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日弁済",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "１番抵当権抹消"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番抵当権回復保全仮登記（甲区２ \n番仮処分） ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "１番抵当権回復保全仮登記（甲区２番仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

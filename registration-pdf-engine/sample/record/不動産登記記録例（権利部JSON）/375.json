@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 375,
+  "title": "（十四）一定の金額の支払を目的としない債権を担保する場合",
+  "pages": [
+    {
+      "pdf": 125,
+      "printed": 124
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日石炭売買の引渡債権同\n　日設定\n債権価格 　石炭何千トン 　価格金何万円\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　株 　式 　会 　社",
+          "pages": [
+            125
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

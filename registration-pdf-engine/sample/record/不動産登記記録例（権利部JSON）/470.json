@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 470,
+  "title": "１ 社債の全額発行の場合",
+  "pages": [
+    {
+      "pdf": 149,
+      "printed": 148
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日物上担保付社債信託\n社債の総額 　金何億円\n社債の利率 　年何％\n債務者 　何市何町何番地\n　何 　株 　式 　会 　社\n抵当権者 　何市何町何番地\n　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            149
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 149,
+          "text": "２ 社債の分割発行の場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

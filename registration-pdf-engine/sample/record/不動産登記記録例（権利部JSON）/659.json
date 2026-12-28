@@ -1,0 +1,37 @@
+{
+  "exampleNumber": 659,
+  "title": "（３）仮登記した所有権の場合",
+  "pages": [
+    {
+      "pdf": 213,
+      "printed": 212
+    },
+    {
+      "pdf": 214,
+      "printed": 213
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番仮登記所有権差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　差押命令\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            214
+          ],
+          "purposeSearchText": "何番仮登記所有権差押"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

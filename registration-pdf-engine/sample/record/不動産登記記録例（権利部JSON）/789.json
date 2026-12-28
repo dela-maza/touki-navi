@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 789,
+  "title": "１ 更生計画認可の決定前に更生手続が終了した場合",
+  "pages": [
+    {
+      "pdf": 243,
+      "printed": 242
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番否認登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日更生手続開始取消（、\n　更生計画不認可又は更生手続廃止）",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "何番否認登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 243,
+      "text": "（注）否認の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 114,
+  "title": "２ 所有権の保存の登記後に新築された甲建物の附属建物を分割して乙建物とする場合",
+  "pages": [
+    {
+      "pdf": 41,
+      "printed": 40
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "所有者 　甲市乙町一丁目３番地\n　甲 　某\n平成何年何月何日分割により登記",
+          "pages": [
+            41
+          ],
+          "purposeSearchText": "所有権保存"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

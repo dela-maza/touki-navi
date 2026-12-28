@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 762,
+  "title": "したとき",
+  "pages": [
+    {
+      "pdf": 237,
+      "printed": 236
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_保全処分 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号_",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "保全処分"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番保全処分抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　再生手続開始取消（、再生計画不認可、\n　再生手続終結、再生計画取消又は再生手続\n　廃止）",
+          "pages": [
+            237
+          ],
+          "purposeSearchText": "何番保全処分抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 237,
+      "text": "（注）保全処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

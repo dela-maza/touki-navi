@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 326,
+  "title": "３ 存続期間の更正",
+  "pages": [
+    {
+      "pdf": 114,
+      "printed": 113
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番採石権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n存続期間 　平成何年何月何日から何年",
+          "pages": [
+            114
+          ],
+          "purposeSearchText": "何番採石権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 114,
+      "text": "（注）１ 変更前の存続期間を抹消する記号（下線）を記録する。\n２ 登記上の利害関係人が存する場合には，その者が承諾したことを証する情報を提供したときに限り，付記登記による。"
+    }
+  ],
+  "review": []
+}

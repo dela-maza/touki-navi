@@ -1,0 +1,50 @@
+{
+  "exampleNumber": 160,
+  "title": "（２）地上権が敷地権とされていたとき",
+  "pages": [
+    {
+      "pdf": 61,
+      "printed": 60
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n地上権者\n　甲 　某",
+          "pages": [
+            61
+          ],
+          "purposeSearchText": "地上権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n地上権者 　何市何町何番地\n　持分何分の何\n　乙 　某\n不動産登記規則第１２６条第２項の規定により\n　家屋番号乙町何番何から平成何年何月何日転\n　写",
+          "pages": [
+            61
+          ],
+          "purposeSearchText": "１番地上権一部移転"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番地上権（乙某持分）抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n（省略）",
+          "pages": [
+            61
+          ],
+          "purposeSearchText": "１番地上権（乙某持分）抵当権設定"
+        }
+      ],
+      "labelText": "（土地の乙区）"
+    }
+  ],
+  "notes": [],
+  "review": []
+}

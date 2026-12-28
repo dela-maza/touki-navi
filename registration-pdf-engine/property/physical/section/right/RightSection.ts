@@ -1,5 +1,5 @@
 import type {PropertySection} from '../PropertySection'
-import {SectionType} from '../SectionType'
+import type {SectionType} from '../SectionType'
 import {TableFrame} from '../../frame/TableFrame'
 import {PdfTextSymbol} from '../../../../pdf/PdfTextSymbol'
 import {stringifyRegistrationJson} from '../../../../registration/stringifyRegistrationJson'
@@ -18,14 +18,15 @@ const RIGHT_TABLE_HEADER_PATTERN =
 export class RightSection implements PropertySection {
 
     readonly rawSectionText: string
-    readonly sectionType: typeof SectionType.KOU_RIGHT | typeof SectionType.OTSU_RIGHT // 権利部甲区 | 権利部乙区
+    readonly sectionType: RightSection.type // 権利部甲区 | 権利部乙区
 
     // 権利部Table（主登記・付記登記ともフラットに保持）
     readonly tableFrame: TableFrame<RightTableRow>
 
+    /** 権利部の原文・区分・表の行を保持する。 */
     constructor(
         rawSectionText: string,
-        sectionType: typeof SectionType.KOU_RIGHT | typeof SectionType.OTSU_RIGHT,
+        sectionType: RightSection.type,
         tableFrame: TableFrame<RightTableRow>,
     ) {
         this.rawSectionText = rawSectionText
@@ -33,12 +34,10 @@ export class RightSection implements PropertySection {
         this.tableFrame = tableFrame
     }
 
-    /*-----------------------------------------------------------------------------------
-     *  権利部SectionからTableFrameを生成する。
-     *----------------------------------------------------------------------------------*/
+    /** 権利部の原文から表の行を読み、指定された区分の RightSection を返す。 */
     static fromRawSectionText(
         rawSectionText: string,
-        sectionType: typeof SectionType.KOU_RIGHT | typeof SectionType.OTSU_RIGHT,
+        sectionType: RightSection.type,
     ): RightSection {
         return new RightSection(
             rawSectionText,
@@ -70,4 +69,9 @@ export class RightSection implements PropertySection {
     toJson(includeRawText = false): string {
         return stringifyRegistrationJson(this, includeRawText)
     }
+}
+
+// eslint-disable-next-line @typescript-eslint/no-namespace -- RightSection.type として権利部の区分型を公開する。
+export declare namespace RightSection {
+    export type type = typeof SectionType.KOU_RIGHT | typeof SectionType.OTSU_RIGHT
 }

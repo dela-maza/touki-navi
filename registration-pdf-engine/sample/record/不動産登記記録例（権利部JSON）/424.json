@@ -1,0 +1,194 @@
+{
+  "exampleNumber": 424,
+  "title": "３ 同順位の抵当権を異順位に変更する場合",
+  "pages": [
+    {
+      "pdf": 137,
+      "printed": 136
+    },
+    {
+      "pdf": 138,
+      "printed": 137
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n根抵当権者",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　商 　会",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "抵当権者",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "４",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "３(あ) ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "４",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "３(い) ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "４",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            138
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番、２番、３番(あ)、３番(い)順 \n位変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合意\n第１ 　３番(あ)根抵当権\n第２ 　３番(い)根抵当権\n第３ 　１番根抵当権\n第４ 　２番抵当権",
+          "pages": [
+            138
+          ],
+          "purposeSearchText": "１番、２番、３番(あ)、３番(い)順位変更"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 138,
+          "text": "４ 敷地権付き区分建物に，敷地権の目的である土地に設定された抵当権の追加担保として建物のみを目的とする抵当権の設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

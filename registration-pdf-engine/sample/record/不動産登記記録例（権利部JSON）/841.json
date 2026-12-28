@@ -1,0 +1,177 @@
+{
+  "exampleNumber": 841,
+  "title": "８ 同順位の抵当権設定の登記を異順位でしている場合",
+  "pages": [
+    {
+      "pdf": 265,
+      "printed": 264
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１(あ) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "抵当権者 　何市何町何番地",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "_１_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　商 　会",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "１(い) ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "抵当権者 　何市何町何番地",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "_２_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　何 　某",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者 　何市何町何番地",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "_４_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            265
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番を１番(あ)抵当権登記、２番を \n１番(い)抵当権登記、３番を２番地 \n上権登記、４番を３番根抵当権登記 \nに順位番号更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            265
+          ],
+          "purposeSearchText": "１番を１番(あ)抵当権登記、２番を１番(い)抵当権登記、３番を２番地上権登記、４番を３番根抵当権登記に順位番号更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

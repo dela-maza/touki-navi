@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 257,
+  "title": "４ 定期借地権(借地借家法(平成3年法律第90号))としての地上権の設定",
+  "pages": [
+    {
+      "pdf": 97,
+      "printed": 96
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　建物所有\n存続期間 　５０年\n地代 　１平方メートル１年何万円\n支払時期 　毎年何月何日\n特約 　借地借家法第２２条の特約\n地上権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            97
+          ],
+          "purposeSearchText": "地上権設定"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 97,
+          "text": "５ 事業用定期借地権としての地上権の設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 629,
+  "title": "十三 変更の登記後の住所移転",
+  "pages": [
+    {
+      "pdf": 206,
+      "printed": 205
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番登記名義人表示変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日住所移転\n_住所 _　_何市何町何番地_",
+          "pages": [
+            206
+          ],
+          "purposeSearchText": "何番登記名義人表示変更"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "何番登記名義人住所変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日住所移転\n住所 　何市何町何番地",
+          "pages": [
+            206
+          ],
+          "purposeSearchText": "何番登記名義人住所変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 206,
+      "text": "（注）変更前の住所を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

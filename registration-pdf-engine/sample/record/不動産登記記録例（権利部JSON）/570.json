@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 570,
+  "title": "（一）停止条件付代物弁済契約",
+  "pages": [
+    {
+      "pdf": 191,
+      "printed": 190
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "条件付所有権移転仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日代物弁済（条件 　平成\n　何年何月何日金銭消費貸借の債務不履行）\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "条件付所有権移転仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            191
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 469,
+  "title": "３ 工場抵当法第2条による抵当権を普通抵当権に変更する場合",
+  "pages": [
+    {
+      "pdf": 149,
+      "printed": 148
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　乙 　某\n抵当権者 　何市何町何番地\n　甲 　某\n_工場抵当法第３条第２項目録作成_",
+          "pages": [
+            149
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日機械器具備付廃止",
+          "pages": [
+            149
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 149,
+      "text": "（注）変更前の工場抵当法第3条第2項目録作成の記録を抹消する記号（下線）を記録し，同目録を閉鎖する。"
+    }
+  ],
+  "review": []
+}

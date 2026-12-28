@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 846,
+  "title": "13 共有持分を目的とする抵当権を不動産全部を目的とする抵当権と誤っている場合",
+  "pages": [
+    {
+      "pdf": 267,
+      "printed": 266
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            267
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "登記の目的 　甲某持分抵当権設定\n平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            267
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

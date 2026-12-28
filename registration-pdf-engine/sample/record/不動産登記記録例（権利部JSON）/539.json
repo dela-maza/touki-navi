@@ -1,0 +1,77 @@
+{
+  "exampleNumber": 539,
+  "title": "（二）他の受託者の単有となった場合",
+  "pages": [
+    {
+      "pdf": 175,
+      "printed": 174
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            175
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転（合有） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　乙 　某\n　何市何町何番地\n　丙 　某",
+          "pages": [
+            175
+          ],
+          "purposeSearchText": "所有権移転（合有）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第何号",
+          "pages": [
+            175
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番合有登記名義人変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日受託者乙某任務終了\n受託者 　丙 　某",
+          "pages": [
+            175
+          ],
+          "purposeSearchText": "３番合有登記名義人変更"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 175,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第何号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 何市何町何番地\n乙 某\n何市何町何番地\n丙 某\n受託者変更\n原因 平成何年何月何日受託者乙某任務終了\n受託者 丙 某\n平成何年何月何日付記\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 175,
+      "text": "（注）信託目録について任務の終了した受託者を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

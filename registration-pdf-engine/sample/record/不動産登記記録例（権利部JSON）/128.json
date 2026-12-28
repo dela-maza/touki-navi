@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 128,
+  "title": "（６）他の登記所からの通知によってする敷地権である旨の登記",
+  "pages": [
+    {
+      "pdf": 47,
+      "printed": 46
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　何市何町何番地\n　一棟の建物の名称 　何\n平成何年何月何日受付\n第何号",
+          "pages": [
+            47
+          ],
+          "purposeSearchText": "所有権敷地権"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 706,
+  "title": "３ 執行の取下げ又は取消決定の場合",
+  "pages": [
+    {
+      "pdf": 225,
+      "printed": 224
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": null,
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）仮処分登 \n記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日取下（又は取消決定）",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）仮処分登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 225,
+      "text": "（注）仮処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "page": 225,
+      "reason": "権利部の表見出しはあるが甲区・乙区の表示を特定できない"
+    }
+  ]
+}

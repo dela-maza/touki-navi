@@ -1,0 +1,63 @@
+{
+  "exampleNumber": 142,
+  "title": "（４）敷地権の目的である土地となった土地についてされている同一の抵当権の登記の抹消",
+  "pages": [
+    {
+      "pdf": 52,
+      "printed": 51
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_５３ _",
+          "purposeText": "_何某持分抵当権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            52
+          ],
+          "purposeSearchText": "何某持分抵当権設定"
+        },
+        {
+          "rankText": "（事項省 ",
+          "purposeText": "（事項省略） ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            52
+          ],
+          "purposeSearchText": "（事項省略）"
+        },
+        {
+          "rankText": "略）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            52
+          ]
+        },
+        {
+          "rankText": "１３０ ",
+          "purposeText": "５３番抵当権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "不動産登記規則第１２３条第２項の規定により\n　平成何年何月何日登記",
+          "pages": [
+            52
+          ],
+          "purposeSearchText": "５３番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 52,
+      "text": "（注）抹消すべき登記が数個ある場合でも一個の登記で抹消することができる。"
+    }
+  ],
+  "review": []
+}

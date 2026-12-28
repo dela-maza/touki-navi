@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 631,
+  "title": "十五 住所の表示に錯誤があり，その後住所移転により住所が変更している場合",
+  "pages": [
+    {
+      "pdf": 207,
+      "printed": 206
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番登記名義人住所変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤、平成何年何月何日住所移転\n住所 　何市何町何番地",
+          "pages": [
+            207
+          ],
+          "purposeSearchText": "何番登記名義人住所変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 207,
+      "text": "（注）変更前の住所を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

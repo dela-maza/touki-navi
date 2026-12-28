@@ -1,0 +1,67 @@
+{
+  "exampleNumber": 492,
+  "title": "６ 債務者の相続と合意",
+  "pages": [
+    {
+      "pdf": 156,
+      "printed": 155
+    },
+    {
+      "pdf": 157,
+      "printed": 156
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n債務者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            156
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n債務者\n　何市何町何番地\n　乙 　某\n　何市何町何番地\n　丙 　某\n　何市何町何番地\n　丁 　某",
+          "pages": [
+            156,
+            157
+          ],
+          "purposeSearchText": "１番根抵当権変更"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合意\n指定債務者 　何市何町何番地\n　乙 　某",
+          "pages": [
+            157
+          ],
+          "purposeSearchText": "１番根抵当権変更"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 157,
+          "text": "７ 相続及び合意の登記がある根抵当権の追加担保の場合"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

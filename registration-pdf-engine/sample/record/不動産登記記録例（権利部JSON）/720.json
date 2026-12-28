@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 720,
+  "title": "１ 所有権",
+  "pages": [
+    {
+      "pdf": 228,
+      "printed": 227
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "破産手続開始 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何時何地方裁判所（支\n　部）破産手続開始決定",
+          "pages": [
+            228
+          ],
+          "purposeSearchText": "破産手続開始"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 228,
+      "text": "（注）所有権以外の権利の登記についての破産手続開始の登記の場合は，当該所有権以外の権利の登記に付記してする。"
+    }
+  ],
+  "review": []
+}

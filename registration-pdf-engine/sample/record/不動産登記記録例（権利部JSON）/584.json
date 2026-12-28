@@ -1,0 +1,43 @@
+{
+  "exampleNumber": 584,
+  "title": "２ 停止条件付賃借権設定の仮登記",
+  "pages": [
+    {
+      "pdf": 195,
+      "printed": 194
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "条件付賃借権設定仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定（条件 　平成何年\n　何月何日金銭消費貸借の債務不履行）\n賃料 　１月何万円\n支払時期 　毎月末日\n存続期間 　何年\n特約 　譲渡、転貸ができる\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            195
+          ],
+          "purposeSearchText": "条件付賃借権設定仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            195
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

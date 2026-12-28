@@ -1,0 +1,85 @@
+{
+  "exampleNumber": 438,
+  "title": "（四）後順位の不動産質権のための順位の譲渡又は放棄",
+  "pages": [
+    {
+      "pdf": 142,
+      "printed": 141
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権の２番質権への順位譲渡 \n（又は順位放棄） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日順位譲渡（又は順位放\n　棄）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "１番抵当権の２番質権への順位譲渡（又は順位放棄）"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "質権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            142
+          ],
+          "purposeSearchText": "質権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "付１",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            142
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

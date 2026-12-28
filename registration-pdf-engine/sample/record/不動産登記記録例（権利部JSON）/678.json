@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 678,
+  "title": "（一）所有権の場合",
+  "pages": [
+    {
+      "pdf": 217,
+      "printed": 216
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　担保不動産競売開始決定\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            217
+          ],
+          "purposeSearchText": "差押"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

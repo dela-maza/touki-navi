@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 451,
+  "title": "７ 転抵当の抹消",
+  "pages": [
+    {
+      "pdf": 145,
+      "printed": 144
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番付記１号転抵当抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日弁済",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "何番付記１号転抵当抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 145,
+      "text": "（注）転抵当の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

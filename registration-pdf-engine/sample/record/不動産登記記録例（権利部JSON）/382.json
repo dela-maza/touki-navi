@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 382,
+  "title": "（４）準共有の抵当権の持分のみについて追加する場合の付記",
+  "pages": [
+    {
+      "pdf": 128,
+      "printed": 127
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者\n　何市何町何番地\n　持分５分の３\n　株 　式 　会 　社 　甲 　銀 　行\n　何市何町何番地\n　５分の２\n　株 　式 　会 　社 　乙 　銀 　行",
+          "pages": [
+            128
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権の株式会社甲銀行持分の \n共同担保追加 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共同担保 　目録(あ)第何号\n平成何年何月何日付記",
+          "pages": [
+            128
+          ],
+          "purposeSearchText": "１番抵当権の株式会社甲銀行持分の共同担保追加"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 674,
+  "title": "４ 仮差押えの執行としての強制管理開始決定に係る登記の抹消",
+  "pages": [
+    {
+      "pdf": 216,
+      "printed": 215
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": null,
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）差押登記 \n抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日取下（又は取消決定）",
+          "pages": [
+            216
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）差押登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 216,
+      "text": "（注）差押えの登記を抹消する記号（下線）を記録する。\n１ 仮処分の登記"
+    }
+  ],
+  "review": [
+    {
+      "page": 216,
+      "reason": "権利部の表見出しはあるが甲区・乙区の表示を特定できない"
+    }
+  ]
+}

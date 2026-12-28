@@ -1,0 +1,59 @@
+{
+  "exampleNumber": 148,
+  "title": "（１）所有権敷地権の全部が敷地権でなくなったとき",
+  "pages": [
+    {
+      "pdf": 54,
+      "printed": 53
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            54
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　_何市何町何丁目何番地_\n　_一棟の建物の名称 _　_何_\n_平成何年何月何日登記_",
+          "pages": [
+            54
+          ],
+          "purposeSearchText": "所有権敷地権"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更登記により平成何年何月何日登\n　記",
+          "pages": [
+            54
+          ],
+          "purposeSearchText": "３番登記抹消"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権登記 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共有者\n　何市何町何番地\n　持分何分の何\n　何 　某\n　何市何町何番地\n　何分の何\n　何 　某\n　何市何町何番地\n　何分の何\n　何 　某\n４番登記により平成何年何月何日登記",
+          "pages": [
+            54
+          ],
+          "purposeSearchText": "所有権登記"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

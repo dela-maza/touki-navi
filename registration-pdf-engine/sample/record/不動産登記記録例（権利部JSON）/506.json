@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 506,
+  "title": "１ 確定債権の弁済による場合",
+  "pages": [
+    {
+      "pdf": 160,
+      "printed": 159
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番根抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日弁済",
+          "pages": [
+            160
+          ],
+          "purposeSearchText": "何番根抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 161,
+      "text": "（注）根抵当権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

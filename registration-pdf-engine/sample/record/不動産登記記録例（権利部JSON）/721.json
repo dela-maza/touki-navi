@@ -1,0 +1,49 @@
+{
+  "exampleNumber": 721,
+  "title": "２ 保全処分の登記がある場合",
+  "pages": [
+    {
+      "pdf": 228,
+      "printed": 227
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "保全処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　破産財団保全の仮処分命令\n禁止事項 　譲渡、質権、抵当権、賃借権の設定\n　その他一切の処分",
+          "pages": [
+            228
+          ],
+          "purposeSearchText": "保全処分"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            228
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番所有権登記名義人何某に対する \n破産手続開始 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何時何地方裁判所（支\n　部）破産手続開始決定",
+          "pages": [
+            228
+          ],
+          "purposeSearchText": "１番所有権登記名義人何某に対する破産手続開始"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

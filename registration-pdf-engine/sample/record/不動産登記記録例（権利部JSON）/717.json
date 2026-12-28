@@ -1,0 +1,77 @@
+{
+  "exampleNumber": 717,
+  "title": "２ 差押え後の停止条件付所有権移転仮登記のある不動産を随意契約により売却した場合",
+  "pages": [
+    {
+      "pdf": 227,
+      "printed": 226
+    },
+    {
+      "pdf": 228,
+      "printed": 227
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売却\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番仮登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日売却",
+          "pages": [
+            227
+          ],
+          "purposeSearchText": "何番仮登記抹消"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日売却",
+          "pages": [
+            228
+          ],
+          "purposeSearchText": "何番差押登記抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権、何番根抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日売却",
+          "pages": [
+            228
+          ],
+          "purposeSearchText": "何番抵当権、何番根抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 228,
+      "text": "（注）１ 競落の場合において，嘱託に係る抹消すべき権利の登記が数個ある場合には，その抹消の登記は一括したもので足り\nる。ただし，この場合には，登記の目的を「何番、何番抵当権、何番根抵当権抹消」のように記録する。\n２ 仮登記及び差押えの登記並びに消滅する担保権等の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

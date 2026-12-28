@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 793,
+  "title": "２ 更生計画認可の決定の確定後に更生手続廃止の決定が確定したとき",
+  "pages": [
+    {
+      "pdf": 244,
+      "printed": 243
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "更生手続廃止 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日更生手続廃止",
+          "pages": [
+            244
+          ],
+          "purposeSearchText": "更生手続廃止"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,62 @@
+{
+  "exampleNumber": 483,
+  "title": "（四）根抵当権の共有者の一人の権利の譲渡後，譲受人について債権の範囲を変更する場合",
+  "pages": [
+    {
+      "pdf": 153,
+      "printed": 152
+    },
+    {
+      "pdf": 154,
+      "printed": 153
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n_債権の範囲 _　_銀行取引_\n根抵当権者\n　何市何町何番地\n　株 　式 　会 　社 　甲 　銀 　行\n　何市何町何番地\n　株 　式 　会 　社 　乙 　銀 　行",
+          "pages": [
+            153
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権共有者株式会社乙銀行 \nの権利移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日譲渡\n根抵当権者 　何市何町何番地\n　丙 　株 　式 　会 　社",
+          "pages": [
+            153
+          ],
+          "purposeSearchText": "１番根抵当権共有者株式会社乙銀行の権利移転"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n債権の範囲 　根抵当権者 　株式会社甲銀行につ\n　き\n　銀行取引\n　根抵当権者 　丙株式会社につき\n　売買取引",
+          "pages": [
+            154
+          ],
+          "purposeSearchText": "１番根抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 154,
+      "text": "（注）変更前の債権の範囲を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

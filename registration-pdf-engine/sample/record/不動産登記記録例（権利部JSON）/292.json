@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 292,
+  "title": "１ 通常の場合",
+  "pages": [
+    {
+      "pdf": 106,
+      "printed": 105
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "賃借権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n賃料 　１月何万円（又は「１平方メートル１月\n　何万円」）\n支払時期 　毎月末日\n存続期間 　何年\n特約 　譲渡、転貸ができる\n賃借権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            106
+          ],
+          "purposeSearchText": "賃借権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

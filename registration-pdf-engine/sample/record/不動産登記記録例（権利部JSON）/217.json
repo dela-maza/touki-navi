@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 217,
+  "title": "（十三）共有者中二人以上の持分の全部移転",
+  "pages": [
+    {
+      "pdf": 85,
+      "printed": 84
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分３分の１\n　甲 　某\n　何市何町何番地\n　３分の１\n　乙 　某\n　何市何町何番地\n　３分の１\n　丙 　某",
+          "pages": [
+            85
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "乙某、丙某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分３分の２\n　丁 　某",
+          "pages": [
+            85
+          ],
+          "purposeSearchText": "乙某、丙某持分全部移転"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 85,
+      "text": "（注）乙某又は丙某の持分を目的とする権利の登記がある場合は，記録例番号214参照。"
+    }
+  ],
+  "review": []
+}

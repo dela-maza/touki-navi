@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 689,
+  "title": "６ 換価のための競売としての競売開始決定を原因とする差押えの登記",
+  "pages": [
+    {
+      "pdf": 220,
+      "printed": 219
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　競売開始決定\n申立人 　何市何町何番地\n　何 　某",
+          "pages": [
+            220
+          ],
+          "purposeSearchText": "差押"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 220,
+      "text": "（注）民事執行法(昭和54年法律第4号)第195条"
+    }
+  ],
+  "review": []
+}

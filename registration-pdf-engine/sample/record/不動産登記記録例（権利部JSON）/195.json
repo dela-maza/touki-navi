@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 195,
+  "title": "（１）死亡時の住所と登記記録に記録されている住所とが同じとき",
+  "pages": [
+    {
+      "pdf": 80,
+      "printed": 79
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続\n所有者 　何市何町何番地\n　_甲 _　_某_",
+          "pages": [
+            80
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番登記名義人氏名変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日相続人不存在\n登記名義人 　亡 　甲 　某 　相 　続 　財 　産",
+          "pages": [
+            80
+          ],
+          "purposeSearchText": "２番登記名義人氏名変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 80,
+      "text": "（注）２番登記名義人の氏名を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

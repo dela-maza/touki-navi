@@ -1,0 +1,38 @@
+{
+  "exampleNumber": 680,
+  "title": "（三）地上権の場合",
+  "pages": [
+    {
+      "pdf": 217,
+      "printed": 216
+    },
+    {
+      "pdf": 218,
+      "printed": 217
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番地上権差押 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　担保不動産競売開始決定\n債権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            217,
+            218
+          ],
+          "purposeSearchText": "何番地上権差押"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

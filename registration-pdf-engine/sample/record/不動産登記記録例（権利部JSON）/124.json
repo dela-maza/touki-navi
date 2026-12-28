@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 124,
+  "title": "（２）単有の所有権の一部が敷地権の場合の敷地権である旨の登記",
+  "pages": [
+    {
+      "pdf": 46,
+      "printed": 45
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権３分の１敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "建物の表示 　何市何町何丁目何番地\n　一棟の建物の名称 　ひばりが丘一号館\n平成何年何月何日登記",
+          "pages": [
+            46
+          ],
+          "purposeSearchText": "所有権３分の１敷地権"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 46,
+      "text": "（注）１ 一棟の建物の名称がないときは構造及び床面積を記録することを要する。\n２ 一棟の建物に属する全区分建物について敷地権があるときは各区分建物の家屋番号を記録することを要しない。"
+    }
+  ],
+  "review": []
+}

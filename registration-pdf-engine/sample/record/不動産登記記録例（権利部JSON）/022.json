@@ -1,0 +1,126 @@
+{
+  "exampleNumber": 22,
+  "title": "（七）分筆後の乙土地の一部のみに当該部分を承役地とする地役権が存続する場合",
+  "pages": [
+    {
+      "pdf": 9,
+      "printed": 8
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_何 _",
+          "purposeText": "_地役権設定 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日設定_\n_目的 _　_通行_\n_範囲 _　_東側３０平方メートル_\n_要役地 _　_何市何町何番_\n_地役権図面第何号_",
+          "pages": [
+            9
+          ],
+          "purposeSearchText": "地役権設定"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "何番地役権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "分筆により地役権不存在",
+          "pages": [
+            9
+          ],
+          "purposeSearchText": "何番地役権抹消"
+        },
+        {
+          "rankText": "付記１号",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "labelText": "（甲土地）",
+      "unparsedText": [
+        {
+          "page": 9,
+          "text": "（乙土地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "地役権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n目的 　通行\n_範囲 _　_東側３０平方メートル_\n要役地 　何市何町何番\n_地役権図面第何号_\n順位何番の登記を転写\n平成何年何月何日受付\n第何号",
+          "pages": [
+            9
+          ],
+          "purposeSearchText": "地役権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番地役権変更 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "範囲 　東側３０平方メートル\n地役権図面第何号\n平成何年何月何日付記",
+          "pages": [
+            9
+          ],
+          "purposeSearchText": "何番地役権変更"
+        }
+      ],
+      "labelText": "（乙土地）",
+      "unparsedText": [
+        {
+          "page": 9,
+          "text": "（要役地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "要役地地役権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_承役地 _　_甲市乙町二丁目５番_\n目的 　通行\n_範囲 _　_東側３０平方メートル_\n平成何年何月何日登記",
+          "pages": [
+            9
+          ],
+          "purposeSearchText": "要役地地役権"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番要役地地役権変更 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　平成何年何月何日分筆\n承役地 　甲市乙町二丁目５番２\n範囲 　東側３０平方メートル\n平成何年何月何日付記",
+          "pages": [
+            9
+          ],
+          "purposeSearchText": "１番要役地地役権変更"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 9,
+      "text": "（注）規則第104条第3項，第5項"
+    },
+    {
+      "page": 10,
+      "text": "（注）付記登記の年月日は分筆登記の年月日である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

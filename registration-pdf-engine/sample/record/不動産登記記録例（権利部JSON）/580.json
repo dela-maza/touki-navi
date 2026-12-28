@@ -1,0 +1,63 @@
+{
+  "exampleNumber": 580,
+  "title": "14 仮登記権利者の一人について契約解除があった場合の変更の登記",
+  "pages": [
+    {
+      "pdf": 194,
+      "printed": 193
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            194
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転請求権仮登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買予約\n_権利者 _　_何市何町何番地_\n　_持分２分の１_\n　_乙 _　_某_\n　_何市何町何番地_\n　_２分の１_\n　_丙 _　_某_",
+          "pages": [
+            194
+          ],
+          "purposeSearchText": "所有権移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            194
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番仮登記変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日権利者中乙某持分につ\n　き解除\n登記の目的 　所有権一部移転請求権仮登記\n権利者 　何市何町何番地\n　持分２分の１\n　丙 　某",
+          "pages": [
+            194
+          ],
+          "purposeSearchText": "２番仮登記変更"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

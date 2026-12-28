@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 219,
+  "title": "（一）寄附行為",
+  "pages": [
+    {
+      "pdf": 86,
+      "printed": 85
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日寄附行為\n所有者 　何市何町何番地\n　一 　般 　財 　団 　法 　人 　何 　会",
+          "pages": [
+            86
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

@@ -1,0 +1,68 @@
+{
+  "exampleNumber": 157,
+  "title": "（二）敷地権の消滅により敷地権の登記を抹消する場合",
+  "pages": [
+    {
+      "pdf": 59,
+      "printed": 58
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_地上権設定 _",
+          "receiptText": "_（事項一部省略） _",
+          "matterText": "_（事項一部省略）_",
+          "pages": [
+            59
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "_２ _",
+          "purposeText": "_１番地上権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　_何市何町何番地_\n　_一棟の建物の名称 _　_何_\n_平成何年何月何日登記_",
+          "pages": [
+            59
+          ],
+          "purposeSearchText": "１番地上権敷地権"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番地上権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日放棄（又は解除）",
+          "pages": [
+            59
+          ],
+          "purposeSearchText": "１番地上権抹消"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "２番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更登記により平成何年何月何日登\n　記",
+          "pages": [
+            59
+          ],
+          "purposeSearchText": "２番登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 59,
+      "text": "（注）敷地権が敷地権でない権利となった場合の登記原因及びその日付は，いずれも「年月日敷地権消滅」のようにする。"
+    },
+    {
+      "page": 59,
+      "text": "（注）１ 敷地権であった権利及び権利者の表示並びに区分建物にされた登記の転写をすることを要しない。\n２ 賃借権が敷地権の場合も同様である。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,58 @@
+{
+  "exampleNumber": 609,
+  "title": "３ 抵当権の変更の場合",
+  "pages": [
+    {
+      "pdf": 201,
+      "printed": 200
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "_利息 _　_年何％_\n（事項一部省略）",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番抵当権変更仮登記 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "何番抵当権変更仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "何番抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n利息 　年何％",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "何番抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 201,
+      "text": "（注）変更前の利息を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

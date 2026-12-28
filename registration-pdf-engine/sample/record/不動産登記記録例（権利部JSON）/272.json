@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 272,
+  "title": "２ 放棄又は解除",
+  "pages": [
+    {
+      "pdf": 101,
+      "printed": 100
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "３ ",
+          "purposeText": "１番地上権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日放棄（又は解除）",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番地上権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 101,
+      "text": "（注）地上権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

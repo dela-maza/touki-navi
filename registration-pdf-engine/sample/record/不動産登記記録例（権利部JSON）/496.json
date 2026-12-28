@@ -1,0 +1,39 @@
+{
+  "exampleNumber": 496,
+  "title": "９ 債務者である会社の合併",
+  "pages": [
+    {
+      "pdf": 158,
+      "printed": 157
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）\n債務者 　何市何町何番地\n　甲 　株 　式 　会 　社",
+          "pages": [
+            158
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番根抵当権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日合併\n債務者 　何市何町何番地\n　乙 　株 　式 　会 　社",
+          "pages": [
+            158
+          ],
+          "purposeSearchText": "１番根抵当権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

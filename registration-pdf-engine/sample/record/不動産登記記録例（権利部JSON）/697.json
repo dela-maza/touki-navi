@@ -1,0 +1,63 @@
+{
+  "exampleNumber": 697,
+  "title": "２ 転抵当の場合",
+  "pages": [
+    {
+      "pdf": 222,
+      "printed": 221
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権処分禁止仮処分（１番付 \n記２号保全仮登記） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　仮処分命令\n債権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "１番抵当権処分禁止仮処分（１番付記２号保全仮登記）"
+        },
+        {
+          "rankText": "付記２号 ",
+          "purposeText": "１番抵当権転抵当保全仮登記（１番 \n付記１号仮処分） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　何 　某\n権利者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "１番抵当権転抵当保全仮登記（１番付記１号仮処分）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_余 _　_白 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            222
+          ],
+          "purposeSearchText": "余白"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

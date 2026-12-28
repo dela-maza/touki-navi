@@ -1,0 +1,50 @@
+{
+  "exampleNumber": 607,
+  "title": "１ 所有権の移転の場合",
+  "pages": [
+    {
+      "pdf": 200,
+      "printed": 199
+    },
+    {
+      "pdf": 201,
+      "printed": 200
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "（仮登記事項） ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "（仮登記事項）"
+        },
+        {
+          "rankText": "",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            201
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

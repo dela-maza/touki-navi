@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 776,
+  "title": "八 担保権消滅の登記",
+  "pages": [
+    {
+      "pdf": 240,
+      "printed": 239
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日民事再生法による担保\n　権消滅",
+          "pages": [
+            240
+          ],
+          "purposeSearchText": "何番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 240,
+      "text": "（注）消滅する担保権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

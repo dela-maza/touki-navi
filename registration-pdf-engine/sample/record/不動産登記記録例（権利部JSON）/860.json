@@ -1,0 +1,103 @@
+{
+  "exampleNumber": 860,
+  "title": "３ 移記すべき(根)抵当権の登記が複数ある場合に先順位(根)抵当権を遺漏している場合",
+  "pages": [
+    {
+      "pdf": 272,
+      "printed": 271
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            272
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "移記前の順位何番の登記を移記",
+          "pages": [
+            272
+          ]
+        },
+        {
+          "rankText": "_２_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局",
+          "pages": [
+            272
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            272
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            272
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            272
+          ]
+        },
+        {
+          "rankText": "_１ _",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            272
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            272
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番を２番抵当権登記、２番を１番 \n根抵当権登記に順位番号更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日登記官の過誤につき何法務局\n　長の更正許可\n平成何年何月何日受付\n第何号により登記",
+          "pages": [
+            272
+          ],
+          "purposeSearchText": "１番を２番抵当権登記、２番を１番根抵当権登記に順位番号更正"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

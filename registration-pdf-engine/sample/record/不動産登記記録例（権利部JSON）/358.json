@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 358,
+  "title": "５ 不動産質権付債権の質入",
+  "pages": [
+    {
+      "pdf": 121,
+      "printed": 120
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番質権債権質入 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n質権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            121
+          ],
+          "purposeSearchText": "何番質権債権質入"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 121,
+      "text": "（注）民法第361条，第376条参照。"
+    }
+  ],
+  "review": []
+}

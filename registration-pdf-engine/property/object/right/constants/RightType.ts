@@ -44,6 +44,16 @@ const RIGHT_TYPES_BY_LENGTH = Object.values(RightType).sort(
   (a, b) => b.length - a.length,
 );
 
+const RIGHT_SPLIT_PATTERN = new RegExp(
+  "(" + RIGHT_TYPES_BY_LENGTH.join("|") + ")",
+  "u",
+);
+
+/** 権利名で文字列を分割し、区切りに使った権利名も結果に残す。 */
+export function splitByRightType(text: string): string[] {
+  return text.split(RIGHT_SPLIT_PATTERN);
+}
+
 export function findRightAtEnd(text: string): RightType | null {
   return RIGHT_TYPES_BY_LENGTH.find((right) => text.endsWith(right)) ?? null;
 }

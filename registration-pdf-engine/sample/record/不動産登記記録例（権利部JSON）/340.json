@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 340,
+  "title": "四 先取特権の登記の抹消",
+  "pages": [
+    {
+      "pdf": 117,
+      "printed": 116
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "１番先取特権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日弁済",
+          "pages": [
+            117
+          ],
+          "purposeSearchText": "１番先取特権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 117,
+      "text": "（注）順位１番の先取特権の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

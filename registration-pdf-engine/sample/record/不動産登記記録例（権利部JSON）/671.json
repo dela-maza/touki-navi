@@ -1,0 +1,48 @@
+{
+  "exampleNumber": 671,
+  "title": "２ 仮差押えの登記の抹消",
+  "pages": [
+    {
+      "pdf": 216,
+      "printed": 215
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": null,
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）仮差押登 \n記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日取下（又は取消決定）",
+          "pages": [
+            216
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）仮差押登記抹消"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 216,
+          "text": "３ 仮差押えの執行としての強制管理開始決定に係る登記"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 216,
+      "text": "（注）仮差押えの登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "page": 216,
+      "reason": "権利部の表見出しはあるが甲区・乙区の表示を特定できない"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

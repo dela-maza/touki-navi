@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 779,
+  "title": "３ 保全処分の変更の場合",
+  "pages": [
+    {
+      "pdf": 241,
+      "printed": 240
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番保全処分変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　変更\n（事項一部省略）",
+          "pages": [
+            241
+          ],
+          "purposeSearchText": "何番保全処分変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 241,
+      "text": "（注）１ 保全処分の変更の登記は主登記によってする。\n２ 変更前の禁止事項を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

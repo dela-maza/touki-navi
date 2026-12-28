@@ -1,0 +1,125 @@
+{
+  "exampleNumber": 555,
+  "title": "（五）共有物分割の場合⑤(信託財産と他の信託財産の場合)",
+  "pages": [
+    {
+      "pdf": 182,
+      "printed": 181
+    },
+    {
+      "pdf": 183,
+      "printed": 182
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　丁 　某",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "甲某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　乙 　某\n（受託者持分２分の１）",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "甲某持分全部移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "_信託 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_信託目録第１００号_",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "丁某持分全部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日信託\n受託者 　何市何町何番地\n　丙 　某\n（受託者持分２分の１）",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "丁某持分全部移転"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第２００号",
+          "pages": [
+            182
+          ],
+          "purposeSearchText": "信託"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "受託者乙某持分２分の１（順位３番 \nで登記した持分）が他の信託財産と \nなった旨の登記 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日共有物分割\n受託者 　何市何町何番地\n　丙 　某\n（受託者持分２分の１）",
+          "pages": [
+            182,
+            183
+          ],
+          "purposeSearchText": "受託者乙某持分２分の１（順位３番で登記した持分）が他の信託財産となった旨の登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "３番信託登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "原因 　共有物分割",
+          "pages": [
+            183
+          ],
+          "purposeSearchText": "３番信託登記抹消"
+        },
+        {
+          "rankText": "",
+          "purposeText": "信託 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "信託目録第３００号",
+          "pages": [
+            183
+          ],
+          "purposeSearchText": "信託"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 183,
+          "text": "信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第１００号 平成何年何月何日 信託抹消 平成何年何月何日受付第何号抹消\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）\n信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第２００号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）\n信 託 目 録 調整 余 白\n番 号 受付年月日・受付番号 予 備\n第３００号 平成何年何月何日 余 白\n第何号\n１ 委託者に関する事項 （事項省略）\n２ 受託者に関する事項 （事項省略）\n３ 受益者に関する事項等 （事項省略）\n４ 信託条項 （事項省略）"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 183,
+      "text": "（注）１ 受託者が一人の場合\n２ 信託法第19条第1項"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    },
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

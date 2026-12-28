@@ -1,3 +1,14 @@
+export const RANK_NUMBER_SOURCE = "[０-９]+";
+export const SAME_RANK_SOURCE = "（[^（）]+）";
+export const APPENDIX_RANK_SOURCE =
+  `付記(?<number>${RANK_NUMBER_SOURCE})号(?<sameRank>${SAME_RANK_SOURCE})?`;
+
+const MAIN_RANK_PATTERN = new RegExp(
+  `^${RANK_NUMBER_SOURCE}(?:${SAME_RANK_SOURCE})?$`,
+  "u",
+);
+const APPENDIX_RANK_PATTERN = new RegExp(`^${APPENDIX_RANK_SOURCE}$`, "u");
+
 /**
  * 一行の順位番号欄を表す。原文と番号の全角表記を保持する。
  *
@@ -14,21 +25,21 @@ export class Rank {
     readonly value: readonly string[],
   ) {}
 
-  /** 主登記または付記登記の順位番号を読み取る。書式が合わなければ null。 */
+  /** 順位番号欄の主登記または付記を読み取る。書式が合わなければ null。 */
   static fromText(originalText: string): Rank | null {
     const text = originalText.replace(/[\s↩_]/g, "");
 
-    if (/^[０-９]+(?:（[^（）]+）)?$/.test(text)) {
+    if (MAIN_RANK_PATTERN.test(text)) {
       return new Rank(originalText, [text]);
     }
 
     const value: string[] = [];
     for (const part of text.split("の")) {
-      const match = part.match(/^付記(?<number>[０-９]+)号(?<symbol>（[^（）]+）)?$/);
+      const match = APPENDIX_RANK_PATTERN.exec(part);
       if (!match?.groups) return null;
 
-      const { number, symbol } = match.groups;
-      value.push(number + (symbol ?? ""));
+      const { number, sameRank } = match.groups;
+      value.push(number + (sameRank ?? ""));
     }
 
     return new Rank(originalText, value);

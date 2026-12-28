@@ -1,0 +1,78 @@
+{
+  "exampleNumber": 26,
+  "title": "（十一）分筆によって共同抵当になった場合",
+  "pages": [
+    {
+      "pdf": 11,
+      "printed": 10
+    },
+    {
+      "pdf": 12,
+      "printed": 11
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            12
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権変更 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "共同担保 　目録（あ）第何号\n平成何年何月何日付記",
+          "pages": [
+            12
+          ],
+          "purposeSearchText": "１番抵当権変更"
+        }
+      ],
+      "labelText": "（甲土地）",
+      "unparsedText": [
+        {
+          "page": 12,
+          "text": "（乙土地）"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某\n順位１番の登記を転写",
+          "pages": [
+            12
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ],
+      "labelText": "（乙土地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 12,
+      "text": "（注）付記登記の年月日は分筆登記の年月日である。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    },
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

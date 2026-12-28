@@ -1,0 +1,82 @@
+{
+  "exampleNumber": 239,
+  "title": "２ 単有名義を共有名義にする場合",
+  "pages": [
+    {
+      "pdf": 90,
+      "printed": 89
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "_所有者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            90
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n共有者\n　何市何町何番地\n　持分２分の１\n　甲 　某\n　何市何町何番地\n　２分の１\n　乙 　某",
+          "pages": [
+            90
+          ],
+          "purposeSearchText": "１番所有権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "抵当権の目的 　甲某持分\n甲区１番付記１号の登記により平成何年何月何\n　日付記",
+          "pages": [
+            90
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番地上権抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "甲区１番付記１号の登記により平成何年何月何\n　日登記",
+          "pages": [
+            90
+          ],
+          "purposeSearchText": "何番地上権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 90,
+      "text": "（注）所有権の更正の登記は，必ず付記登記でする。"
+    },
+    {
+      "page": 90,
+      "text": "（注）所有権の更正の登記をしたときは，当該不動産を目的とする抵当権の登記を職権により更正する。"
+    },
+    {
+      "page": 90,
+      "text": "（注）所有権の更正の登記をしたときは，当該不動産を目的とする用益物権の登記を職権により抹消する。"
+    }
+  ],
+  "review": []
+}

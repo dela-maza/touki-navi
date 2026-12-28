@@ -1,0 +1,173 @@
+{
+  "exampleNumber": 449,
+  "title": "５ 順位の変更の登記の抹消(錯誤による場合)",
+  "pages": [
+    {
+      "pdf": 144,
+      "printed": 143
+    },
+    {
+      "pdf": 145,
+      "printed": 144
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "抵当権者",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "_５_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　商 　会",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "抵当権者",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "_５_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　何 　某",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項一部省略）",
+          "pages": [
+            144
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "根抵当権者",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "_５_",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "　株 　式 　会 　社 　何 　銀 　行",
+          "pages": [
+            144
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            145
+          ]
+        },
+        {
+          "rankText": "_５ _",
+          "purposeText": "_１番、２番、４番順位変更 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_原因 _　_平成何年何月何日合意_\n_第１ _　_４番根抵当権_\n_第２ _　_２番抵当権_\n_第３ _　_１番抵当権_",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "１番、２番、４番順位変更"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "５番順位変更抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            145
+          ],
+          "purposeSearchText": "５番順位変更抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 145,
+      "text": "（注）順位５番の順位の変更の登記並びに順位１番，２番及び４番の順位番号に付された変更の登記の順位番号を抹消する記号\n（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

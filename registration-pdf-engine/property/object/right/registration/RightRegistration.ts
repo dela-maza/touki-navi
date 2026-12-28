@@ -11,7 +11,7 @@ export class RightRegistration {
 
   /** 区内の登記行を保持し、その行から権利ブロックの索引を作る。 */
   private constructor(
-    readonly sectionType: RightSection["sectionType"],
+    readonly sectionType: RightSection.type,
     readonly rows: readonly RightRegistrationItem[],
   ) {
     this.blockIndex = BlockIndex.fromRegistration(this);
@@ -30,7 +30,13 @@ export class RightRegistration {
       const location = rank.getFullLocation(currentMainRank);
       if (location === null) return null;
 
-      const row = new RightRegistrationItem(rows.length, location, sourceRow, rank);
+      const row = new RightRegistrationItem(
+        rows.length,
+        location,
+        sourceRow,
+        rank,
+        section.sectionType,
+      );
       const rankId = row.createId();
       if (usedRankIds.has(rankId)) return null;
 

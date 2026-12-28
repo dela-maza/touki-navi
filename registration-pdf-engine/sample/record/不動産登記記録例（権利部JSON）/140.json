@@ -1,0 +1,148 @@
+{
+  "exampleNumber": 140,
+  "title": "（２）抵当権の登記に建物のみに関する旨の付記をする場合",
+  "pages": [
+    {
+      "pdf": 51,
+      "printed": 50
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番登記は建物のみに関する ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "１番登記は建物のみに関する"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "賃借権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "賃借権設定"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "根抵当権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "根抵当権設定"
+        },
+        {
+          "rankText": "（",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "）",
+          "purposeText": "",
+          "receiptText": "",
+          "matterText": "",
+          "pages": [
+            51
+          ]
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番登記は建物のみに関する ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "３番登記は建物のみに関する"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "１番、３番順位変更 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "１番、３番順位変更"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "４番登記は建物のみに関する ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日付記",
+          "pages": [
+            51
+          ],
+          "purposeSearchText": "４番登記は建物のみに関する"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 51,
+      "text": "（注）１ 敷地権につき同一の登記があるときはその登記を抹消し，建物のみに関する旨の付記はしない。\n２ 付記登記の年月日は敷地権の登記の年月日である。"
+    }
+  ],
+  "review": []
+}

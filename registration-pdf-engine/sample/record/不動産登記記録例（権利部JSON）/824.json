@@ -1,0 +1,67 @@
+{
+  "exampleNumber": 824,
+  "title": "(二) 地上権敷地権である場合",
+  "pages": [
+    {
+      "pdf": 259,
+      "printed": 258
+    },
+    {
+      "pdf": 260,
+      "printed": 259
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "（事項省略） ",
+          "matterText": "（事項省略）",
+          "pages": [
+            259
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権登記 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "地上権者 　何市何町何番地\n　何マンション敷地売却組合\n３番登記により平成２８年４月２８日登記",
+          "pages": [
+            260
+          ],
+          "purposeSearchText": "１番地上権登記"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番地上権敷地権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　_何市何町何番_\n　_一棟の建物の名称 _　_何マンション_\n_昭和５６年５月２９日登記_",
+          "pages": [
+            260
+          ],
+          "purposeSearchText": "１番地上権敷地権"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "２番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示変更登記により平成２８年４月２８\n　日登記",
+          "pages": [
+            260
+          ],
+          "purposeSearchText": "２番登記抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

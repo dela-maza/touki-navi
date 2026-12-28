@@ -1,0 +1,45 @@
+{
+  "exampleNumber": 291,
+  "title": "３ 数筆の承役地の一部の地役権の抹消による要役地地役権の変更登記",
+  "pages": [
+    {
+      "pdf": 106,
+      "printed": 105
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "要役地地役権 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "承役地 　甲市乙町一丁目３番\n範囲 　東側１２平方メートル\n_承役地 _　_甲市乙町一丁目４番_\n_範囲 _　_東側５平方メートル_\n目的 　通行\n平成何年何月何日登記",
+          "pages": [
+            106
+          ],
+          "purposeSearchText": "要役地地役権"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番要役地地役権変更 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "承役地地役権抹消\n　甲市乙町一丁目４番\n平成何年何月何日付記",
+          "pages": [
+            106
+          ],
+          "purposeSearchText": "１番要役地地役権変更"
+        }
+      ],
+      "labelText": "（要役地）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 106,
+      "text": "（注）１ 要役地が承役地と同一登記所の管轄に属する場合の例である。\n２ 規則第150条，第159条第3項"
+    }
+  ],
+  "review": []
+}

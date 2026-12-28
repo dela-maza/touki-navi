@@ -1,0 +1,108 @@
+{
+  "exampleNumber": 791,
+  "title": "３ 職権により所有権の移転の登記をする場合",
+  "pages": [
+    {
+      "pdf": 243,
+      "printed": 242
+    },
+    {
+      "pdf": 244,
+      "printed": 243
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成２１年２月６日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_４ _",
+          "purposeText": "_３番所有権移転登記原因の会社更生 _\n_法による否認 _",
+          "receiptText": "_平成２１年４月６日 _\n_第何号_",
+          "matterText": "_原因 _　_平成何年何月何日判決（又は決定）_",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "３番所有権移転登記原因の会社更生法による否認"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "４番否認登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "平成何年何月何日売買により会社更生法第２６\n　２条第３項に基づき平成何年何月何日登記",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "４番否認登記抹消"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "所有者 　何市何町何番地\n　甲 　某\n平成何年何月何日売買により会社更生法第２６\n　２条第３項に基づき平成何年何月何日登記",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n所有者 　何市何町何番地\n　丙 　某",
+          "pages": [
+            243
+          ],
+          "purposeSearchText": "所有権移転"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成２１年３月６日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　乙 　某\n抵当権者 　何市何町何番地\n　甲 　某",
+          "pages": [
+            243,
+            244
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 244,
+      "text": "（注）順位４番の否認の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "exampleNumber": 159,
+  "title": "（１）所有権が敷地権とされていたとき",
+  "pages": [
+    {
+      "pdf": 60,
+      "printed": 59
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n所有者 　（住所省略）\n　甲 　某",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "_３ _",
+          "purposeText": "_所有権敷地権 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_建物の表示 _　_何市何町何番地_\n　_一棟の建物の名称 _　_何_\n_平成何年何月何日登記_",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "所有権敷地権"
+        },
+        {
+          "rankText": "４ ",
+          "purposeText": "３番登記抹消 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "敷地権表示更正登記により平成何年何月何日登\n　記",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "３番登記抹消"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分何分の何\n　乙 　某\n不動産登記規則第１２６条第２項の規定により\n　家屋番号乙町何番１から平成何年何月何日転\n　写",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "所有権一部移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "乙某持分全部移転請求権仮登記 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n権利者 　（住所・持分省略）\n　丙 　某\n不動産登記規則第１２６条第３項の規定により\n　家屋番号乙町何番１から平成何年何月何日転\n　写",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "乙某持分全部移転請求権仮登記"
+        },
+        {
+          "rankText": "",
+          "purposeText": "余 　白 ",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_余 _　_白_",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "余白"
+        },
+        {
+          "rankText": "７ ",
+          "purposeText": "甲某持分一部移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分何分の何\n　丁 　某\n不動産登記規則第１２６条第２項の規定により\n　家屋番号乙町何番２から平成何年何月何日転\n　写",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "甲某持分一部移転"
+        },
+        {
+          "rankText": "８ ",
+          "purposeText": "丁某持分一部移転 ",
+          "receiptText": "（事項一部省略） ",
+          "matterText": "原因 　（事項一部省略）\n共有者 　（住所省略）\n　持分何分の何\n　戊 　某\n不動産登記規則第１２６条第２項の規定により\n　家屋番号乙町何番２から平成何年何月何日転\n　写",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "丁某持分一部移転"
+        },
+        {
+          "rankText": "（省略） ",
+          "purposeText": "（省略） ",
+          "receiptText": "（省略） ",
+          "matterText": "（省略）",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "（省略）"
+        },
+        {
+          "rankText": "何 ",
+          "purposeText": "甲某持分一部移転 ",
+          "receiptText": "平成何年何月何 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者 　何市何町何番地\n　持分何分の何\n　何 　某\n不動産登記規則第１２６条第２項の規定により\n　家屋番号乙町何番何から平成何年何月何日転\n　写",
+          "pages": [
+            60
+          ],
+          "purposeSearchText": "甲某持分一部移転"
+        }
+      ],
+      "labelText": "（土地の甲区）"
+    }
+  ],
+  "notes": [
+    {
+      "page": 61,
+      "text": "（注）１ 敷地権の登記をした後に建物についてされた所有権に関する登記で敷地権についてされた登記としての効力を有するも\nのの全部を各区分建物ごとに権利の順序に従って転写する。\n２ 敷地権についてされた登記としての効力を有する一般の先取特権，質権又は抵当権の転写については記録例番号152～\n155参照。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "順位欄なしの行がある"
+    }
+  ]
+}

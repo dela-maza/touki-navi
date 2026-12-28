@@ -1,0 +1,77 @@
+{
+  "exampleNumber": 687,
+  "title": "４ 担保不動産競売による売却により差押えの登記後にされた第三者の権利に関する登記を抹消する場合",
+  "pages": [
+    {
+      "pdf": 219,
+      "printed": 218
+    },
+    {
+      "pdf": 220,
+      "printed": 219
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "４ ",
+          "purposeText": "３番所有権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "３番所有権抹消"
+        },
+        {
+          "rankText": "５ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却\n所有者 　何市何町何番地\n　何 　某",
+          "pages": [
+            219
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "６ ",
+          "purposeText": "２番差押登記抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            220
+          ],
+          "purposeSearchText": "２番差押登記抹消"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番抵当権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日担保不動産競売による\n　売却",
+          "pages": [
+            220
+          ],
+          "purposeSearchText": "何番抵当権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 220,
+      "text": "（注）抹消の対象となる権利の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "複数ページにまたがる"
+    }
+  ]
+}

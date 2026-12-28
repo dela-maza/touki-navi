@@ -1,0 +1,44 @@
+{
+  "exampleNumber": 621,
+  "title": "五 町名地番の変更",
+  "pages": [
+    {
+      "pdf": 205,
+      "printed": 204
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "２ ",
+          "purposeText": "所有権移転 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n共有者\n　_何市何町何番地_\n　持分２分の１\n　甲 　某\n　_何市何町何番地_\n　２分の１\n　乙 　某",
+          "pages": [
+            205
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "２番登記名義人住所変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日町名変更\n　平成何年何月何日地番変更\n共有者甲某及び乙某の住所 　何市何町何番地",
+          "pages": [
+            205
+          ],
+          "purposeSearchText": "２番登記名義人住所変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 205,
+      "text": "（注）１ 変更前の住所を抹消する記号（下線）を記録する。\n２ さらに乙某又は甲某の住所が変更した場合には，順位２番付記１号の「乙某」又は「甲某」を抹消する記号（下線）を\n記録する。"
+    }
+  ],
+  "review": []
+}

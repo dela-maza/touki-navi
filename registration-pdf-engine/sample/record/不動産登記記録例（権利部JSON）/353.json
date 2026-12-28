@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 353,
+  "title": "５ 債務引受による債務者の変更",
+  "pages": [
+    {
+      "pdf": 120,
+      "printed": 119
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記何号 ",
+          "purposeText": "何番質権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日債務引受\n債務者 　何市何町何番地\n　何 　某",
+          "pages": [
+            120
+          ],
+          "purposeSearchText": "何番質権変更"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 120,
+      "text": "（注）変更前の債務者を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

@@ -1,0 +1,69 @@
+{
+  "exampleNumber": 708,
+  "title": "２ 所有権の移転の登記の更正",
+  "pages": [
+    {
+      "pdf": 225,
+      "printed": 224
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "３ ",
+          "purposeText": "_所有権移転 _",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日売買\n_所有者 _　_何市何町何番地_\n　_乙 _　_某_",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "所有権移転"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "３番所有権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　仮処分による一部失効\n登記の目的 　甲某持分全部移転\n共有者 　何市何町何番地\n　持分２分の１\n　乙 　某",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "３番所有権更正"
+        }
+      ]
+    },
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "_抵当権設定 _",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　年何％\n損害金 　年何％\n債務者 　何市何町何番地\n　乙 　某\n権利者 　何市何町何番地\n　何 　某",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "抵当権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番抵当権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　仮処分による一部失効\n登記の目的 　乙某持分抵当権設定",
+          "pages": [
+            225
+          ],
+          "purposeSearchText": "１番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 225,
+      "text": "（注）甲区３番の所有権の移転の登記について登記の目的及び所有者を，乙区順位１番の抵当権の設定の登記について登記の目\n的を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

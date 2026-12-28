@@ -4,7 +4,7 @@ import type { RegisteredHolder } from "../../../registration-pdf-engine/property
 
 /** 画面で選択した権利部の行と、その行を特定するための情報。 */
 export type SelectedRightRow = {
-  readonly sectionType: RightSection["sectionType"];
+  readonly sectionType: RightSection.type;
   readonly row: RightRegistrationItem;
   /** この行が権利の起点なら、変更を反映した名義人を共有者ごとに保持する。 */
   readonly validHolders: readonly RegisteredHolder[] | null;

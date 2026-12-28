@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 275,
+  "title": "５ 地上権の消滅に関する定めがある場合の消滅",
+  "pages": [
+    {
+      "pdf": 101,
+      "printed": 100
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_地上権設定 _",
+          "receiptText": "_（事項省略） _",
+          "matterText": "_（事項省略）_",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "_付記１号 _",
+          "purposeText": "_１番地上権消滅の定 _",
+          "receiptText": "_余 _　_白 _",
+          "matterText": "_地上権者が死亡した時は地上権が消滅する_\n_平成何年何月何日付記_",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番地上権消滅の定"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番地上権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　平成何年何月何日地上権者死亡",
+          "pages": [
+            101
+          ],
+          "purposeSearchText": "１番地上権抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 101,
+      "text": "（注）順位１番の地上権の登記及び順位１番付記１号の地上権の消滅の定めを抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

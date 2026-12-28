@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 420,
+  "title": "（四）抵当権の準共有持分の更正の場合",
+  "pages": [
+    {
+      "pdf": 136,
+      "printed": 135
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "何番抵当権更正 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　錯誤\n甲某持分 　５分の３\n乙某持分 　５分の２",
+          "pages": [
+            136
+          ],
+          "purposeSearchText": "何番抵当権更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 136,
+      "text": "（注）更正前の持分を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

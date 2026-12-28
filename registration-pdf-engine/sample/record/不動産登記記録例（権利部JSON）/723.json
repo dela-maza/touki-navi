@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 723,
+  "title": "２ 破産手続廃止の決定又は破産手続終結の決定が確定した場合",
+  "pages": [
+    {
+      "pdf": 229,
+      "printed": 228
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "破産手続廃止（又は破産手続終結） ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日破産手続廃止\n　　　（又は破産手続終結）",
+          "pages": [
+            229
+          ],
+          "purposeSearchText": "破産手続廃止（又は破産手続終結）"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

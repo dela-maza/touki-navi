@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 778,
+  "title": "２ 開始前会社の取締役，執行役，監査役，発起人又は清算人(以下「役員」という。)の財産に対する保全処分",
+  "pages": [
+    {
+      "pdf": 240,
+      "printed": 239
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "保全処分 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日何地方裁判所（支部）\n　開始前会社（又は更生会社）役員財産保全の\n　仮差押（又は仮処分）命令\n（事項一部省略）",
+          "pages": [
+            240
+          ],
+          "purposeSearchText": "保全処分"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}

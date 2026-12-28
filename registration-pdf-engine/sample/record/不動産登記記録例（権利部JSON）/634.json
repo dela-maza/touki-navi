@@ -1,0 +1,64 @@
+{
+  "exampleNumber": 634,
+  "title": "一 所有権の保存の登記の回復",
+  "pages": [
+    {
+      "pdf": 208,
+      "printed": 207
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "_１ _",
+          "purposeText": "_所有権保存 _",
+          "receiptText": "_平成何年何月何日 _\n_第何号 _",
+          "matterText": "_所有者 _　_何市何町何番地_\n　_甲 _　_某_",
+          "pages": [
+            208
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "１ ",
+          "purposeText": "所有権保存 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "所有者 　何市何町何番地\n　甲 　某\n平成何年何月何日登記",
+          "pages": [
+            208
+          ],
+          "purposeSearchText": "所有権保存"
+        },
+        {
+          "rankText": "２ ",
+          "purposeText": "１番所有権抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            208
+          ],
+          "purposeSearchText": "１番所有権抹消"
+        },
+        {
+          "rankText": "３ ",
+          "purposeText": "１番所有権回復 ",
+          "receiptText": "平成何年何月何日 \n第何号",
+          "matterText": "原因 　錯誤",
+          "pages": [
+            208
+          ],
+          "purposeSearchText": "１番所有権回復"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 208,
+      "text": "（注）規則第155条"
+    }
+  ],
+  "review": []
+}

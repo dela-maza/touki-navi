@@ -1,0 +1,54 @@
+{
+  "exampleNumber": 265,
+  "title": "１ 目的及び存続期間の変更",
+  "pages": [
+    {
+      "pdf": 99,
+      "printed": 98
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "地上権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日設定\n_目的 _　_木造建物所有_\n_存続期間 _　_２０年_\n地代 　１平方メートル１年何万円\n支払時期 　毎年何月何日\n地上権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            99
+          ],
+          "purposeSearchText": "地上権設定"
+        },
+        {
+          "rankText": "付記１号 ",
+          "purposeText": "１番地上権変更 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日変更\n目的 　鉄筋コンクリート造建物所有\n存続期間 　６０年",
+          "pages": [
+            99
+          ],
+          "purposeSearchText": "１番地上権変更"
+        }
+      ],
+      "unparsedText": [
+        {
+          "page": 99,
+          "text": "２ 地代及び支払時期の変更又は更正"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 99,
+      "text": "（注）変更前の目的及び存続期間を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": [
+    {
+      "reason": "表の形を確定できない文字列を保持"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "exampleNumber": 736,
+  "title": "４ 破産手続廃止の決定又は破産手続終結の決定が確定した場合",
+  "pages": [
+    {
+      "pdf": 231,
+      "printed": 230
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部甲区",
+      "rows": [
+        {
+          "rankText": "何 ",
+          "purposeText": "何番（又は何番付記何号）保全処分 \n抹消 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日破産手続廃止（又は破\n　産手続終結）",
+          "pages": [
+            231
+          ],
+          "purposeSearchText": "何番（又は何番付記何号）保全処分抹消"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "page": 231,
+      "text": "（注）保全処分の登記を抹消する記号（下線）を記録する。"
+    }
+  ],
+  "review": []
+}

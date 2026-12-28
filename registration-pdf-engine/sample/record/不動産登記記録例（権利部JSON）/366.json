@@ -1,0 +1,29 @@
+{
+  "exampleNumber": 366,
+  "title": "（七）債権に条件を付した場合",
+  "pages": [
+    {
+      "pdf": 123,
+      "printed": 122
+    }
+  ],
+  "sections": [
+    {
+      "sectionType": "権利部乙区",
+      "rows": [
+        {
+          "rankText": "１ ",
+          "purposeText": "抵当権設定 ",
+          "receiptText": "平成何年何月何日 \n第何号 ",
+          "matterText": "原因 　平成何年何月何日金銭消費貸借同日設定\n債権額 　金何万円\n利息 　無利息\n特約 　債権者が死亡した時に債権は消滅する\n債務者 　何市何町何番地\n　何 　某\n抵当権者 　何市何町何番地\n　何 　某",
+          "pages": [
+            123
+          ],
+          "purposeSearchText": "抵当権設定"
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "review": []
+}
