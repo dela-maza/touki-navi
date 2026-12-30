@@ -1,7 +1,7 @@
 import { ShareFraction } from "../../../../../../../shared/share/ShareFraction";
 import type { RightSection } from "../../../../../physical/section/right/RightSection";
-import { RankReference } from "../RankReference";
-import type { Scope } from "../Scope";
+import { RankAcquisition } from "../rank/RankAcquisition";
+import type { RankReference } from "../rank/RankReference";
 
 const HOLDER_FRACTION_AT_START =
   /^(?<holderName>[^、（）]+?)持分(?<shareFraction>[０-９]+分の[０-９]+)/u;
@@ -20,12 +20,11 @@ export type ShareHolder = {
   readonly fraction: ShareFraction | null;
 };
 
-/** 名義人と、取得順位で指定された持分の範囲。 */
+/** 指定された名義人・分数と、持分を取得した区・順位。 */
 export type PurposeShare = {
   readonly holders: readonly ShareHolder[];
   readonly sectionType: RightSection.type | null;
   readonly rankRefs: readonly RankReference[];
-  readonly scope: Scope | null;
 };
 
 /** 先頭の持分指定と残りを返す。名義人も取得順位も読めなければ null。 */
@@ -35,8 +34,7 @@ export function readShareAtStart(text: string): {
 } | null {
   const holderMatch = readShareHoldersAtStart(text);
   const afterHolders = holderMatch?.remainingText ?? text;
-  const acquisitionMatch =
-    RankReference.readShareAcquisitionAtStart(afterHolders);
+  const acquisitionMatch = RankAcquisition.readAtStart(afterHolders);
   if (holderMatch === null && acquisitionMatch === null) return null;
 
   const acquisition = acquisitionMatch?.acquisition;
@@ -45,7 +43,6 @@ export function readShareAtStart(text: string): {
       holders: holderMatch?.holders ?? [],
       sectionType: acquisition?.sectionType ?? null,
       rankRefs: acquisition?.rankRefs ?? [],
-      scope: acquisition?.scope ?? null,
     },
     remainingText: acquisitionMatch?.remainingText ?? afterHolders,
   };

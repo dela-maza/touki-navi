@@ -49,7 +49,16 @@ const RIGHT_SPLIT_PATTERN = new RegExp(
   "u",
 );
 
-/** 権利名で文字列を分割し、区切りに使った権利名も結果に残す。 */
+/**
+ * 目的欄を権利名で分割し、権利名自体も記載順に残す。
+ *
+ * 「１番地上権（乙某持分）抵当権設定」
+ * → ["１番", "地上権", "（乙某持分）", "抵当権", "設定"]
+ *
+ * 「１番地上権抵当権設定」
+ * → ["１番", "地上権", "", "抵当権", "設定"]
+ *   地上権と抵当権が隣り合うので、間に空文字が入る。
+ */
 export function splitByRightType(text: string): string[] {
   return text.split(RIGHT_SPLIT_PATTERN);
 }

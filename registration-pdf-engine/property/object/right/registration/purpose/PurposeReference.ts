@@ -1,6 +1,6 @@
 import { removeSpacesAndLineBreaks } from "../../../../../../shared/text/removeSpaces";
 import { findRightAtStart, RightType } from "../../constants/RightType";
-import { RankReference } from "./RankReference";
+import { RankReference } from "./rank/RankReference";
 import { readShareAtStart, type PurposeShare } from "./share/readShareHoldersAtStart";
 
 /**
@@ -8,7 +8,7 @@ import { readShareAtStart, type PurposeShare } from "./share/readShareHoldersAtS
  *
  * 「１番地上権甲某、乙某持分（甲区順位２０番、２１番で登記した持分一部）抵当権設定」
  * なら、対象は１番の地上権、持分名義人は甲某と乙某、取得順位は甲区２０番と２１番。
- * share.scope は「一部」、exceptTargetText は「抵当権設定」。
+ * exceptTargetText は「抵当権設定」。
  */
 export class PurposeReference {
   /** 対象の権利・順位と持分の指定を保持する。持分の指定がなければ share は null。 */

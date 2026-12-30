@@ -17,6 +17,16 @@ const ACTIONS_BY_LENGTH = Object.values(RightActionType).sort(
   (a, b) => b.length - a.length,
 );
 
+const ACTION_SPLIT_PATTERN = new RegExp(
+  "(" + ACTIONS_BY_LENGTH.join("|") + ")",
+  "u",
+);
+
+/** 動作名で文字列を分割し、区切りに使った動作名も配列に残す。 */
+export function splitByActionType(text: string): string[] {
+  return text.split(ACTION_SPLIT_PATTERN);
+}
+
 /** 末尾に一致する最も長い動作名を返す。一致がなければ null。 */
 export function findActionAtEnd(text: string): RightActionType | null {
   return ACTIONS_BY_LENGTH.find((action) => text.endsWith(action)) ?? null;
