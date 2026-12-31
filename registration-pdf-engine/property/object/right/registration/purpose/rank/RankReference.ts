@@ -5,7 +5,6 @@ import {
 } from "../../rank/Rank";
 
 const RANK_REFERENCE_SOURCE =
-  `(?<section>甲区|乙区)?` +
   `(?<main>${RANK_NUMBER_SOURCE}(?:${SAME_RANK_SOURCE}番|番(?:${SAME_RANK_SOURCE})?))` +
   `(?<appendices>(?:の?${APPENDIX_RANK_SOURCE})*)`;
 
@@ -23,8 +22,8 @@ export class RankReference {
   ) {}
 
   /**
-   * 先頭の順位指定と残りを返す。先頭に甲区・乙区の別または、順位指定がなければ null。
-   * 例「乙区１番付記２号抵当権抹消」→「乙区１番付記２号」と「抵当権抹消」。
+   * 先頭の順位指定と残りを返す。先頭に順位指定がなければ null。
+   * 例「１番付記２号抵当権抹消」→「１番付記２号」と「抵当権抹消」。
    */
   static readAtStart(
     text: string,

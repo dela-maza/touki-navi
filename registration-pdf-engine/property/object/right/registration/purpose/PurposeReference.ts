@@ -30,14 +30,21 @@ export class PurposeReference {
     return hasRank || hasShare ? reference : null;
   }
 
-  /** 先頭から権利と取得順位の指定を読み、残りを保持する。権利を読めなければ null。 */
+  /**
+   * 先頭から区分付きの順位と権利の指定を読み、残りを保持する。
+   * @param originalPurposeText 解析対象の目的欄の原文。
+   * @returns 読み取った権利の指定。権利を読めなければ null。
+   */
   static fromText(originalPurposeText: string): PurposeReference | null {
     // 原文を保持し、照合に使う文字列からだけ空白と改行を取り除く。
     let remainingText = removeSpacesAndLineBreaks(originalPurposeText);
 
     // 「乙区１番付記２号」のような順位表記を切り出し、続く権利名を読む。
-    const rankMatch = RankReference.readAtStart(remainingText);
-    const rightRankText = rankMatch?.rankText ?? null;
+    const sectionPrefix = /^(甲区|乙区)/u.exec(remainingText)?.[0] ?? "";
+    const rankMatch = RankReference.readAtStart(
+      remainingText.slice(sectionPrefix.length),
+    );
+    const rightRankText = rankMatch === null ? null : sectionPrefix + rankMatch.rankText;
     remainingText = rankMatch?.remainingText ?? remainingText;
 
     // "地上権" + 甲某、乙某持分（甲区順位２０番、２１番で登記した持分一部）抵当権設定
