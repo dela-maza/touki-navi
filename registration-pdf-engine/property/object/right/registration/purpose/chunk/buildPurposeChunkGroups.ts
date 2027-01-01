@@ -1,5 +1,5 @@
 import type { PurposeChunk } from "./chunkPurposeText";
-import { PurposeParentheses } from "./parentheses/PurposeParentheses";
+import { PurposeParentheses } from "../parentheses/PurposeParentheses";
 
 // １グループ内で現れる主な情報の順序。数値は文字列中の位置ではない。
 // rank → right → shareSymbol → acquisition → action と進み、同じ位置以下へ

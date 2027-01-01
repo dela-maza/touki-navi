@@ -1,4 +1,4 @@
-import type { PurposeChunk } from "../chunkPurposeText";
+import type { PurposeChunk } from "../chunk/chunkPurposeText";
 
 /** 括弧内の用途と、括弧を除いた中身のチャンク。値への変換は後段で行う。 */
 export type PurposeParenthesesResult = {
@@ -15,12 +15,12 @@ export type PurposeParenthesesResult = {
 /** 目的欄の括弧１組を分類する基底クラス。 */
 export abstract class PurposeParentheses {
   /**
-   * 括弧内のチャンクと、その用途を保持する。
-   * @param chunks 括弧を除いた内側のチャンク。
+   * 括弧１組のチャンクと、その用途を保持する。
+   * @param matchedChunks 開き括弧から閉じ括弧までのチャンク。
    * @param kind 括弧内の用途を示す種類。
    */
   protected constructor(
-    readonly chunks: readonly PurposeChunk[],
+    readonly matchedChunks: readonly PurposeChunk[],
     readonly kind: PurposeParenthesesResult["kind"],
   ) {}
 

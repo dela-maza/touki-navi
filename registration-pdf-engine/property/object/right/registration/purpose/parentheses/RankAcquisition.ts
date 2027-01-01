@@ -1,36 +1,60 @@
 import type { RightSection } from "../../../../../physical/section/right/RightSection";
 import { SectionType } from "../../../../../physical/section/SectionType";
-import type { PurposeChunk } from "../chunkPurposeText";
+import type { PurposeChunk } from "../chunk/chunkPurposeText";
 import { RankReference } from "../rank/RankReference";
+import { PurposeScope } from "../scope";
 import { PurposeParentheses } from "./PurposeParentheses";
+
+/** 取得順位を読むときのグループ全体と、開き括弧の位置。 */
+export type RankAcquisitionInput = {
+  readonly chunks: readonly PurposeChunk[];
+  readonly index: number;
+};
+
+/** 取得順位の括弧が占める範囲と、読み取った取得順位。終了位置は範囲に含む。 */
+export type RankAcquisitionResult = {
+  readonly startIndex: number;
+  readonly endIndex: number;
+  readonly acquisition: RankAcquisition;
+};
 
 /** 持分を取得した区・順位・範囲を保持する。 */
 export class RankAcquisition extends PurposeParentheses {
   /**
    * 括弧内に明記された区と、取得順位・範囲を保持する。
-   * @param chunks 括弧を除いた内側のチャンク。
+   * @param matchedChunks 開き括弧から閉じ括弧までのチャンク。
    * @param sectionType 明記された区。省略されていれば null。
    * @param rankRefs 記載順の取得順位。
-   * @param scope 取得順位で指定された持分の範囲。
+   * @param scope 取得順位で指定された持分の全部・一部。
    */
   private constructor(
-    chunks: readonly PurposeChunk[],
+    matchedChunks: readonly PurposeChunk[],
     readonly sectionType: RightSection.type | null,
     readonly rankRefs: readonly RankReference[],
-    readonly scope: "全部" | "一部",
+    readonly scope: PurposeScope,
   ) {
-    super(chunks, "acquisition");
+    super(matchedChunks, "acquisition");
   }
 
   /**
-   * 括弧内のチャンクを定型句として順に読み取る。
+   * 指定された開き括弧から１組を切り出し、内側を定型句として順に読み取る。
    * 「甲区　順位　２０番　、　２１番　、　２６番　で登記した　持分」は甲区と順位３件を保持する。
-   * @param innerChunks 括弧を除いた、記載順のチャンク。
-   * @returns 全チャンクを読み切れた場合の取得順位。それ以外は null。
+   * @param input グループ全体と、現在見ている開き括弧の添字。
+   * @returns 括弧の開始・終了位置と取得順位。括弧内を読み切れなければ null。
    */
-  static fromChunks(
-    innerChunks: readonly PurposeChunk[],
-  ): RankAcquisition | null {
+  static fromChunks({
+    chunks,
+    index: startIndex,
+  }: RankAcquisitionInput): RankAcquisitionResult | null {
+    if (chunks[startIndex]?.text !== "（") return null;
+
+    const endIndex = chunks.findIndex(
+      (chunk, position) => position > startIndex && chunk.text === "）",
+    );
+    if (endIndex === -1) return null;
+
+    const matchedChunks = chunks.slice(startIndex, endIndex + 1);
+    const innerChunks = matchedChunks.slice(1, -1);
     let index = 0;
     let sectionType: RightSection.type | null = null;
 
@@ -81,17 +105,22 @@ export class RankAcquisition extends PurposeParentheses {
     }
     index++;
 
-    let scope: "全部" | "一部" = "全部";
+    let scope = PurposeScope.ALL;
     const scopeChunk = innerChunks[index];
     if (scopeChunk?.kind === "scope") {
-      if (scopeChunk.text !== "全部" && scopeChunk.text !== "一部") {
-        return null;
-      }
-      scope = scopeChunk.text;
+      const parsedScope = PurposeScope.fromChunk(scopeChunk);
+      if (parsedScope === null) return null;
+      scope = parsedScope;
       index++;
     }
 
     if (index !== innerChunks.length) return null;
-    return new RankAcquisition(innerChunks, sectionType, rankRefs, scope);
+    const acquisition = new RankAcquisition(
+      matchedChunks,
+      sectionType,
+      rankRefs,
+      scope,
+    );
+    return { startIndex, endIndex, acquisition };
   }
 }

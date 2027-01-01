@@ -1,6 +1,6 @@
-import { findActionAtEnd, splitByActionType } from "../../constants/ActionType";
-import { findRightAtStart, splitByRightType } from "../../constants/RightType";
-import { RankReference } from "./rank/RankReference";
+import { findActionAtEnd, splitByActionType } from "../../../constants/ActionType";
+import { findRightAtStart, splitByRightType } from "../../../constants/RightType";
+import { RankReference } from "../rank/RankReference";
 
 /**
  * 目的欄を権利名・動作名・範囲表記・持分の指定語・分数・甲区と乙区・順位番号・「順位」・全角の括弧・読点で分け、断片を記載順に返す。

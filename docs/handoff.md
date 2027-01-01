@@ -1,8 +1,8 @@
 # 引き継ぎ
 
-確認日 2026-12-30。現在の実装は [アーキテクチャ](architecture.md) に記載する。この文書は、コードから読み取りにくい合意事項、判断理由、再開地点をまとめる。
+確認日 2026-12-31。現在の実装は [アーキテクチャ](architecture.md) に記載する。この文書は、コードから読み取りにくい合意事項、判断理由、再開地点をまとめる。
 
-作業開始時に `git status --short` を確認する。確認時点で、目的欄の分割・順位参照・持分の変更と記録例の検索ツールは、未コミットまたは未追跡の状態で作業ツリーにある。別の clone や worktree では、同じファイルが揃っているかを確かめる。
+作業開始時に `git status --short` を確認する。目的欄のチャンク方式が揃っているか、別の clone や worktree ではファイルを確かめる。
 
 ## 進め方
 
@@ -10,11 +10,11 @@
 
 ## 目的欄解析の再開地点
 
-**現行**。通常の登記行は `Purpose.fromText()` から `PurposeReference` と `Action` を使う。作業ツリーの [PurposeChunkResolver.ts](../registration-pdf-engine/property/object/right/registration/purpose/PurposeChunkResolver.ts) には `ChunkElement`、５項目が `null` の初期値と位置定義がある。`resolve()` は分類済みチャンクから、試作の `splitChunkGroups()` で配列の配列を内部に作るところまで。値を詰めた `ChunkElement[]` の生成や返却はなく、稼働中の経路にも接続していない。
+**現行**。旧方式の `Purpose`、`PurposeReference`、`Action` と `share/` は削除済み。`RightRegistrationItem` は目的欄をまだ解析せず、原文を `row.registrationPurpose` に保持し、`model` は `null`。チャンク方式は `purpose/chunk/` に分け、試作入口の [__PurposeChunkResolver.ts](../registration-pdf-engine/property/object/right/registration/purpose/chunk/__PurposeChunkResolver.ts) から `chunkPurposeText → classifyPurposeChunks → buildPurposeChunkGroups → ChunkElement.fromChunks` と進む。登記行とは未接続。
 
-**次に提示する差分**。まず `resolve()` の責務を、文字列から `PurposeChunk[]` を生成するところまでとする。現行との差は、すでにある分割・分類の２行に続く、試作のグループ化呼び出しの扱い。実装を進める前に、その箇所だけ示して確認を得る。
+**再開地点**。[PurposeElement.ts](../registration-pdf-engine/property/object/right/registration/purpose/element/PurposeElement.ts) に、行為を持たない `BaseElement` と、行為・対象配列を持つ `PurposeElement` の箱を用意した。[createPurposeElements.ts](../registration-pdf-engine/property/object/right/registration/purpose/element/createPurposeElements.ts) は読点で分けたグループを `map` する骨格まで用意し、各グループの変換は未実装。既存の役割判定は `PurposeElement.ts`、読点分割と権利の連鎖収集は `createPurposeElements.ts` にある。読点の前にある順位だけ・未解釈の text だけの要素を、後方の権利と行為へ接続する方法も検討中。登記行への再接続は未実装。
 
-**合意した次の形**。後続の `private static createChunkElements(purposeChunks: readonly PurposeChunk[]): ChunkElement[]` は、順に読みながら現在の `curElement` に値を直接入れる。`ChunkElement` の欄は `rankRef`、`rightType`、`share`、`acquisition`、`actionType`。順位１件を `RankReference` で持ち、省略された欄は `null` から始める。
+**以下は設計中に使った例と判断の履歴**。実装の現在形と異なる記述は、上の現行・再開地点と [アーキテクチャ](architecture.md) を優先する。
 
 | 位置 | 入る要素 |
 | --- | --- |

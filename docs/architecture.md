@@ -22,20 +22,22 @@
 
 - [RightRegistration](../registration-pdf-engine/property/object/right/registration/RightRegistration.ts) は区ごとのフラットな登記行一覧。`id` は区内の0始まりの連番で、`rankLocation` は主登記からの順位の配列。主登記番号を補うのはセクション全体を読めるこの層。順位を確定できない場合や、同じ区内で順位が重複した場合は、区の構築結果が `null` になる。
 - [Rank](../registration-pdf-engine/property/object/right/registration/rank/Rank.ts) は順位番号欄１行分の表記を持つ。付記行単体では主登記の番号を知らない。[RankReference](../registration-pdf-engine/property/object/right/registration/purpose/rank/RankReference.ts) は目的欄に書かれた主登記から始まる参照先。付記・同順位記号の正規表現の部品は共有している。
-- [RightRegistrationItem](../registration-pdf-engine/property/object/right/registration/RightRegistrationItem.ts) は順位、目的、受付、登記事項を持ち、`Tag` と `RightModelFactory` を呼ぶ。[RightModel](../registration-pdf-engine/property/object/right/model/RightModel.ts) の生成結果は `right`、`holderChange`、または `null`。現行の権利モデル生成は、目的を所有権として読めた主登記の創設・移転が対象で、仮登記を除く。
+- [RightRegistrationItem](../registration-pdf-engine/property/object/right/registration/RightRegistrationItem.ts) は原文を含む行、順位、受付、登記事項を持つ。目的欄の旧解析経路を外したため、現在の `model` は常に `null`。権利・名変モデルの生成と `Tag` の接続は停止している。
 - [Right](../registration-pdf-engine/property/object/right/model/Right.ts) は名義人配列と原因を持ち、子クラスが指定した必要的・任意的事項を `MatterRecord` から取り出す。原因欄が空なら `Cause` は `null`。現行の `Person` は個人と法人の型を分け、法人型に会社法人等番号がある。`RegisteredHolder` はそこへ登記された持分を加える。
 - [BlockIndex](../registration-pdf-engine/property/object/right/block/BlockIndex.ts) は、権利モデルの起点行と関連行を行IDで結びつける。モデルは行にあり、索引からは同じ区の行を引く。所属を確定できない行は [buildBlocks.ts](../registration-pdf-engine/property/object/right/block/buildBlocks.ts) の `unassignedItems` に入る。
 - [resolveValidHolders.ts](../registration-pdf-engine/property/object/right/registration/resolveValidHolders.ts) は、権利行の名義人の抹消表示を見て、後続の名変を新しい順に探す。氏名で指定された変更を優先し、次に汎用の住所・氏名項目を見る。権利モデルや所属先がなければ `null`、抹消された値の置き換え先を解決できなければエラー。右パネルの `validValue` は、この名義人解決の結果を表示する。
 
-## 登記の目的欄の２経路
+## 登記の目的欄のチャンク方式
 
 | 状態 | 入口 | 実際の動作 |
 | --- | --- | --- |
-| 稼働中 | [Purpose.fromText()](../registration-pdf-engine/property/object/right/registration/purpose/Purpose.ts) | [PurposeReference](../registration-pdf-engine/property/object/right/registration/purpose/PurposeReference.ts) を先頭から最大２回読み、最後に [Action](../registration-pdf-engine/property/object/right/registration/purpose/Action.ts) を作る。通常の登記行とモデル生成はこちらを利用する。 |
-| 独立して使える分割・分類 | [chunkPurposeText.ts](../registration-pdf-engine/property/object/right/registration/purpose/chunkPurposeText.ts) | 権利名、動作名、全部・一部、持分、分数、順位、括弧・読点の順に切り出し、順序を保った `string[]` を作る。`classifyPurposeChunks()` が各断片に `kind` を付けて `PurposeChunk[]` にする。 |
-| 未接続の試作 | [PurposeChunkResolver.ts](../registration-pdf-engine/property/object/right/registration/purpose/PurposeChunkResolver.ts) | 現在の作業ツリーでは、`resolve()` が分割・分類した後、`splitChunkGroups()` で `PurposeChunk[][]` を内部に作る。結果の `return` や `ChunkElement` の生成はなく、通常経路からも呼ばれていない。実装予定の返り値は [引き継ぎ](handoff.md#目的欄解析の再開地点) を参照。 |
+| 分割・分類 | [chunkPurposeText.ts](../registration-pdf-engine/property/object/right/registration/purpose/chunk/chunkPurposeText.ts) | 原文を小さな断片に切り出し、`PurposeChunk[]` として分類する。 |
+| グループ化 | [buildPurposeChunkGroups.ts](../registration-pdf-engine/property/object/right/registration/purpose/chunk/buildPurposeChunkGroups.ts) | 持分権者の括弧を展開し、読点と順位・権利・持分・動作の位置に従って `PurposeChunk[][]` を作る。 |
+| 未接続の要素解析 | [__PurposeChunkResolver.ts](../registration-pdf-engine/property/object/right/registration/purpose/chunk/__PurposeChunkResolver.ts) | グループを読点も含む `ChunkElement[]` に変換する試作入口。登記行からはまだ呼ばれていない。 |
+| 要素間の解釈 | [PurposeElement.ts](../registration-pdf-engine/property/object/right/registration/purpose/element/PurposeElement.ts) | 完成した権利の共通情報を `BaseElement`、行為と対象を持つ目的を `PurposeElement` で表す。役割判定の関数を保持する。 |
+| 要素の生成 | [createPurposeElements.ts](../registration-pdf-engine/property/object/right/registration/purpose/element/createPurposeElements.ts) | 読点分割と権利の連鎖収集を置く。`PurposeElement` への変換と読点をまたぐ補完は未実装。 |
 
-`PurposeReference` は旧 `readShareAtStart()` を利用する。名義人ごとに分数・取得順位を持つ [PurposeShareHolder](../registration-pdf-engine/property/object/right/registration/purpose/share/PurposeShareHolder.ts) と、括弧内の取得順位を読む [RankAcquisition](../registration-pdf-engine/property/object/right/registration/purpose/rank/RankAcquisition.ts) もあるが、前者は通常の目的欄経路に未接続。チャンク分割では `持分` が独立するので、分類器の `includes("登記した持分")` だけでは分割後の取得順位を識別できない。
+旧方式の `Purpose`、`PurposeReference`、`Action` と `share/` は削除した。目的欄用の `RankReference` はチャンクの分割と値への変換で使うため残している。括弧内の取得順位は [parentheses/RankAcquisition.ts](../registration-pdf-engine/property/object/right/registration/purpose/parentheses/RankAcquisition.ts) が読む。
 
 ## 表示と管轄検索
 

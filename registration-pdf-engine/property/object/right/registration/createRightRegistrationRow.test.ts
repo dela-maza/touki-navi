@@ -26,17 +26,12 @@ function registration(
 }
 
 describe("RightRegistration.fromSection の行解析", () => {
-  it("原文を保持し、四列の解析結果を作る", () => {
+  it("原文を保持し、接続済みの列だけ解析する", () => {
     expect(registration(SectionType.KOU_RIGHT, mainRow)?.rows[0]).toMatchObject(
       {
         row: mainRow,
         rank: { value: ["１"], isCanceled: false },
-        purpose: {
-          originalText: "所有権移転",
-          rightType: "所有権",
-          actionType: "移転",
-        },
-        model: { kind: "right", value: { kind: "所有権" } },
+        model: null,
         receipt: {
           original: "平成３年５月１６日↩第９７６１号",
           date: "平成３年５月１６日",
@@ -70,18 +65,14 @@ describe("RightRegistration.fromSection の行解析", () => {
     });
   });
 
-  it("未対応の目的と解析できない受付欄でも原文を残す", () => {
+  it("目的欄の接続がなくても原文を残す", () => {
     const row = {
       ...mainRow,
       registrationPurpose: "抵当権設定",
       receipt: createReceiptRecord(""),
     };
     expect(registration(SectionType.OTSU_RIGHT, row)?.rows[0]).toMatchObject({
-      purpose: {
-        originalText: "抵当権設定",
-        rightType: "抵当権",
-        actionType: "設定",
-      },
+      row: { registrationPurpose: "抵当権設定" },
       model: null,
       receipt: null,
     });

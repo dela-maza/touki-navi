@@ -35,7 +35,6 @@ export class RightRegistration {
         location,
         sourceRow,
         rank,
-        section.sectionType,
       );
       const rankId = row.createId();
       if (usedRankIds.has(rankId)) return null;

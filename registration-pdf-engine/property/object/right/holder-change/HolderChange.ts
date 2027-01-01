@@ -16,7 +16,7 @@ export class HolderChange {
 
   /** 名変・更正の行から値を読み取る。対象外や読み取れない場合は null。 */
   static fromItem(item: RightRegistrationItem): HolderChange | null {
-    if (parseHolderChangePurpose(item.purpose.originalText) === null) return null;
+    if (parseHolderChangePurpose(item.row.registrationPurpose) === null) return null;
 
     const values = readHolderChangeValues(item.matterRecord);
     if (values === null) return null;

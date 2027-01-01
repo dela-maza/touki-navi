@@ -28,7 +28,7 @@ export function buildBlocks(registration: RightRegistration): {
       continue;
     }
 
-    if (depth > 0 && !item.isRightCreation()) {
+    if (depth > 0) {
       // 主登記番号を含むので、直近の親の順位配列の長さは今の行の depth と同じ。
       /** 候補行が、今の行の直近の親かを判定する。 */
       const isParentItem = (candidate: RightRegistrationItem): boolean =>

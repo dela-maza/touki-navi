@@ -1,5 +1,6 @@
 import { RightActionType } from "../../constants/ActionType";
-import { HOLDER_CHANGE_PATTERN } from "../../registration/purpose/constants";
+
+const HOLDER_CHANGE_PATTERN = /^([０-９]+)番(?:所有権)?登記名義人.+$/u;
 
 /** 目的欄から、対象順位番号と名義人の変更・更正の別を取得する。 */
 export function parseHolderChangePurpose(
